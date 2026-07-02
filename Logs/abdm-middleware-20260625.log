@@ -1,0 +1,414 @@
+[2026-06-25 10:52:40.127 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 10:52:40.654 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 10:52:40.847 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 10:52:41.184 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 10:52:41.321 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 10:52:41.734 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 10:53:08.864 INF] CorrelationId:24fa3fe26d5c43edadab579c55f2d531 HTTP Request | CorrelationId: 24fa3fe26d5c43edadab579c55f2d531 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-06-25 10:53:52.545 ERR] CorrelationId: Failed to fetch ABDM session token
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (64): The specified network name is no longer available.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at WEBABDMM2API.Data.Repositories.Implementations.SessionTokenRepository.GetLatestActiveTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\SessionTokenRepository.cs:line 38
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.GetSessionTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\AuthorizationService.cs:line 115
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:64,State:0,Class:20
+[2026-06-25 10:54:18.687 ERR] CorrelationId:24fa3fe26d5c43edadab579c55f2d531 Unhandled exception | CorrelationId: 24fa3fe26d5c43edadab579c55f2d531 | Path: /api/v1/BridgeConfiguration/bridge-url | Method: PATCH
+System.Exception: Failed to fetch session token.
+   at WEBABDMM2API.Controllers.Configuration.BridgeConfigurationController.GetAccessTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\Configuration\BridgeConfigurationController.cs:line 35
+   at WEBABDMM2API.Controllers.Configuration.BridgeConfigurationController.UpdateBridgeUrl(UpdateBridgeUrlRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\Configuration\BridgeConfigurationController.cs:line 57
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+[2026-06-25 10:54:58.769 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 10:54:59.392 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 10:54:59.406 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 10:54:59.536 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 10:54:59.539 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 10:54:59.544 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 10:55:25.269 INF] CorrelationId:615adb1dd15648699d006a11ba59b188 HTTP Request | CorrelationId: 615adb1dd15648699d006a11ba59b188 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-06-25 10:55:26.262 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 80f9e5d2-9dac-4dcc-b027-3c928d4f2e9b | AbhaAddress: N/A
+[2026-06-25 10:55:26.852 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 80f9e5d2-9dac-4dcc-b027-3c928d4f2e9b | StatusCode: 200 | Elapsed: 581ms
+[2026-06-25 10:55:26.960 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 80f9e5d2-9dac-4dcc-b027-3c928d4f2e9b
+[2026-06-25 10:55:27.136 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-06-25 10:55:27.351 INF] CorrelationId:615adb1dd15648699d006a11ba59b188 HTTP Response | CorrelationId: 615adb1dd15648699d006a11ba59b188 | StatusCode: 202 | Duration: 2087ms
+[2026-06-25 10:57:48.179 INF] CorrelationId:23bbe6fe7bb1486192927f9ae82c62d6 HTTP Request | CorrelationId: 23bbe6fe7bb1486192927f9ae82c62d6 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 10:57:48.398 INF] CorrelationId: Received Consent Notify callback | RequestId: cdfc8653-8ed7-4b60-87ff-e2f209b45a9d | ConsentId:  | Status:  | X-HIP-ID: IN2010000642_2
+[2026-06-25 10:58:11.128 INF] CorrelationId: Consent notify callback processed successfully | RequestId: cdfc8653-8ed7-4b60-87ff-e2f209b45a9d
+[2026-06-25 11:06:23.182 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 11:06:24.010 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 11:06:24.028 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 11:06:24.194 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 11:06:24.242 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 11:06:24.292 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 11:11:34.548 INF] CorrelationId:ad78de3962af44a68c729a7647ebe7e4 HTTP Request | CorrelationId: ad78de3962af44a68c729a7647ebe7e4 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 11:19:19.469 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 11:19:20.012 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 11:19:20.025 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 11:19:20.136 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 11:19:20.140 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 11:19:20.144 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 11:22:33.282 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 11:22:33.769 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 11:22:33.787 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 11:22:33.906 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 11:22:33.909 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 11:22:33.913 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 11:30:52.803 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 11:30:53.678 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 11:30:53.702 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 11:30:53.810 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 11:30:53.845 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 11:30:53.883 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 11:32:43.123 INF] CorrelationId:678e72767a714f3aa75a5ceb5d24905b HTTP Request | CorrelationId: 678e72767a714f3aa75a5ceb5d24905b | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 11:33:07.052 INF] CorrelationId: Received Consent Notify callback | RequestId: 8ffbf2ca-62c6-4602-9451-2b1cddc541c6 | ConsentId: fb4eecee-849b-467b-ab9b-dfc110e6ec48 | Status: GRANTED | PatientId: dhananjay07@sbx | HIP-ID: IN2010000642_2
+[2026-06-25 11:33:16.134 INF] CorrelationId: Consent GRANTED | ConsentId: fb4eecee-849b-467b-ab9b-dfc110e6ec48 | Patient: dhananjay07@sbx | CareContexts: 4
+[2026-06-25 11:33:20.323 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 8ffbf2ca-62c6-4602-9451-2b1cddc541c6
+[2026-06-25 11:33:35.883 INF] CorrelationId:678e72767a714f3aa75a5ceb5d24905b HTTP Response | CorrelationId: 678e72767a714f3aa75a5ceb5d24905b | StatusCode: 202 | Duration: 50797ms
+[2026-06-25 11:41:33.831 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 11:41:34.566 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 11:41:34.645 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 11:41:34.825 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 11:41:34.831 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 11:41:34.835 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 11:44:41.807 INF] CorrelationId:386eaf89d7e7432ba293348cd4d0ee71 HTTP Request | CorrelationId: 386eaf89d7e7432ba293348cd4d0ee71 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 11:45:01.267 INF] CorrelationId: Received Consent Notify callback | RequestId: a6bbc74b-da3c-4f65-a49d-0d055a49cfee | ConsentId: 3a18a12d-3536-44fe-b808-ba7ca7afc62c | Status: GRANTED | PatientId: dhananjay07@sbx | HIP-ID: IN2010000642_2
+[2026-06-25 11:46:09.843 INF] CorrelationId: Consent notify callback processed successfully | RequestId: a6bbc74b-da3c-4f65-a49d-0d055a49cfee
+[2026-06-25 11:46:12.207 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e2e8e770-7ce1-476c-85cc-b73f468db420 | AbhaAddress: N/A
+[2026-06-25 11:46:12.887 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e2e8e770-7ce1-476c-85cc-b73f468db420 | StatusCode: 200 | Elapsed: 675ms
+[2026-06-25 11:46:12.905 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: e2e8e770-7ce1-476c-85cc-b73f468db420
+[2026-06-25 11:46:13.188 INF] CorrelationId: Fetching consent record from database | ConsentId: 3a18a12d-3536-44fe-b808-ba7ca7afc62c | RequestId: a6bbc74b-da3c-4f65-a49d-0d055a49cfee
+[2026-06-25 11:46:37.907 INF] CorrelationId: Consent record found in database | ConsentId: 3a18a12d-3536-44fe-b808-ba7ca7afc62c | Status: GRANTED | RequestId: a6bbc74b-da3c-4f65-a49d-0d055a49cfee
+[2026-06-25 11:46:40.178 INF] CorrelationId: Building acknowledgement payload | ConsentId: 3a18a12d-3536-44fe-b808-ba7ca7afc62c | RequestId: a6bbc74b-da3c-4f65-a49d-0d055a49cfee
+[2026-06-25 11:46:44.560 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 3a18a12d-3536-44fe-b808-ba7ca7afc62c | RequestId: a6bbc74b-da3c-4f65-a49d-0d055a49cfee | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-06-25 11:46:58.086 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 3a18a12d-3536-44fe-b808-ba7ca7afc62c | RequestId: a6bbc74b-da3c-4f65-a49d-0d055a49cfee | StatusCode: 202
+[2026-06-25 11:47:07.825 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 3a18a12d-3536-44fe-b808-ba7ca7afc62c
+[2026-06-25 11:47:17.955 INF] CorrelationId:386eaf89d7e7432ba293348cd4d0ee71 HTTP Response | CorrelationId: 386eaf89d7e7432ba293348cd4d0ee71 | StatusCode: 202 | Duration: 155647ms
+[2026-06-25 11:58:20.822 INF] CorrelationId:ee44d322aba74d38badd5915d3a220eb HTTP Request | CorrelationId: ee44d322aba74d38badd5915d3a220eb | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 11:58:22.365 INF] CorrelationId: Received Consent Notify callback | RequestId: 948ab5d2-b98b-42e2-b9b8-99dd684428bd | ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994 | Status: GRANTED | PatientId: dhananjay07@sbx | HIP-ID: IN2010000642_2
+[2026-06-25 11:58:39.296 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 948ab5d2-b98b-42e2-b9b8-99dd684428bd
+[2026-06-25 11:58:39.318 INF] CorrelationId: Fetching consent record from database | ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994 | RequestId: 948ab5d2-b98b-42e2-b9b8-99dd684428bd
+[2026-06-25 11:58:48.643 INF] CorrelationId: Consent record found in database | ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994 | Status: GRANTED | RequestId: 948ab5d2-b98b-42e2-b9b8-99dd684428bd
+[2026-06-25 11:58:49.789 INF] CorrelationId: Building acknowledgement payload | ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994 | RequestId: 948ab5d2-b98b-42e2-b9b8-99dd684428bd
+[2026-06-25 11:58:53.504 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994 | RequestId: 948ab5d2-b98b-42e2-b9b8-99dd684428bd | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-06-25 11:58:58.725 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994 | RequestId: 948ab5d2-b98b-42e2-b9b8-99dd684428bd | StatusCode: 202
+[2026-06-25 11:59:02.156 INF] CorrelationId:afd101e972ff4d6599b672a4751142f8 HTTP Request | CorrelationId: afd101e972ff4d6599b672a4751142f8 | Method: POST | Path: /api/v3/hip/health-information/request | QueryString:  | RemoteIP: ::1
+[2026-06-25 11:59:04.704 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994
+[2026-06-25 11:59:09.441 INF] CorrelationId:ee44d322aba74d38badd5915d3a220eb HTTP Response | CorrelationId: ee44d322aba74d38badd5915d3a220eb | StatusCode: 202 | Duration: 48623ms
+[2026-06-25 11:59:23.444 INF] CorrelationId: Health information request received | RequestId: f1a1b5cd-0f40-4838-bc4e-863e8daeb7e4 | TransactionId: ce757750-d27f-404d-a2d6-de805e8b896f
+[2026-06-25 12:00:37.953 INF] CorrelationId: Inserting health information request | TransactionId: ce757750-d27f-404d-a2d6-de805e8b896f | ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994
+[2026-06-25 12:00:38.039 ERR] CorrelationId: Error inserting health information request | TransactionId: ce757750-d27f-404d-a2d6-de805e8b896f
+System.InvalidOperationException: BeginExecuteNonQuery requires an open and available Connection. The connection's current state is closed.
+   at Microsoft.Data.SqlClient.SqlCommand.ValidateCommand(Boolean isAsync, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteNonQueryInternal(CommandBehavior behavior, AsyncCallback callback, Object stateObject, Int32 timeout, Boolean inRetry, Boolean asyncWrite)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteNonQueryAsync(AsyncCallback callback, Object stateObject)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__193_0(AsyncCallback callback, Object stateObject)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncImpl(Func`3 beginMethod, Func`2 endFunction, Action`1 endAction, Object state, TaskCreationOptions creationOptions)
+   at System.Threading.Tasks.TaskFactory`1.FromAsync(Func`3 beginMethod, Func`2 endMethod, Object state)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQueryAsync(CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthInformationRequestRepository.InsertHealthInformationRequestAsync(HealthInformationRequestEntity entity) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HealthInformationRequestRepository.cs:line 84
+[2026-06-25 12:03:24.684 ERR] CorrelationId: Error processing health information request callback. ConsentId: 18d7921f-c4f7-47f9-a4a9-6271f1934994, TransactionId: ce757750-d27f-404d-a2d6-de805e8b896f
+System.InvalidOperationException: BeginExecuteNonQuery requires an open and available Connection. The connection's current state is closed.
+   at Microsoft.Data.SqlClient.SqlCommand.ValidateCommand(Boolean isAsync, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteNonQueryInternal(CommandBehavior behavior, AsyncCallback callback, Object stateObject, Int32 timeout, Boolean inRetry, Boolean asyncWrite)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteNonQueryAsync(AsyncCallback callback, Object stateObject)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__193_0(AsyncCallback callback, Object stateObject)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncImpl(Func`3 beginMethod, Func`2 endFunction, Action`1 endAction, Object state, TaskCreationOptions creationOptions)
+   at System.Threading.Tasks.TaskFactory`1.FromAsync(Func`3 beginMethod, Func`2 endMethod, Object state)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQueryAsync(CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthInformationRequestRepository.InsertHealthInformationRequestAsync(HealthInformationRequestEntity entity)
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload)
+[2026-06-25 12:03:24.809 INF] CorrelationId: Fetching health information request | TransactionId: ce757750-d27f-404d-a2d6-de805e8b896f
+[2026-06-25 12:03:24.980 ERR] CorrelationId: Error fetching health information request | TransactionId: ce757750-d27f-404d-a2d6-de805e8b896f
+System.InvalidOperationException: BeginExecuteReader requires an open and available Connection. The connection's current state is closed.
+   at Microsoft.Data.SqlClient.SqlCommand.ValidateCommand(Boolean isAsync, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteReaderInternal(CommandBehavior behavior, AsyncCallback callback, Object stateObject, Int32 timeout, Boolean inRetry, Boolean asyncWrite)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_0(AsyncCallback callback, Object stateObject)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncImpl(Func`3 beginMethod, Func`2 endFunction, Action`1 endAction, Object state, TaskCreationOptions creationOptions)
+   at System.Threading.Tasks.TaskFactory`1.FromAsync(Func`3 beginMethod, Func`2 endMethod, Object state)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthInformationRequestRepository.GetByTransactionIdAsync(String transactionId)
+[2026-06-25 12:03:25.053 ERR] CorrelationId: Error updating status to ERROR | TransactionId: ce757750-d27f-404d-a2d6-de805e8b896f
+System.InvalidOperationException: BeginExecuteReader requires an open and available Connection. The connection's current state is closed.
+   at Microsoft.Data.SqlClient.SqlCommand.ValidateCommand(Boolean isAsync, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteReaderInternal(CommandBehavior behavior, AsyncCallback callback, Object stateObject, Int32 timeout, Boolean inRetry, Boolean asyncWrite)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_0(AsyncCallback callback, Object stateObject)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncImpl(Func`3 beginMethod, Func`2 endFunction, Action`1 endAction, Object state, TaskCreationOptions creationOptions)
+   at System.Threading.Tasks.TaskFactory`1.FromAsync(Func`3 beginMethod, Func`2 endMethod, Object state)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthInformationRequestRepository.GetByTransactionIdAsync(String transactionId)
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthInformationRequestRepository.UpdateStatusToErrorAsync(String transactionId, String errorDetails)
+[2026-06-25 12:03:25.183 ERR] CorrelationId: Failed to update request status to ERROR. TransactionId: ce757750-d27f-404d-a2d6-de805e8b896f
+System.InvalidOperationException: BeginExecuteReader requires an open and available Connection. The connection's current state is closed.
+   at Microsoft.Data.SqlClient.SqlCommand.ValidateCommand(Boolean isAsync, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteReaderInternal(CommandBehavior behavior, AsyncCallback callback, Object stateObject, Int32 timeout, Boolean inRetry, Boolean asyncWrite)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_0(AsyncCallback callback, Object stateObject)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncImpl(Func`3 beginMethod, Func`2 endFunction, Action`1 endAction, Object state, TaskCreationOptions creationOptions)
+   at System.Threading.Tasks.TaskFactory`1.FromAsync(Func`3 beginMethod, Func`2 endMethod, Object state)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthInformationRequestRepository.GetByTransactionIdAsync(String transactionId)
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthInformationRequestRepository.UpdateStatusToErrorAsync(String transactionId, String errorDetails)
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload)
+[2026-06-25 12:03:25.322 ERR] CorrelationId: Error processing health information request | RequestId: f1a1b5cd-0f40-4838-bc4e-863e8daeb7e4
+System.InvalidOperationException: BeginExecuteNonQuery requires an open and available Connection. The connection's current state is closed.
+   at Microsoft.Data.SqlClient.SqlCommand.ValidateCommand(Boolean isAsync, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteNonQueryInternal(CommandBehavior behavior, AsyncCallback callback, Object stateObject, Int32 timeout, Boolean inRetry, Boolean asyncWrite)
+   at Microsoft.Data.SqlClient.SqlCommand.BeginExecuteNonQueryAsync(AsyncCallback callback, Object stateObject)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__193_0(AsyncCallback callback, Object stateObject)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncImpl(Func`3 beginMethod, Func`2 endFunction, Action`1 endAction, Object state, TaskCreationOptions creationOptions)
+   at System.Threading.Tasks.TaskFactory`1.FromAsync(Func`3 beginMethod, Func`2 endMethod, Object state)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQueryAsync(CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthInformationRequestRepository.InsertHealthInformationRequestAsync(HealthInformationRequestEntity entity)
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload)
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload)
+   at WEBABDMM2API.Controllers.Callback.ConsentCallbackController.HealthInformationRequest(String authorization, String requestId, String timestamp, String xHipId, Object request)
+[2026-06-25 12:03:25.347 INF] CorrelationId:afd101e972ff4d6599b672a4751142f8 HTTP Response | CorrelationId: afd101e972ff4d6599b672a4751142f8 | StatusCode: 500 | Duration: 263405ms
+[2026-06-25 12:24:47.221 INF] CorrelationId:ca51c7587738416cb83c1f28798ec1cf HTTP Request | CorrelationId: ca51c7587738416cb83c1f28798ec1cf | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 12:24:50.255 INF] CorrelationId: Received Consent Notify callback | RequestId: fc7a8f36-d21e-4bf2-a0b9-f6513d97b871 | ConsentId: 1bd041bd-a1fc-422e-8083-7e7c9f786857 | Status: GRANTED | PatientId: dhananjay07@sbx | HIP-ID: IN2010000642_2
+[2026-06-25 12:24:52.256 INF] CorrelationId: Consent notify callback processed successfully | RequestId: fc7a8f36-d21e-4bf2-a0b9-f6513d97b871
+[2026-06-25 12:24:52.287 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e200f9a6-5c89-4fc1-898b-af0fea63dd46 | AbhaAddress: N/A
+[2026-06-25 12:24:52.514 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e200f9a6-5c89-4fc1-898b-af0fea63dd46 | StatusCode: 200 | Elapsed: 218ms
+[2026-06-25 12:24:52.535 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: e200f9a6-5c89-4fc1-898b-af0fea63dd46
+[2026-06-25 12:24:52.565 INF] CorrelationId: Fetching consent record from database | ConsentId: 1bd041bd-a1fc-422e-8083-7e7c9f786857 | RequestId: fc7a8f36-d21e-4bf2-a0b9-f6513d97b871
+[2026-06-25 12:24:53.658 INF] CorrelationId: Consent record found in database | ConsentId: 1bd041bd-a1fc-422e-8083-7e7c9f786857 | Status: GRANTED | RequestId: fc7a8f36-d21e-4bf2-a0b9-f6513d97b871
+[2026-06-25 12:24:53.667 INF] CorrelationId: Building acknowledgement payload | ConsentId: 1bd041bd-a1fc-422e-8083-7e7c9f786857 | RequestId: fc7a8f36-d21e-4bf2-a0b9-f6513d97b871
+[2026-06-25 12:24:55.465 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 1bd041bd-a1fc-422e-8083-7e7c9f786857 | RequestId: fc7a8f36-d21e-4bf2-a0b9-f6513d97b871 | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-06-25 12:24:57.025 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 1bd041bd-a1fc-422e-8083-7e7c9f786857 | RequestId: fc7a8f36-d21e-4bf2-a0b9-f6513d97b871 | StatusCode: 202
+[2026-06-25 12:24:59.813 INF] CorrelationId:acfacfb73181425797d51bf739a62790 HTTP Request | CorrelationId: acfacfb73181425797d51bf739a62790 | Method: POST | Path: /api/v3/hip/health-information/request | QueryString:  | RemoteIP: ::1
+[2026-06-25 12:24:59.833 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 1bd041bd-a1fc-422e-8083-7e7c9f786857
+[2026-06-25 12:25:01.840 INF] CorrelationId: Health information request received | RequestId: ca17db32-635b-4f7e-83e6-ad33f7b978ac | TransactionId: dfcc8531-275a-4492-9f5c-55caa073a58f
+[2026-06-25 12:25:02.998 INF] CorrelationId:ca51c7587738416cb83c1f28798ec1cf HTTP Response | CorrelationId: ca51c7587738416cb83c1f28798ec1cf | StatusCode: 202 | Duration: 15777ms
+[2026-06-25 12:25:29.650 INF] CorrelationId: Inserting health information request | TransactionId: dfcc8531-275a-4492-9f5c-55caa073a58f | ConsentId: 1bd041bd-a1fc-422e-8083-7e7c9f786857
+[2026-06-25 12:35:04.446 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 12:35:05.503 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 12:35:05.525 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 12:35:05.655 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 12:35:05.687 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 12:35:05.719 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 12:36:01.255 INF] CorrelationId:ce05d481791b4445a6e6ded5ac2ae07c HTTP Request | CorrelationId: ce05d481791b4445a6e6ded5ac2ae07c | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 12:36:04.344 INF] CorrelationId: Received Consent Notify callback | RequestId: 7ffa21de-f327-4dce-a341-a77e3b2d1da8 | ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de | Status: GRANTED | PatientId: dhananjay07@sbx | HIP-ID: IN2010000642_2
+[2026-06-25 12:36:09.771 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 7ffa21de-f327-4dce-a341-a77e3b2d1da8
+[2026-06-25 12:36:09.819 INF] CorrelationId: Fetching consent record from database | ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de | RequestId: 7ffa21de-f327-4dce-a341-a77e3b2d1da8
+[2026-06-25 12:36:12.766 INF] CorrelationId: Consent record found in database | ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de | Status: GRANTED | RequestId: 7ffa21de-f327-4dce-a341-a77e3b2d1da8
+[2026-06-25 12:36:12.776 INF] CorrelationId: Building acknowledgement payload | ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de | RequestId: 7ffa21de-f327-4dce-a341-a77e3b2d1da8
+[2026-06-25 12:36:14.949 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de | RequestId: 7ffa21de-f327-4dce-a341-a77e3b2d1da8 | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-06-25 12:36:16.739 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de | RequestId: 7ffa21de-f327-4dce-a341-a77e3b2d1da8 | StatusCode: 202
+[2026-06-25 12:36:16.782 INF] CorrelationId:bfb3f236ad8d4b8fbe4701c791f9d766 HTTP Request | CorrelationId: bfb3f236ad8d4b8fbe4701c791f9d766 | Method: POST | Path: /api/v3/hip/health-information/request | QueryString:  | RemoteIP: ::1
+[2026-06-25 12:36:21.548 INF] CorrelationId: Health information request received | RequestId: de473b0f-85db-48ee-880d-a4e87819bb84 | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:36:22.849 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de
+[2026-06-25 12:36:22.913 INF] CorrelationId:ce05d481791b4445a6e6ded5ac2ae07c HTTP Response | CorrelationId: ce05d481791b4445a6e6ded5ac2ae07c | StatusCode: 202 | Duration: 21663ms
+[2026-06-25 12:36:38.408 INF] CorrelationId: Inserting health information request | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74 | ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de
+[2026-06-25 12:36:51.950 INF] CorrelationId: Health information request inserted successfully | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:36:56.209 INF] CorrelationId: Health information request validated and stored successfully. ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de, TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74, DateRange: "1926-06-25T12:36:00.8060000+05:30" to "2026-06-25T12:36:00.8060000+05:30"
+[2026-06-25 12:37:00.407 INF] CorrelationId: Sending health information on-request acknowledgement. TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74, RequestId: de473b0f-85db-48ee-880d-a4e87819bb84
+[2026-06-25 12:37:28.985 ERR] CorrelationId: Failed to send health information on-request acknowledgement. TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74, StatusCode: 400, Response: {"error":{"code":"ABDM-1017","message":"Invalid Transaction Id"}}
+[2026-06-25 12:37:31.171 INF] CorrelationId: Fetching health information request | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:37:31.217 WRN] CorrelationId: Health information request not found | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:37:31.224 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:37:33.482 INF] CorrelationId: Health information request processing completed. ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de, TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:37:34.821 INF] CorrelationId: Fetching health data from database | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74 | PatientAbhaAddress: dhananjay07@sbx
+[2026-06-25 12:37:38.842 ERR] CorrelationId: Error processing health information request callback. ConsentId: 2a321033-01fd-4843-81b2-8bafed7689de, TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'MSTPATINDX'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthDataRepository.ExecuteReaderAsync(IDbCommand command) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HealthDataRepository.cs:line 219
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthDataRepository.GetPatinetDetailsRepoDetails(String abhaAddress) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HealthDataRepository.cs:line 39
+   at WEBABDMM2API.Services.Implementations.HealthDataService.PrepareHealthDataMain(String strHITypes, String abhaAddress, DateTime fromDate, DateTime toDate) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HealthDataService.cs:line 53
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 663
+ClientConnectionId:5a677315-b8e8-41f8-9da9-ceda46e2eb0e
+Error Number:208,State:1,Class:16
+[2026-06-25 12:37:38.879 INF] CorrelationId: Fetching health information request | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:37:38.910 WRN] CorrelationId: Health information request not found | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:37:38.998 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: a8507d23-6466-4bac-b3dd-dc15a306de74
+[2026-06-25 12:37:39.068 ERR] CorrelationId: Error processing health information request | RequestId: de473b0f-85db-48ee-880d-a4e87819bb84
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'MSTPATINDX'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthDataRepository.ExecuteReaderAsync(IDbCommand command) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HealthDataRepository.cs:line 219
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthDataRepository.GetPatinetDetailsRepoDetails(String abhaAddress) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HealthDataRepository.cs:line 39
+   at WEBABDMM2API.Services.Implementations.HealthDataService.PrepareHealthDataMain(String strHITypes, String abhaAddress, DateTime fromDate, DateTime toDate) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HealthDataService.cs:line 53
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 663
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 802
+   at WEBABDMM2API.Controllers.Callback.ConsentCallbackController.HealthInformationRequest(String authorization, String requestId, String timestamp, String xHipId, Object request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\Callback\ConsentCallbackController.cs:line 322
+ClientConnectionId:5a677315-b8e8-41f8-9da9-ceda46e2eb0e
+Error Number:208,State:1,Class:16
+[2026-06-25 12:37:39.089 INF] CorrelationId:bfb3f236ad8d4b8fbe4701c791f9d766 HTTP Response | CorrelationId: bfb3f236ad8d4b8fbe4701c791f9d766 | StatusCode: 500 | Duration: 82310ms
+[2026-06-25 12:47:56.813 INF] CorrelationId:1ab89737d5b44f6c81570fc2d9a5b113 HTTP Request | CorrelationId: 1ab89737d5b44f6c81570fc2d9a5b113 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 12:48:02.121 INF] CorrelationId: Received Consent Notify callback | RequestId: ce477931-73fe-4ddc-8e5b-f657c22b4ebe | ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f | Status: GRANTED | PatientId: dhananjay07@sbx | HIP-ID: IN2010000642_2
+[2026-06-25 12:48:06.132 INF] CorrelationId: Consent notify callback processed successfully | RequestId: ce477931-73fe-4ddc-8e5b-f657c22b4ebe
+[2026-06-25 12:48:06.283 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 052c1be0-602c-4676-aee5-1e68d5665afa | AbhaAddress: N/A
+[2026-06-25 12:48:06.482 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 052c1be0-602c-4676-aee5-1e68d5665afa | StatusCode: 200 | Elapsed: 184ms
+[2026-06-25 12:48:06.507 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 052c1be0-602c-4676-aee5-1e68d5665afa
+[2026-06-25 12:48:06.562 INF] CorrelationId: Fetching consent record from database | ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f | RequestId: ce477931-73fe-4ddc-8e5b-f657c22b4ebe
+[2026-06-25 12:48:07.637 INF] CorrelationId: Consent record found in database | ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f | Status: GRANTED | RequestId: ce477931-73fe-4ddc-8e5b-f657c22b4ebe
+[2026-06-25 12:48:07.835 INF] CorrelationId: Building acknowledgement payload | ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f | RequestId: ce477931-73fe-4ddc-8e5b-f657c22b4ebe
+[2026-06-25 12:48:09.043 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f | RequestId: ce477931-73fe-4ddc-8e5b-f657c22b4ebe | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-06-25 12:48:10.751 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f | RequestId: ce477931-73fe-4ddc-8e5b-f657c22b4ebe | StatusCode: 202
+[2026-06-25 12:48:10.774 INF] CorrelationId:3c370ed7fdb94ede958a888dd3eeb8b6 HTTP Request | CorrelationId: 3c370ed7fdb94ede958a888dd3eeb8b6 | Method: POST | Path: /api/v3/hip/health-information/request | QueryString:  | RemoteIP: ::1
+[2026-06-25 12:48:16.523 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f
+[2026-06-25 12:48:20.446 INF] CorrelationId:1ab89737d5b44f6c81570fc2d9a5b113 HTTP Response | CorrelationId: 1ab89737d5b44f6c81570fc2d9a5b113 | StatusCode: 202 | Duration: 23633ms
+[2026-06-25 12:48:21.896 INF] CorrelationId: Health information request received | RequestId: c25a8ad6-e2e3-4404-98a6-c13f84fee251 | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:48:36.736 INF] CorrelationId: Inserting health information request | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d | ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f
+[2026-06-25 12:48:50.418 INF] CorrelationId: Health information request inserted successfully | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:48:55.471 INF] CorrelationId: Health information request validated and stored successfully. ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f, TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d, DateRange: "1926-06-25T12:47:56.5990000+05:30" to "2026-06-25T12:47:56.5990000+05:30"
+[2026-06-25 12:48:55.860 INF] CorrelationId: Sending health information on-request acknowledgement. TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d, RequestId: c25a8ad6-e2e3-4404-98a6-c13f84fee251
+[2026-06-25 12:48:55.941 ERR] CorrelationId: Failed to send health information on-request acknowledgement. TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d, StatusCode: 400, Response: {"error":{"code":"ABDM-1017","message":"Invalid Transaction Id"}}
+[2026-06-25 12:49:00.475 INF] CorrelationId: Fetching health information request | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:49:06.968 WRN] CorrelationId: Health information request not found | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:49:07.461 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:49:09.677 INF] CorrelationId: Health information request processing completed. ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f, TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:49:10.850 INF] CorrelationId: Fetching health data from database | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d | PatientAbhaAddress: dhananjay07@sbx
+[2026-06-25 12:49:14.077 ERR] CorrelationId: Error processing health information request callback. ConsentId: f80b674f-84ae-4eb2-8ffc-52fddfed5a0f, TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'MSTPATINDX'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthDataRepository.ExecuteReaderAsync(IDbCommand command)
+   at WEBABDMM2API.Data.Repositories.Implementations.HealthDataRepository.GetPatinetDetailsRepoDetails(String abhaAddress)
+   at WEBABDMM2API.Services.Implementations.HealthDataService.PrepareHealthDataMain(String strHITypes, String abhaAddress, DateTime fromDate, DateTime toDate)
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload)
+ClientConnectionId:405edb74-dfa7-4f4e-b600-248e3face0a3
+Error Number:208,State:1,Class:16
+[2026-06-25 12:49:14.117 INF] CorrelationId: Fetching health information request | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:49:17.326 WRN] CorrelationId: Health information request not found | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:49:25.391 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: 98adaab4-b40d-47fa-9595-0c4358212b7d
+[2026-06-25 12:54:52.208 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 12:54:53.037 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 12:54:53.059 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 12:54:53.195 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 12:54:53.199 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 12:54:53.203 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 13:19:12.128 INF] CorrelationId:6e1ff6353a7e4471a7639507c456728a HTTP Request | CorrelationId: 6e1ff6353a7e4471a7639507c456728a | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-25 13:19:15.550 INF] CorrelationId: Received Consent Notify callback | RequestId: 8d95ea49-0fa5-47ad-b840-342a52e11a78 | ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426 | Status: GRANTED | PatientId: dhananjay07@sbx | HIP-ID: IN2010000642_2
+[2026-06-25 13:19:20.658 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 8d95ea49-0fa5-47ad-b840-342a52e11a78
+[2026-06-25 13:19:20.730 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 3c096a7b-b990-4fed-90c4-e6d70a90124b | AbhaAddress: N/A
+[2026-06-25 13:19:21.202 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 3c096a7b-b990-4fed-90c4-e6d70a90124b | StatusCode: 200 | Elapsed: 462ms
+[2026-06-25 13:19:21.244 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 3c096a7b-b990-4fed-90c4-e6d70a90124b
+[2026-06-25 13:19:21.315 INF] CorrelationId: Fetching consent record from database | ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426 | RequestId: 8d95ea49-0fa5-47ad-b840-342a52e11a78
+[2026-06-25 13:19:22.406 INF] CorrelationId: Consent record found in database | ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426 | Status: GRANTED | RequestId: 8d95ea49-0fa5-47ad-b840-342a52e11a78
+[2026-06-25 13:19:22.420 INF] CorrelationId: Building acknowledgement payload | ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426 | RequestId: 8d95ea49-0fa5-47ad-b840-342a52e11a78
+[2026-06-25 13:19:23.124 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426 | RequestId: 8d95ea49-0fa5-47ad-b840-342a52e11a78 | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-06-25 13:19:24.220 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426 | RequestId: 8d95ea49-0fa5-47ad-b840-342a52e11a78 | StatusCode: 202
+[2026-06-25 13:19:24.239 INF] CorrelationId:1043ef59c7ee4229b3a659641603d977 HTTP Request | CorrelationId: 1043ef59c7ee4229b3a659641603d977 | Method: POST | Path: /api/v3/hip/health-information/request | QueryString:  | RemoteIP: ::1
+[2026-06-25 13:19:27.558 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426
+[2026-06-25 13:19:28.701 INF] CorrelationId: Health information request received | RequestId: 20eff40f-b534-43f0-a708-6739716da193 | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:19:29.702 INF] CorrelationId:6e1ff6353a7e4471a7639507c456728a HTTP Response | CorrelationId: 6e1ff6353a7e4471a7639507c456728a | StatusCode: 202 | Duration: 17583ms
+[2026-06-25 13:19:36.190 INF] CorrelationId: Inserting health information request | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426
+[2026-06-25 13:20:03.486 INF] CorrelationId: Health information request inserted successfully | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:20:06.468 INF] CorrelationId: Health information request validated and stored successfully. ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426, TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9, DateRange: "1926-06-25T13:19:11.3020000+05:30" to "2026-06-25T13:19:11.3020000+05:30"
+[2026-06-25 13:20:08.810 INF] CorrelationId: Sending health information on-request acknowledgement. TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9, RequestId: 20eff40f-b534-43f0-a708-6739716da193
+[2026-06-25 13:20:49.433 ERR] CorrelationId: Failed to send health information on-request acknowledgement. TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9, StatusCode: 400, Response: {"error":{"code":"ABDM-1017","message":"Invalid Transaction Id"}}
+[2026-06-25 13:20:50.596 INF] CorrelationId: Fetching health information request | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:20:50.708 WRN] CorrelationId: Health information request not found | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:20:50.718 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:20:51.220 INF] CorrelationId: Health information request processing completed. ConsentId: 31155efc-6060-4c79-b31c-e8a76b02e426, TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:20:52.207 INF] CorrelationId: Fetching health data from database | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | PatientAbhaAddress: dhananjay07@sbx
+[2026-06-25 13:22:11.880 INF] CorrelationId: Health data retrieved successfully | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:22:12.744 INF] CorrelationId: Converting health data to FHIR bundle | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:22:26.778 INF] CorrelationId: FHIR bundle created successfully | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | BundleSize: 436
+[2026-06-25 13:22:27.926 INF] CorrelationId: Starting encrypted data push to HIU | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | DataPushUrl: https://apissbx.abdm.gov.in/abha/api/v3/patient-hiu/app/v0.5/health-information/transfer
+[2026-06-25 13:22:39.460 INF] CorrelationId: Starting health data push to HIU | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | DataPushUrl: https://apissbx.abdm.gov.in/abha/api/v3/patient-hiu/app/v0.5/health-information/transfer
+[2026-06-25 13:22:40.139 INF] CorrelationId: Encrypting FHIR bundle | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:22:44.563 INF] CorrelationId: FHIR bundle encrypted successfully | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | EncryptedContentLength: 584
+[2026-06-25 13:22:45.200 INF] CorrelationId: Calculating SHA-256 checksum for encrypted content | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:22:46.984 INF] CorrelationId: Checksum calculated successfully | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | Checksum: d26179a2d24a7b5c173716977870597584709115fef0fe7b406f0944d988df0e
+[2026-06-25 13:22:47.883 INF] CorrelationId: Building health data push request | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:22:50.642 INF] CorrelationId: Data push request built successfully | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:23:01.018 INF] CorrelationId: Sending health data push to HIU | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | URL: https://apissbx.abdm.gov.in/abha/api/v3/patient-hiu/app/v0.5/health-information/transfer
+[2026-06-25 13:23:37.155 ERR] CorrelationId: Failed to push health data to HIU | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | StatusCode: 400 | Response: {"code":"ABDM-7725","message":"Invalid data transfer request with missing keyValue information"}
+[2026-06-25 13:23:43.525 ERR] CorrelationId: Failed to push health data to HIU | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9 | Error: Failed to push health data to HIU
+[2026-06-25 13:23:44.250 INF] CorrelationId: Fetching health information request | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:23:44.357 WRN] CorrelationId: Health information request not found | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:23:44.379 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:23:46.796 INF] CorrelationId: Health information request processed successfully | RequestId: 20eff40f-b534-43f0-a708-6739716da193 | TransactionId: ef5ca40c-a407-4494-9319-c22393047fc9
+[2026-06-25 13:23:49.363 INF] CorrelationId:1043ef59c7ee4229b3a659641603d977 HTTP Response | CorrelationId: 1043ef59c7ee4229b3a659641603d977 | StatusCode: 202 | Duration: 264714ms
+[2026-06-25 19:58:56.904 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-25 19:58:57.610 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-25 19:58:57.643 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-25 19:58:57.784 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-25 19:58:57.794 INF] CorrelationId: Hosting environment: Development
+[2026-06-25 19:58:57.797 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-25 19:59:26.698 INF] CorrelationId:1aba7725dbde4ce297a200ccd3b9d30a HTTP Request | CorrelationId: 1aba7725dbde4ce297a200ccd3b9d30a | Method: POST | Path: /api/v3/hip/patient/care-context/discover | QueryString:  | RemoteIP: ::1
+[2026-06-25 19:59:39.625 INF] CorrelationId: Callback received: Discovery | RequestId: ac22ae8b-6408-4d64-9406-1f3993e66009
+[2026-06-25 19:59:41.785 INF] CorrelationId: Processing Discovery Callback | TransactionId: ac22ae8b-6408-4d64-9406-1f3993e66009
+[2026-06-25 19:59:43.629 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 57be74d0-964a-42fe-8248-d51d8fcb960c | AbhaAddress: N/A
+[2026-06-25 19:59:44.161 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 57be74d0-964a-42fe-8248-d51d8fcb960c | StatusCode: 200 | Elapsed: 522ms
+[2026-06-25 19:59:44.186 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 57be74d0-964a-42fe-8248-d51d8fcb960c
+[2026-06-25 19:59:48.813 INF] CorrelationId: Retrieved 6 linked care contexts for ABHA: dhananjay07@sbx
+[2026-06-25 20:02:55.436 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/user-initiated-linking/v3/patient/care-context/on-discover | RequestId: 1b069ec2-df97-448c-9e5d-88bdf8f7e067 | AbhaAddress: dhananjay07@sbx
+[2026-06-25 20:17:58.535 WRN] CorrelationId: Request was cancelled by the client. Path: /api/v3/hip/patient/care-context/discover

@@ -1,0 +1,170 @@
+[2026-05-14 16:56:06.970 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 16:56:07.784 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 16:56:09.828 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 16:56:10.474 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 16:56:10.591 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 16:56:10.699 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 16:56:46.484 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 16:56:46.935 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 16:56:46.959 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 16:56:47.011 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 16:56:47.027 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 16:56:47.042 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 16:57:00.759 INF] CorrelationId:e0097ffa96754af68ea9235f67757d68 HTTP Request | CorrelationId: e0097ffa96754af68ea9235f67757d68 | Method: GET | Path: / | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:00.790 INF] CorrelationId:e0097ffa96754af68ea9235f67757d68 HTTP Response | CorrelationId: e0097ffa96754af68ea9235f67757d68 | StatusCode: 404 | Duration: 36ms
+[2026-05-14 16:57:11.053 INF] CorrelationId:36db190fd41f4f14903b6df193869967 HTTP Request | CorrelationId: 36db190fd41f4f14903b6df193869967 | Method: GET | Path: /swagger/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:11.069 INF] CorrelationId:36db190fd41f4f14903b6df193869967 HTTP Response | CorrelationId: 36db190fd41f4f14903b6df193869967 | StatusCode: 404 | Duration: 17ms
+[2026-05-14 16:57:49.252 INF] CorrelationId:2a502cd652794b4e87ee71252f1256e5 HTTP Request | CorrelationId: 2a502cd652794b4e87ee71252f1256e5 | Method: GET | Path: /api-docs | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:49.262 INF] CorrelationId:2a502cd652794b4e87ee71252f1256e5 HTTP Response | CorrelationId: 2a502cd652794b4e87ee71252f1256e5 | StatusCode: 301 | Duration: 10ms
+[2026-05-14 16:57:49.282 INF] CorrelationId:c7b97b1b652a4b3988d7c8315c383a1c HTTP Request | CorrelationId: c7b97b1b652a4b3988d7c8315c383a1c | Method: GET | Path: /api-docs/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:49.459 INF] CorrelationId:c7b97b1b652a4b3988d7c8315c383a1c HTTP Response | CorrelationId: c7b97b1b652a4b3988d7c8315c383a1c | StatusCode: 200 | Duration: 177ms
+[2026-05-14 16:57:49.468 INF] CorrelationId:f1b902d97f9047359ad10d1e24e2b4be HTTP Request | CorrelationId: f1b902d97f9047359ad10d1e24e2b4be | Method: GET | Path: /api-docs/swagger-ui-standalone-preset.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:49.464 INF] CorrelationId:947d7ba273c94d068806af4a5d326cb7 HTTP Request | CorrelationId: 947d7ba273c94d068806af4a5d326cb7 | Method: GET | Path: /api-docs/swagger-ui.css | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:49.468 INF] CorrelationId:b12d93f1b30842c0b462daf2ba943d2e HTTP Request | CorrelationId: b12d93f1b30842c0b462daf2ba943d2e | Method: GET | Path: /api-docs/swagger-ui-bundle.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:49.626 INF] CorrelationId:f1b902d97f9047359ad10d1e24e2b4be HTTP Response | CorrelationId: f1b902d97f9047359ad10d1e24e2b4be | StatusCode: 200 | Duration: 157ms
+[2026-05-14 16:57:49.723 INF] CorrelationId:947d7ba273c94d068806af4a5d326cb7 HTTP Response | CorrelationId: 947d7ba273c94d068806af4a5d326cb7 | StatusCode: 200 | Duration: 259ms
+[2026-05-14 16:57:49.777 INF] CorrelationId:a4231fa96e6a412c854e46d73208921d HTTP Request | CorrelationId: a4231fa96e6a412c854e46d73208921d | Method: GET | Path: /api-docs/swagger-ui-standalone-preset.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:49.797 INF] CorrelationId:b12d93f1b30842c0b462daf2ba943d2e HTTP Response | CorrelationId: b12d93f1b30842c0b462daf2ba943d2e | StatusCode: 200 | Duration: 329ms
+[2026-05-14 16:57:49.809 INF] CorrelationId:a4231fa96e6a412c854e46d73208921d HTTP Response | CorrelationId: a4231fa96e6a412c854e46d73208921d | StatusCode: 200 | Duration: 31ms
+[2026-05-14 16:57:49.942 INF] CorrelationId:f608c6c720ae4b1d90b346fcf2196910 HTTP Request | CorrelationId: f608c6c720ae4b1d90b346fcf2196910 | Method: GET | Path: /api-docs/favicon-32x32.png | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:49.961 INF] CorrelationId:f608c6c720ae4b1d90b346fcf2196910 HTTP Response | CorrelationId: f608c6c720ae4b1d90b346fcf2196910 | StatusCode: 200 | Duration: 18ms
+[2026-05-14 16:57:50.060 INF] CorrelationId:44f0e63bd97d45f18f2d1d09b03527e8 HTTP Request | CorrelationId: 44f0e63bd97d45f18f2d1d09b03527e8 | Method: GET | Path: /api-docs/swagger-ui-bundle.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:57:50.078 INF] CorrelationId:44f0e63bd97d45f18f2d1d09b03527e8 HTTP Response | CorrelationId: 44f0e63bd97d45f18f2d1d09b03527e8 | StatusCode: 200 | Duration: 17ms
+[2026-05-14 16:58:12.357 INF] CorrelationId:ae7b6181e61744c2b9e6442b8a50612a HTTP Request | CorrelationId: ae7b6181e61744c2b9e6442b8a50612a | Method: GET | Path: /api-docs/swagger-ui.css | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:12.362 INF] CorrelationId:e829cb35c88746e2a7cb1e5107f40f14 HTTP Request | CorrelationId: e829cb35c88746e2a7cb1e5107f40f14 | Method: GET | Path: /.well-known/appspecific/com.chrome.devtools.json | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:12.371 INF] CorrelationId:ae7b6181e61744c2b9e6442b8a50612a HTTP Response | CorrelationId: ae7b6181e61744c2b9e6442b8a50612a | StatusCode: 200 | Duration: 14ms
+[2026-05-14 16:58:12.377 INF] CorrelationId:e829cb35c88746e2a7cb1e5107f40f14 HTTP Response | CorrelationId: e829cb35c88746e2a7cb1e5107f40f14 | StatusCode: 404 | Duration: 15ms
+[2026-05-14 16:58:14.970 INF] CorrelationId:3f01944ab9b84da897a70e215e17233c HTTP Request | CorrelationId: 3f01944ab9b84da897a70e215e17233c | Method: GET | Path: /api-docs/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:14.979 INF] CorrelationId:3f01944ab9b84da897a70e215e17233c HTTP Response | CorrelationId: 3f01944ab9b84da897a70e215e17233c | StatusCode: 200 | Duration: 9ms
+[2026-05-14 16:58:15.018 INF] CorrelationId:95c21c7e9eaf40e786644a9909bedd4a HTTP Request | CorrelationId: 95c21c7e9eaf40e786644a9909bedd4a | Method: GET | Path: /api-docs/swagger-ui.css | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:15.027 INF] CorrelationId:63361a5a173849d6b49cb3ddf7de1bde HTTP Request | CorrelationId: 63361a5a173849d6b49cb3ddf7de1bde | Method: GET | Path: /api-docs/swagger-ui-bundle.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:15.029 INF] CorrelationId:5ad5333901514ec3994bbd58377f1c18 HTTP Request | CorrelationId: 5ad5333901514ec3994bbd58377f1c18 | Method: GET | Path: /.well-known/appspecific/com.chrome.devtools.json | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:15.027 INF] CorrelationId:3f8a0d84e1fb49a6b92bee89cbc1f332 HTTP Request | CorrelationId: 3f8a0d84e1fb49a6b92bee89cbc1f332 | Method: GET | Path: /api-docs/swagger-ui-standalone-preset.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:15.180 INF] CorrelationId:95c21c7e9eaf40e786644a9909bedd4a HTTP Response | CorrelationId: 95c21c7e9eaf40e786644a9909bedd4a | StatusCode: 200 | Duration: 162ms
+[2026-05-14 16:58:15.206 INF] CorrelationId:63361a5a173849d6b49cb3ddf7de1bde HTTP Response | CorrelationId: 63361a5a173849d6b49cb3ddf7de1bde | StatusCode: 200 | Duration: 179ms
+[2026-05-14 16:58:15.210 INF] CorrelationId:5ad5333901514ec3994bbd58377f1c18 HTTP Response | CorrelationId: 5ad5333901514ec3994bbd58377f1c18 | StatusCode: 404 | Duration: 181ms
+[2026-05-14 16:58:15.228 INF] CorrelationId:3f8a0d84e1fb49a6b92bee89cbc1f332 HTTP Response | CorrelationId: 3f8a0d84e1fb49a6b92bee89cbc1f332 | StatusCode: 200 | Duration: 201ms
+[2026-05-14 16:58:15.247 INF] CorrelationId:fa4de5dcb57140ffbed68813b10d9886 HTTP Request | CorrelationId: fa4de5dcb57140ffbed68813b10d9886 | Method: GET | Path: /api-docs/swagger-ui-bundle.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:15.268 INF] CorrelationId:5a2738c618364118974470eae194e5bf HTTP Request | CorrelationId: 5a2738c618364118974470eae194e5bf | Method: GET | Path: /api-docs/swagger-ui-standalone-preset.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:15.283 INF] CorrelationId:fa4de5dcb57140ffbed68813b10d9886 HTTP Response | CorrelationId: fa4de5dcb57140ffbed68813b10d9886 | StatusCode: 200 | Duration: 36ms
+[2026-05-14 16:58:15.290 INF] CorrelationId:5a2738c618364118974470eae194e5bf HTTP Response | CorrelationId: 5a2738c618364118974470eae194e5bf | StatusCode: 200 | Duration: 21ms
+[2026-05-14 16:58:15.342 INF] CorrelationId:de2e86ce4d184022a4b45c83da363f9e HTTP Request | CorrelationId: de2e86ce4d184022a4b45c83da363f9e | Method: GET | Path: /api-docs/favicon-32x32.png | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:58:15.352 INF] CorrelationId:de2e86ce4d184022a4b45c83da363f9e HTTP Response | CorrelationId: de2e86ce4d184022a4b45c83da363f9e | StatusCode: 200 | Duration: 10ms
+[2026-05-14 16:59:12.935 INF] CorrelationId:2485b3515a744d91b866abae831405fc HTTP Request | CorrelationId: 2485b3515a744d91b866abae831405fc | Method: GET | Path: /api-docs/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:12.948 INF] CorrelationId:2485b3515a744d91b866abae831405fc HTTP Response | CorrelationId: 2485b3515a744d91b866abae831405fc | StatusCode: 200 | Duration: 13ms
+[2026-05-14 16:59:12.975 INF] CorrelationId:579376dbc7b34c59b96ae82ed2f8d4bb HTTP Request | CorrelationId: 579376dbc7b34c59b96ae82ed2f8d4bb | Method: GET | Path: /api-docs/swagger-ui.css | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:12.976 INF] CorrelationId:cca853d920034e2e9fec818ae7325ebd HTTP Request | CorrelationId: cca853d920034e2e9fec818ae7325ebd | Method: GET | Path: /api-docs/swagger-ui-standalone-preset.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:12.976 INF] CorrelationId:d752ea74a6d0468db813842681608ab1 HTTP Request | CorrelationId: d752ea74a6d0468db813842681608ab1 | Method: GET | Path: /api-docs/swagger-ui-bundle.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:13.031 INF] CorrelationId:579376dbc7b34c59b96ae82ed2f8d4bb HTTP Response | CorrelationId: 579376dbc7b34c59b96ae82ed2f8d4bb | StatusCode: 200 | Duration: 55ms
+[2026-05-14 16:59:13.041 INF] CorrelationId:cca853d920034e2e9fec818ae7325ebd HTTP Response | CorrelationId: cca853d920034e2e9fec818ae7325ebd | StatusCode: 200 | Duration: 65ms
+[2026-05-14 16:59:13.056 INF] CorrelationId:d752ea74a6d0468db813842681608ab1 HTTP Response | CorrelationId: d752ea74a6d0468db813842681608ab1 | StatusCode: 200 | Duration: 80ms
+[2026-05-14 16:59:14.042 INF] CorrelationId:a4542fabe9be41eb87adebd4d3d02561 HTTP Request | CorrelationId: a4542fabe9be41eb87adebd4d3d02561 | Method: GET | Path: /api-docs/swagger-ui-standalone-preset.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:14.043 INF] CorrelationId:918c721084c54eeeae67eb1604c9c2df HTTP Request | CorrelationId: 918c721084c54eeeae67eb1604c9c2df | Method: GET | Path: /api-docs/swagger-ui-bundle.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:14.102 INF] CorrelationId:a4542fabe9be41eb87adebd4d3d02561 HTTP Response | CorrelationId: a4542fabe9be41eb87adebd4d3d02561 | StatusCode: 200 | Duration: 59ms
+[2026-05-14 16:59:14.122 INF] CorrelationId:918c721084c54eeeae67eb1604c9c2df HTTP Response | CorrelationId: 918c721084c54eeeae67eb1604c9c2df | StatusCode: 200 | Duration: 79ms
+[2026-05-14 16:59:24.967 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 16:59:25.925 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 16:59:26.083 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 16:59:26.253 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 16:59:26.332 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 16:59:26.343 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 16:59:27.741 INF] CorrelationId:d1a441eca63d46a3a49f9ed8d3b28e13 HTTP Request | CorrelationId: d1a441eca63d46a3a49f9ed8d3b28e13 | Method: GET | Path: /api-docs/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:27.775 INF] CorrelationId:d1a441eca63d46a3a49f9ed8d3b28e13 HTTP Response | CorrelationId: d1a441eca63d46a3a49f9ed8d3b28e13 | StatusCode: 404 | Duration: 42ms
+[2026-05-14 16:59:29.334 INF] CorrelationId:afbe269b46ef448789600cf4afc0391e HTTP Request | CorrelationId: afbe269b46ef448789600cf4afc0391e | Method: GET | Path: /api-docs/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:29.438 INF] CorrelationId:afbe269b46ef448789600cf4afc0391e HTTP Response | CorrelationId: afbe269b46ef448789600cf4afc0391e | StatusCode: 404 | Duration: 103ms
+[2026-05-14 16:59:34.796 INF] CorrelationId:8e5832be7f46468f9f94ed8dc1f8a4aa HTTP Request | CorrelationId: 8e5832be7f46468f9f94ed8dc1f8a4aa | Method: GET | Path: /api-docs/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 16:59:34.818 INF] CorrelationId:8e5832be7f46468f9f94ed8dc1f8a4aa HTTP Response | CorrelationId: 8e5832be7f46468f9f94ed8dc1f8a4aa | StatusCode: 404 | Duration: 22ms
+[2026-05-14 16:59:58.619 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 16:59:58.833 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 16:59:58.840 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 16:59:58.899 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 16:59:58.901 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 16:59:58.902 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 17:01:51.311 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 17:01:51.937 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 17:01:51.953 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 17:01:52.115 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 17:01:52.133 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 17:01:52.143 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 17:03:11.341 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 17:03:11.572 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 17:03:11.580 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 17:03:11.626 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 17:03:11.636 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 17:03:11.641 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 17:03:23.351 INF] CorrelationId:228eb4bdeb134190b3c14fe3af770b42 HTTP Request | CorrelationId: 228eb4bdeb134190b3c14fe3af770b42 | Method: GET | Path: /swagger/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 17:03:23.629 INF] CorrelationId:228eb4bdeb134190b3c14fe3af770b42 HTTP Response | CorrelationId: 228eb4bdeb134190b3c14fe3af770b42 | StatusCode: 200 | Duration: 283ms
+[2026-05-14 17:03:23.693 INF] CorrelationId:e2e6433622cc4c84a15878ba1bea7201 HTTP Request | CorrelationId: e2e6433622cc4c84a15878ba1bea7201 | Method: GET | Path: /swagger/swagger-ui.css | QueryString:  | RemoteIP: ::1
+[2026-05-14 17:03:23.696 INF] CorrelationId:2eff1fda25754becbdbfb10ec14e49b2 HTTP Request | CorrelationId: 2eff1fda25754becbdbfb10ec14e49b2 | Method: GET | Path: /swagger/swagger-ui-standalone-preset.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 17:03:23.693 INF] CorrelationId:5e5bd41b6dab44c5ae75127877bdddbf HTTP Request | CorrelationId: 5e5bd41b6dab44c5ae75127877bdddbf | Method: GET | Path: /swagger/swagger-ui-bundle.js | QueryString:  | RemoteIP: ::1
+[2026-05-14 17:03:23.899 INF] CorrelationId:e2e6433622cc4c84a15878ba1bea7201 HTTP Response | CorrelationId: e2e6433622cc4c84a15878ba1bea7201 | StatusCode: 200 | Duration: 205ms
+[2026-05-14 17:03:23.926 INF] CorrelationId:2eff1fda25754becbdbfb10ec14e49b2 HTTP Response | CorrelationId: 2eff1fda25754becbdbfb10ec14e49b2 | StatusCode: 200 | Duration: 230ms
+[2026-05-14 17:03:23.976 INF] CorrelationId:5e5bd41b6dab44c5ae75127877bdddbf HTTP Response | CorrelationId: 5e5bd41b6dab44c5ae75127877bdddbf | StatusCode: 200 | Duration: 283ms
+[2026-05-14 17:03:24.248 INF] CorrelationId:a7c2c68a8431464a8e8e7500ecc1e05d HTTP Request | CorrelationId: a7c2c68a8431464a8e8e7500ecc1e05d | Method: GET | Path: /swagger/favicon-32x32.png | QueryString:  | RemoteIP: ::1
+[2026-05-14 17:03:24.497 INF] CorrelationId:a7c2c68a8431464a8e8e7500ecc1e05d HTTP Response | CorrelationId: a7c2c68a8431464a8e8e7500ecc1e05d | StatusCode: 200 | Duration: 249ms
+[2026-05-14 17:11:24.482 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 17:11:25.173 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 17:11:25.193 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 17:11:25.334 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 17:11:25.375 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 17:11:25.381 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 17:16:38.502 INF] CorrelationId:8d880008f13a47ce829949f100ff0f8f HTTP Request | CorrelationId: 8d880008f13a47ce829949f100ff0f8f | Method: GET | Path: /favicon.ico | QueryString:  | RemoteIP: ::1
+[2026-05-14 17:16:38.571 INF] CorrelationId:8d880008f13a47ce829949f100ff0f8f HTTP Response | CorrelationId: 8d880008f13a47ce829949f100ff0f8f | StatusCode: 404 | Duration: 82ms
+[2026-05-14 17:19:47.208 INF] CorrelationId:b7551266a4684c9ba88a59dfab1a9b00 HTTP Request | CorrelationId: b7551266a4684c9ba88a59dfab1a9b00 | Method: GET | Path: /api-docs/index.html | QueryString:  | RemoteIP: ::1
+[2026-05-14 17:19:47.237 INF] CorrelationId:b7551266a4684c9ba88a59dfab1a9b00 HTTP Response | CorrelationId: b7551266a4684c9ba88a59dfab1a9b00 | StatusCode: 404 | Duration: 33ms
+[2026-05-14 19:56:31.138 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 19:56:31.975 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 19:56:32.094 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 19:56:32.251 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 19:56:32.283 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 19:56:32.296 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 20:03:52.765 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-14 20:03:53.616 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-14 20:03:53.645 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-14 20:03:53.867 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-14 20:03:53.967 INF] CorrelationId: Hosting environment: Development
+[2026-05-14 20:03:54.043 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-14 20:31:43.622 INF] CorrelationId:7507fe87a7d74e069a8b563fa0e52242 HTTP Request | CorrelationId: 7507fe87a7d74e069a8b563fa0e52242 | Method: GET | Path: / | QueryString:  | RemoteIP: ::1
+[2026-05-14 20:31:43.768 INF] CorrelationId:7507fe87a7d74e069a8b563fa0e52242 HTTP Response | CorrelationId: 7507fe87a7d74e069a8b563fa0e52242 | StatusCode: 404 | Duration: 187ms
+[2026-05-14 20:31:54.952 INF] CorrelationId:7cc643bb0ccd4583b0fb756ddf1d51da HTTP Request | CorrelationId: 7cc643bb0ccd4583b0fb756ddf1d51da | Method: POST | Path: /api/v1/Authorization/session-token | QueryString:  | RemoteIP: ::1
+[2026-05-14 21:19:18.331 ERR] CorrelationId:7cc643bb0ccd4583b0fb756ddf1d51da Unhandled exception | CorrelationId: 7cc643bb0ccd4583b0fb756ddf1d51da | Path: /api/v1/Authorization/session-token | Method: POST
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at WEBABDMM2API.Data.Repositories.Implementations.SessionTokenRepository.GetLatestActiveTokenAsync()
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.GetSessionTokenAsync()
+   at WEBABDMM2API.Controllers.Authorization.AuthorizationController.GetSessionToken()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context)
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context)
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+[2026-05-14 21:19:26.361 INF] CorrelationId:af85d7296c1c46a39fdcf9196d81ef00 HTTP Request | CorrelationId: af85d7296c1c46a39fdcf9196d81ef00 | Method: POST | Path: /api/v1/Authorization/session-token | QueryString:  | RemoteIP: ::1

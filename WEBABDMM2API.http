@@ -1,0 +1,6 @@
+@WEBABDMM2API_HostAddress = http://localhost:5119
+
+GET {{WEBABDMM2API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

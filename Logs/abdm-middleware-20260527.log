@@ -1,0 +1,32 @@
+[2026-05-27 10:42:26.405 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-27 10:42:27.007 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-27 10:42:27.330 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-27 10:42:27.438 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-27 10:42:27.551 INF] CorrelationId: Hosting environment: Development
+[2026-05-27 10:42:27.721 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-27 10:53:41.319 INF] CorrelationId:85721ef0b88a469da31fc7f4b6cd23db HTTP Request | CorrelationId: 85721ef0b88a469da31fc7f4b6cd23db | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-05-27 10:53:41.350 INF] CorrelationId:85721ef0b88a469da31fc7f4b6cd23db HTTP Response | CorrelationId: 85721ef0b88a469da31fc7f4b6cd23db | StatusCode: 404 | Duration: 38ms
+[2026-05-27 10:54:05.726 INF] CorrelationId:fc815669726a4db19714f42a2b38ae59 HTTP Request | CorrelationId: fc815669726a4db19714f42a2b38ae59 | Method: POST | Path: /api/v3/hip/patient/care-context/discover | QueryString:  | RemoteIP: ::1
+[2026-05-27 10:54:12.266 INF] CorrelationId: Callback received: Discovery | RequestId: 81b50ecc-08fd-40fb-930b-053ed6abc2a5
+[2026-05-27 10:54:15.075 INF] CorrelationId: Processing Discovery Callback | TransactionId: 81b50ecc-08fd-40fb-930b-053ed6abc2a5
+[2026-05-27 10:54:16.940 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 24ce4a16-8d1a-408f-96d0-7eac4a56e410 | AbhaAddress: N/A
+[2026-05-27 10:54:17.241 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 24ce4a16-8d1a-408f-96d0-7eac4a56e410 | StatusCode: 200 | Elapsed: 289ms
+[2026-05-27 10:54:17.254 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 24ce4a16-8d1a-408f-96d0-7eac4a56e410
+[2026-05-27 10:54:23.634 INF] CorrelationId: Retrieved 2 linked care contexts for ABHA: dhananjay07@sbx
+[2026-05-27 10:54:33.444 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/user-initiated-linking/v3/patient/care-context/on-discover | RequestId: 4ada98b4-4853-449d-92e3-2294d09835ab | AbhaAddress: dhananjay07@sbx
+[2026-05-27 10:55:32.332 ERR] CorrelationId: on-discover response failed | RequestId: 4ada98b4-4853-449d-92e3-2294d09835ab | Response: {"error":{"code":"ABDM-9999: ","message":"Invalid Response"}}
+[2026-05-27 10:55:36.740 ERR] CorrelationId: Failed to process discovery callback | TransactionId: 81b50ecc-08fd-40fb-930b-053ed6abc2a5
+[2026-05-27 10:55:36.774 INF] CorrelationId:fc815669726a4db19714f42a2b38ae59 HTTP Response | CorrelationId: fc815669726a4db19714f42a2b38ae59 | StatusCode: 400 | Duration: 91048ms
+[2026-05-27 11:24:46.679 INF] CorrelationId:1766540fe0aa46e480a6edad89db8950 HTTP Request | CorrelationId: 1766540fe0aa46e480a6edad89db8950 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-27 11:24:47.072 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 46f4131d-79b1-487d-9ebe-2462ae8065e1 | AbhaAddress: N/A
+[2026-05-27 11:24:47.309 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 46f4131d-79b1-487d-9ebe-2462ae8065e1 | StatusCode: 200 | Elapsed: 225ms
+[2026-05-27 11:24:47.325 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 46f4131d-79b1-487d-9ebe-2462ae8065e1
+[2026-05-27 11:24:49.142 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-27 11:24:49.415 INF] CorrelationId:1766540fe0aa46e480a6edad89db8950 HTTP Response | CorrelationId: 1766540fe0aa46e480a6edad89db8950 | StatusCode: 202 | Duration: 2740ms
+[2026-05-27 11:45:23.192 INF] CorrelationId:483a73622b04473899cdf3f08e5e6ad8 HTTP Request | CorrelationId: 483a73622b04473899cdf3f08e5e6ad8 | Method: POST | Path: /api/v3/hip/patient/care-context/discover | QueryString:  | RemoteIP: ::1
+[2026-05-27 11:47:44.869 INF] CorrelationId: Callback received: Discovery | RequestId: 312d5f76-d8e3-42f2-a3e6-ce6ef74bb400
+[2026-05-27 11:47:46.094 INF] CorrelationId: Processing Discovery Callback | TransactionId: 312d5f76-d8e3-42f2-a3e6-ce6ef74bb400
+[2026-05-27 11:47:47.332 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e12b2091-31c2-4760-9cbd-aacc3bc0268c | AbhaAddress: N/A
+[2026-05-27 11:47:47.574 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e12b2091-31c2-4760-9cbd-aacc3bc0268c | StatusCode: 200 | Elapsed: 234ms
+[2026-05-27 11:47:47.587 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: e12b2091-31c2-4760-9cbd-aacc3bc0268c
+[2026-05-27 11:47:52.652 INF] CorrelationId: Retrieved 2 linked care contexts for ABHA: dhananjay07@sbx

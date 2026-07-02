@@ -1,0 +1,233 @@
+[2026-06-26 10:34:01.605 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-26 10:34:02.250 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-26 10:34:02.692 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-26 10:34:02.821 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-26 10:34:02.838 INF] CorrelationId: Hosting environment: Development
+[2026-06-26 10:34:02.850 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-26 10:34:25.811 INF] CorrelationId:c68775ed3e8e4cbf9295433819c7fab9 HTTP Request | CorrelationId: c68775ed3e8e4cbf9295433819c7fab9 | Method: GET | Path: / | QueryString:  | RemoteIP: ::1
+[2026-06-26 10:34:25.850 INF] CorrelationId:c68775ed3e8e4cbf9295433819c7fab9 HTTP Response | CorrelationId: c68775ed3e8e4cbf9295433819c7fab9 | StatusCode: 404 | Duration: 45ms
+[2026-06-26 10:34:29.430 ERR] CorrelationId: An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate Operation for action - WEBABDMM2API.Controllers.Callback.HiuConsentCallbackController.OnConsentNotifyAsync (WEBABDMM2API). See inner exception
+ ---> Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate schema for type - WEBABDMM2API.Models.Response.HiuConsentNotifyCallbackRequest. See inner exception
+ ---> System.InvalidOperationException: Can't use schemaId "$ConsentNotification" for type "$WEBABDMM2API.Models.Response.ConsentNotification". The same schemaId is already used for type "$WEBABDMM2API.Models.Request.ConsentNotification"
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaRepository.RegisterType(Type type, String schemaId)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateReferencedSchema(DataContract dataContract, SchemaRepository schemaRepository, Func`1 definitionFactory)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateConcreteSchema(DataContract dataContract, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateSchemaForMember(Type modelType, SchemaRepository schemaRepository, MemberInfo memberInfo, DataProperty dataProperty)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.CreateObjectSchema(DataContract dataContract, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.<>c__DisplayClass10_0.<GenerateConcreteSchema>b__3()
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateReferencedSchema(DataContract dataContract, SchemaRepository schemaRepository, Func`1 definitionFactory)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateConcreteSchema(DataContract dataContract, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateSchemaForParameter(Type modelType, SchemaRepository schemaRepository, ParameterInfo parameterInfo, ApiParameterRouteInfo routeInfo)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateSchema(Type modelType, SchemaRepository schemaRepository, MemberInfo memberInfo, ParameterInfo parameterInfo, ApiParameterRouteInfo routeInfo)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateSchema(Type type, SchemaRepository schemaRepository, PropertyInfo propertyInfo, ParameterInfo parameterInfo, ApiParameterRouteInfo routeInfo)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateSchema(Type type, SchemaRepository schemaRepository, PropertyInfo propertyInfo, ParameterInfo parameterInfo, ApiParameterRouteInfo routeInfo)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateRequestBodyFromBodyParameter(ApiDescription apiDescription, SchemaRepository schemaRepository, ApiParameterDescription bodyParameter)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateRequestBody(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperation(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperation(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WEBABDMM2API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\CorrelationIdMiddleware.cs:line 26
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2026-06-26 10:35:02.624 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-26 10:35:03.340 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-26 10:35:03.355 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-26 10:35:03.469 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-26 10:35:03.473 INF] CorrelationId: Hosting environment: Development
+[2026-06-26 10:35:03.476 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-26 10:35:22.162 ERR] CorrelationId: An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate Operation for action - WEBABDMM2API.Controllers.Callback.HiuConsentCallbackController.OnConsentNotifyAsync (WEBABDMM2API). See inner exception
+ ---> Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate schema for type - WEBABDMM2API.Models.Response.HiuConsentNotifyCallbackRequest. See inner exception
+ ---> System.InvalidOperationException: Can't use schemaId "$ConsentNotification" for type "$WEBABDMM2API.Models.Response.ConsentNotification". The same schemaId is already used for type "$WEBABDMM2API.Models.Request.ConsentNotification"
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaRepository.RegisterType(Type type, String schemaId)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateReferencedSchema(DataContract dataContract, SchemaRepository schemaRepository, Func`1 definitionFactory)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateConcreteSchema(DataContract dataContract, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateSchemaForMember(Type modelType, SchemaRepository schemaRepository, MemberInfo memberInfo, DataProperty dataProperty)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.CreateObjectSchema(DataContract dataContract, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.<>c__DisplayClass10_0.<GenerateConcreteSchema>b__3()
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateReferencedSchema(DataContract dataContract, SchemaRepository schemaRepository, Func`1 definitionFactory)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateConcreteSchema(DataContract dataContract, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateSchemaForParameter(Type modelType, SchemaRepository schemaRepository, ParameterInfo parameterInfo, ApiParameterRouteInfo routeInfo)
+   at Swashbuckle.AspNetCore.SwaggerGen.SchemaGenerator.GenerateSchema(Type modelType, SchemaRepository schemaRepository, MemberInfo memberInfo, ParameterInfo parameterInfo, ApiParameterRouteInfo routeInfo)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateSchema(Type type, SchemaRepository schemaRepository, PropertyInfo propertyInfo, ParameterInfo parameterInfo, ApiParameterRouteInfo routeInfo)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateSchema(Type type, SchemaRepository schemaRepository, PropertyInfo propertyInfo, ParameterInfo parameterInfo, ApiParameterRouteInfo routeInfo)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateRequestBodyFromBodyParameter(ApiDescription apiDescription, SchemaRepository schemaRepository, ApiParameterDescription bodyParameter)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateRequestBody(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperation(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperation(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WEBABDMM2API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\CorrelationIdMiddleware.cs:line 26
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2026-06-26 10:41:50.864 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-26 10:41:51.138 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-26 10:41:51.162 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-26 10:41:51.214 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-26 10:41:51.344 INF] CorrelationId: Hosting environment: Development
+[2026-06-26 10:41:51.348 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-26 12:35:52.246 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-26 12:35:53.080 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-26 12:35:55.206 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-26 12:35:57.258 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-26 12:35:57.261 INF] CorrelationId: Hosting environment: Development
+[2026-06-26 12:35:57.263 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-26 17:10:20.939 INF] CorrelationId:a227a32d619c4a43803ad09783308e77 HTTP Request | CorrelationId: a227a32d619c4a43803ad09783308e77 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-06-26 17:10:21.530 INF] CorrelationId:a227a32d619c4a43803ad09783308e77 HTTP Response | CorrelationId: a227a32d619c4a43803ad09783308e77 | StatusCode: 400 | Duration: 620ms
+[2026-06-26 17:13:23.967 INF] CorrelationId:efa92c2d5e9444068e380816ac19b166 HTTP Request | CorrelationId: efa92c2d5e9444068e380816ac19b166 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-06-26 17:13:24.053 INF] CorrelationId:efa92c2d5e9444068e380816ac19b166 Initiating consent request | PatientAbha: dhananjay07@sbx | HipId: IN2010000642_2 | CorrelationId: efa92c2d5e9444068e380816ac19b166
+[2026-06-26 17:13:25.317 ERR] CorrelationId: Error inserting consent request | RequestId: c5dbf6ab-57c5-4071-93c3-1cf2e0fef3ed
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'ConsentRequests'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HiuConsentRepository.InsertConsentRequestAsync(ConsentRequestEntity entity) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HiuConsentRepository.cs:line 75
+ClientConnectionId:30a1e7de-8887-4ada-90ff-a6aa7a560815
+Error Number:208,State:1,Class:16
+[2026-06-26 17:13:25.506 ERR] CorrelationId: Error initiating consent request
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'ConsentRequests'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HiuConsentRepository.InsertConsentRequestAsync(ConsentRequestEntity entity) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HiuConsentRepository.cs:line 75
+   at WEBABDMM2API.Services.Implementations.HiuConsentService.InitiateConsentRequestAsync(HiuConsentInitiateRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HiuConsentService.cs:line 104
+ClientConnectionId:30a1e7de-8887-4ada-90ff-a6aa7a560815
+Error Number:208,State:1,Class:16
+[2026-06-26 17:13:25.549 INF] CorrelationId:efa92c2d5e9444068e380816ac19b166 HTTP Response | CorrelationId: efa92c2d5e9444068e380816ac19b166 | StatusCode: 500 | Duration: 1582ms
+[2026-06-26 18:15:24.409 INF] CorrelationId:c6c2cb8a901747c793f616e3f4af025f HTTP Request | CorrelationId: c6c2cb8a901747c793f616e3f4af025f | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-06-26 18:15:31.822 INF] CorrelationId:c6c2cb8a901747c793f616e3f4af025f Initiating consent request | PatientAbha: dhananjay07@sbx | HipId: IN2010000642_2 | CorrelationId: c6c2cb8a901747c793f616e3f4af025f
+[2026-06-26 18:23:14.425 ERR] CorrelationId: Error inserting consent request | RequestId: ccf9a37f-a0d6-4a76-b472-076efcf6fc6e
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'ConsentRequests'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HiuConsentRepository.InsertConsentRequestAsync(ConsentRequestEntity entity) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HiuConsentRepository.cs:line 75
+ClientConnectionId:b5fe6e51-18b8-4ea3-9d1d-2c0e75d3fb6b
+Error Number:208,State:1,Class:16
+[2026-06-26 18:23:14.659 ERR] CorrelationId: Error initiating consent request
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'ConsentRequests'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.HiuConsentRepository.InsertConsentRequestAsync(ConsentRequestEntity entity) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\HiuConsentRepository.cs:line 75
+   at WEBABDMM2API.Services.Implementations.HiuConsentService.InitiateConsentRequestAsync(HiuConsentInitiateRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HiuConsentService.cs:line 104
+ClientConnectionId:b5fe6e51-18b8-4ea3-9d1d-2c0e75d3fb6b
+Error Number:208,State:1,Class:16
+[2026-06-26 18:23:14.686 INF] CorrelationId:c6c2cb8a901747c793f616e3f4af025f HTTP Response | CorrelationId: c6c2cb8a901747c793f616e3f4af025f | StatusCode: 500 | Duration: 470289ms
+[2026-06-26 18:23:31.424 INF] CorrelationId:e9c8fe7e2f14499991697f91054a23e9 HTTP Request | CorrelationId: e9c8fe7e2f14499991697f91054a23e9 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-06-26 18:23:33.944 INF] CorrelationId:e9c8fe7e2f14499991697f91054a23e9 Initiating consent request | PatientAbha: dhananjay07@sbx | HipId: IN2010000642_2 | CorrelationId: e9c8fe7e2f14499991697f91054a23e9
+[2026-06-26 18:24:00.228 INF] CorrelationId: Inserted consent request | RequestId: 2703f3f0-c3c1-4844-bea3-82b4603fe9ec | PatientAbha: dhananjay07@sbx | Id: 1
+[2026-06-26 18:24:02.117 INF] CorrelationId: Consent request initiated | RequestId: 2703f3f0-c3c1-4844-bea3-82b4603fe9ec | PatientAbha: dhananjay07@sbx | HipId: IN2010000642_2
+[2026-06-26 18:24:03.133 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 73e5f6ea-86f3-4ac3-bf8f-e4ac9190bae5 | AbhaAddress: N/A
+[2026-06-26 18:24:03.602 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 73e5f6ea-86f3-4ac3-bf8f-e4ac9190bae5 | StatusCode: 200 | Elapsed: 462ms
+[2026-06-26 18:24:03.621 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 73e5f6ea-86f3-4ac3-bf8f-e4ac9190bae5
+[2026-06-26 18:46:10.886 ERR] CorrelationId: Failed to initiate consent request with ABDM | RequestId: 2703f3f0-c3c1-4844-bea3-82b4603fe9ec | StatusCode: "Unauthorized" | Error: {"code":"900902","message":"Missing Credentials","description":"Invalid Credentials. Make sure your API invocation call has a header: 'Authorization : Bearer ACCESS_TOKEN' or 'Authorization : Basic ACCESS_TOKEN' or 'apikey: API_KEY'"}
+[2026-06-26 18:46:21.404 INF] CorrelationId:e9c8fe7e2f14499991697f91054a23e9 HTTP Response | CorrelationId: e9c8fe7e2f14499991697f91054a23e9 | StatusCode: 400 | Duration: 1369981ms
+[2026-06-26 18:53:33.308 INF] CorrelationId:8e7fd1a4c49b4a29b751762911c446ef HTTP Request | CorrelationId: 8e7fd1a4c49b4a29b751762911c446ef | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-06-26 18:53:39.018 INF] CorrelationId:8e7fd1a4c49b4a29b751762911c446ef Initiating consent request | PatientAbha: dhananjay07@sbx | HipId: IN2010000642_2 | CorrelationId: 8e7fd1a4c49b4a29b751762911c446ef
+[2026-06-26 18:53:39.726 INF] CorrelationId: Inserted consent request | RequestId: 1fc14506-f4f2-4209-8f9f-713565dddad6 | PatientAbha: dhananjay07@sbx | Id: 4
+[2026-06-26 18:53:39.739 INF] CorrelationId: Consent request initiated | RequestId: 1fc14506-f4f2-4209-8f9f-713565dddad6 | PatientAbha: dhananjay07@sbx | HipId: IN2010000642_2
+[2026-06-26 18:53:39.957 ERR] CorrelationId: Failed to initiate consent request with ABDM | RequestId: 1fc14506-f4f2-4209-8f9f-713565dddad6 | StatusCode: "Unauthorized" | Error: {"code":"900901","message":"Invalid Credentials","description":"Invalid JWT token. Make sure you have provided the correct security credentials"}
+[2026-06-26 18:53:52.631 INF] CorrelationId:8e7fd1a4c49b4a29b751762911c446ef HTTP Response | CorrelationId: 8e7fd1a4c49b4a29b751762911c446ef | StatusCode: 400 | Duration: 19327ms
+[2026-06-26 19:02:44.101 INF] CorrelationId:c1b2bec2ef7b44d28e1984671f0fc7da HTTP Request | CorrelationId: c1b2bec2ef7b44d28e1984671f0fc7da | Method: POST | Path: /api/hiecm/consent/v3/request/status | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:02:44.170 INF] CorrelationId:c1b2bec2ef7b44d28e1984671f0fc7da Checking consent status | ConsentRequestId: string | CorrelationId: c1b2bec2ef7b44d28e1984671f0fc7da
+[2026-06-26 19:02:44.381 WRN] CorrelationId: Consent request not found for status check | ConsentRequestId: string
+[2026-06-26 19:02:44.413 INF] CorrelationId:c1b2bec2ef7b44d28e1984671f0fc7da HTTP Response | CorrelationId: c1b2bec2ef7b44d28e1984671f0fc7da | StatusCode: 404 | Duration: 312ms
+[2026-06-26 19:02:57.053 INF] CorrelationId:902c5dfbcfba4f869e2f2c87a0d26153 HTTP Request | CorrelationId: 902c5dfbcfba4f869e2f2c87a0d26153 | Method: POST | Path: /api/hiecm/consent/v3/fetch | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:02:57.095 INF] CorrelationId:902c5dfbcfba4f869e2f2c87a0d26153 Fetching consent artefact | ConsentId: string | CorrelationId: 902c5dfbcfba4f869e2f2c87a0d26153
+[2026-06-26 19:02:57.132 WRN] CorrelationId: Consent not found for artefact fetch | ConsentId: string
+[2026-06-26 19:02:57.143 INF] CorrelationId:902c5dfbcfba4f869e2f2c87a0d26153 HTTP Response | CorrelationId: 902c5dfbcfba4f869e2f2c87a0d26153 | StatusCode: 404 | Duration: 89ms
+[2026-06-26 19:03:50.477 INF] CorrelationId:09d033399ff242f9ac8ae51e266ed669 HTTP Request | CorrelationId: 09d033399ff242f9ac8ae51e266ed669 | Method: GET | Path: /api/hiecm/consent/v3/requests/pending/dhananjay07@sbx | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:03:50.507 INF] CorrelationId: Retrieving pending requests | PatientAbha: dhananjay07@sbx
+[2026-06-26 19:03:50.578 INF] CorrelationId:09d033399ff242f9ac8ae51e266ed669 HTTP Response | CorrelationId: 09d033399ff242f9ac8ae51e266ed669 | StatusCode: 200 | Duration: 100ms
+[2026-06-26 19:04:24.395 INF] CorrelationId:3fa1918df2c146b9a7b6f4d8dde1b5df HTTP Request | CorrelationId: 3fa1918df2c146b9a7b6f4d8dde1b5df | Method: GET | Path: /api/hiecm/consent/v3/requests/approved/dhananjay07@sbx | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:04:24.442 INF] CorrelationId: Retrieving approved requests | PatientAbha: dhananjay07@sbx
+[2026-06-26 19:04:24.473 INF] CorrelationId:3fa1918df2c146b9a7b6f4d8dde1b5df HTTP Response | CorrelationId: 3fa1918df2c146b9a7b6f4d8dde1b5df | StatusCode: 200 | Duration: 78ms
+[2026-06-26 19:05:40.136 INF] CorrelationId:6c130e8b1c59453b93a9376faff76fd0 HTTP Request | CorrelationId: 6c130e8b1c59453b93a9376faff76fd0 | Method: GET | Path: /api/hiecm/consent/v3/request-details/1234567 | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:05:40.220 INF] CorrelationId: Retrieving consent request details | ConsentRequestId: 1234567
+[2026-06-26 19:05:40.308 INF] CorrelationId:6c130e8b1c59453b93a9376faff76fd0 HTTP Response | CorrelationId: 6c130e8b1c59453b93a9376faff76fd0 | StatusCode: 404 | Duration: 171ms
+[2026-06-26 19:05:49.705 INF] CorrelationId:7e179741a3a44695b0715a6ec176c05c HTTP Request | CorrelationId: 7e179741a3a44695b0715a6ec176c05c | Method: GET | Path: /api/hiecm/consent/v3/by-consent-id/11111 | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:05:49.737 INF] CorrelationId: Retrieving consent request by ConsentId | ConsentId: 11111
+[2026-06-26 19:05:49.768 INF] CorrelationId:7e179741a3a44695b0715a6ec176c05c HTTP Response | CorrelationId: 7e179741a3a44695b0715a6ec176c05c | StatusCode: 404 | Duration: 63ms
+[2026-06-26 19:07:25.885 INF] CorrelationId:417f39ffbd2645c8a23fe1f9ea10caa7 HTTP Request | CorrelationId: 417f39ffbd2645c8a23fe1f9ea10caa7 | Method: POST | Path: /api/hiecm/consent/v3/fetch | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:07:25.903 INF] CorrelationId:417f39ffbd2645c8a23fe1f9ea10caa7 Fetching consent artefact | ConsentId: string | CorrelationId: 417f39ffbd2645c8a23fe1f9ea10caa7
+[2026-06-26 19:07:25.927 WRN] CorrelationId: Consent not found for artefact fetch | ConsentId: string
+[2026-06-26 19:07:25.936 INF] CorrelationId:417f39ffbd2645c8a23fe1f9ea10caa7 HTTP Response | CorrelationId: 417f39ffbd2645c8a23fe1f9ea10caa7 | StatusCode: 404 | Duration: 50ms
+[2026-06-26 19:07:38.944 INF] CorrelationId:5ec6005ce4f5477599b843b4a83c5858 HTTP Request | CorrelationId: 5ec6005ce4f5477599b843b4a83c5858 | Method: GET | Path: /api/hiecm/consent/v3/requests/pending/dhananjay07@sbx | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:07:38.960 INF] CorrelationId: Retrieving pending requests | PatientAbha: dhananjay07@sbx
+[2026-06-26 19:07:38.997 INF] CorrelationId:5ec6005ce4f5477599b843b4a83c5858 HTTP Response | CorrelationId: 5ec6005ce4f5477599b843b4a83c5858 | StatusCode: 200 | Duration: 53ms
+[2026-06-26 19:40:01.462 INF] CorrelationId:54a73c8e56aa4b34a82b58e677e0a9bd HTTP Request | CorrelationId: 54a73c8e56aa4b34a82b58e677e0a9bd | Method: GET | Path: /api/hiecm/consent/v3/by-consent-id/11111 | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:40:01.559 INF] CorrelationId: Retrieving consent request by ConsentId | ConsentId: 11111
+[2026-06-26 19:40:01.633 INF] CorrelationId:54a73c8e56aa4b34a82b58e677e0a9bd HTTP Response | CorrelationId: 54a73c8e56aa4b34a82b58e677e0a9bd | StatusCode: 404 | Duration: 171ms
+[2026-06-26 19:41:14.087 INF] CorrelationId:2e60545d0b8949b29cfce0696e7c9fda HTTP Request | CorrelationId: 2e60545d0b8949b29cfce0696e7c9fda | Method: GET | Path: /api/hiecm/consent/v3/requests/dhananjay@sbx | QueryString: ?pageNumber=1&pageSize=10 | RemoteIP: ::1
+[2026-06-26 19:41:14.162 INF] CorrelationId: Retrieving consent requests | PatientAbha: dhananjay@sbx | PageNumber: 1 | PageSize: 10
+[2026-06-26 19:41:14.199 INF] CorrelationId:2e60545d0b8949b29cfce0696e7c9fda HTTP Response | CorrelationId: 2e60545d0b8949b29cfce0696e7c9fda | StatusCode: 200 | Duration: 148ms
+[2026-06-26 19:42:21.502 INF] CorrelationId:f863a8c1412b490c92cd7a0ed47f969c HTTP Request | CorrelationId: f863a8c1412b490c92cd7a0ed47f969c | Method: GET | Path: /api/hiecm/consent/v3/request-details/f0fb1b8e-3c95-4d87-9954-c08e21759cf7 | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:42:21.514 INF] CorrelationId: Retrieving consent request details | ConsentRequestId: f0fb1b8e-3c95-4d87-9954-c08e21759cf7
+[2026-06-26 19:42:21.537 INF] CorrelationId:f863a8c1412b490c92cd7a0ed47f969c HTTP Response | CorrelationId: f863a8c1412b490c92cd7a0ed47f969c | StatusCode: 404 | Duration: 35ms
+[2026-06-26 19:43:36.686 INF] CorrelationId:a43ed57d09394d5e84e0bf4453e37076 HTTP Request | CorrelationId: a43ed57d09394d5e84e0bf4453e37076 | Method: GET | Path: /api/hiecm/consent/v3/request-details/f0fb1b8e-3c95-4d87-9954-c08e21759cf7 | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:43:36.699 INF] CorrelationId: Retrieving consent request details | ConsentRequestId: f0fb1b8e-3c95-4d87-9954-c08e21759cf7
+[2026-06-26 19:43:36.718 INF] CorrelationId:a43ed57d09394d5e84e0bf4453e37076 HTTP Response | CorrelationId: a43ed57d09394d5e84e0bf4453e37076 | StatusCode: 404 | Duration: 32ms
+[2026-06-26 19:43:49.569 INF] CorrelationId:b9efb4725e094e06ad37580897a744fc HTTP Request | CorrelationId: b9efb4725e094e06ad37580897a744fc | Method: GET | Path: /api/hiecm/consent/v3/by-consent-id/f0fb1b8e-3c95-4d87-9954-c08e21759cf7 | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:43:49.600 INF] CorrelationId: Retrieving consent request by ConsentId | ConsentId: f0fb1b8e-3c95-4d87-9954-c08e21759cf7
+[2026-06-26 19:43:49.626 INF] CorrelationId:b9efb4725e094e06ad37580897a744fc HTTP Response | CorrelationId: b9efb4725e094e06ad37580897a744fc | StatusCode: 404 | Duration: 57ms
+[2026-06-26 19:45:15.122 INF] CorrelationId:b8a288fbc3b24072b67b99ee2cb8ee66 HTTP Request | CorrelationId: b8a288fbc3b24072b67b99ee2cb8ee66 | Method: POST | Path: /api/hiecm/consent/v3/request/status | QueryString:  | RemoteIP: ::1
+[2026-06-26 19:45:15.144 INF] CorrelationId:b8a288fbc3b24072b67b99ee2cb8ee66 Checking consent status | ConsentRequestId: string | CorrelationId: b8a288fbc3b24072b67b99ee2cb8ee66
+[2026-06-26 19:45:15.166 WRN] CorrelationId: Consent request not found for status check | ConsentRequestId: string
+[2026-06-26 19:45:15.173 INF] CorrelationId:b8a288fbc3b24072b67b99ee2cb8ee66 HTTP Response | CorrelationId: b8a288fbc3b24072b67b99ee2cb8ee66 | StatusCode: 404 | Duration: 51ms

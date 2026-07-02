@@ -1,0 +1,58 @@
+[2026-05-25 10:21:47.624 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-25 10:21:48.689 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-25 10:21:49.652 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-25 10:21:50.936 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-25 10:21:51.180 INF] CorrelationId: Hosting environment: Development
+[2026-05-25 10:21:51.455 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-25 10:54:35.146 INF] CorrelationId:ab14f46f762041369294f66eba1473bf HTTP Request | CorrelationId: ab14f46f762041369294f66eba1473bf | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-25 10:58:23.537 INF] CorrelationId: Callback received: Link Token | RequestId: 989e80ff-3561-49a4-9c15-40e1ab76bdac
+[2026-05-25 10:58:23.624 INF] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 989e80ff-3561-49a4-9c15-40e1ab76bdac | Status: Success
+[2026-05-25 10:58:26.076 INF] CorrelationId: Link token stored successfully | TransactionId: 8abe7bb4-e0ad-46b2-9109-c474517e8e2c
+[2026-05-25 10:58:26.104 INF] CorrelationId:ab14f46f762041369294f66eba1473bf HTTP Response | CorrelationId: ab14f46f762041369294f66eba1473bf | StatusCode: 202 | Duration: 230977ms
+[2026-05-25 11:02:07.105 INF] CorrelationId:37ce3167f8e540978c7c7b4ea2efc012 HTTP Request | CorrelationId: 37ce3167f8e540978c7c7b4ea2efc012 | Method: POST | Path: /api/v3/link/on_carecontext | QueryString:  | RemoteIP: ::1
+[2026-05-25 11:03:01.775 INF] CorrelationId: Callback received: Care Context Link | RequestId: c049b264-47db-42c4-a80c-f7f7b2694d4b
+[2026-05-25 11:03:01.845 INF] CorrelationId: ABDM Callback Received | Type: HIP_CARE_CONTEXT_LINK | RequestId: c049b264-47db-42c4-a80c-f7f7b2694d4b | Status: Success
+[2026-05-25 11:03:02.990 INF] CorrelationId: Care context status updated to SUCCESS | TransactionId: 8abe7bb4-e0ad-46b2-9109-c474517e8e2c | RequestId: c049b264-47db-42c4-a80c-f7f7b2694d4b
+[2026-05-25 11:03:03.048 INF] CorrelationId: Linked Care Context inserted | ABHA: 91324111341735@sbx | PatientCount: 1 | CareContextCount: 2
+[2026-05-25 11:03:03.056 INF] CorrelationId: Linked Care Context inserted | TransactionId: 8abe7bb4-e0ad-46b2-9109-c474517e8e2c | ABHA: 91324111341735@sbx | PatientCount: 1 | CareContextCount: 2
+[2026-05-25 11:03:03.075 INF] CorrelationId: Workflow Update | TransactionId: 8abe7bb4-e0ad-46b2-9109-c474517e8e2c | Step: CareContextLinked | Status: Successfully Linked care context
+[2026-05-25 11:03:03.086 INF] CorrelationId: Care context callback processed successfully | TransactionId: 8abe7bb4-e0ad-46b2-9109-c474517e8e2c
+[2026-05-25 11:03:03.094 INF] CorrelationId:37ce3167f8e540978c7c7b4ea2efc012 HTTP Response | CorrelationId: 37ce3167f8e540978c7c7b4ea2efc012 | StatusCode: 202 | Duration: 55989ms
+[2026-05-25 11:58:52.945 INF] CorrelationId:9338792140d94e0ba915e3c59e86f7d4 HTTP Request | CorrelationId: 9338792140d94e0ba915e3c59e86f7d4 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-25 11:58:53.335 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: bfcffd69-0b9b-475f-b87d-a783b3feee6e | AbhaAddress: N/A
+[2026-05-25 11:58:54.703 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: bfcffd69-0b9b-475f-b87d-a783b3feee6e | StatusCode: 200 | Elapsed: 1329ms
+[2026-05-25 11:58:54.727 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: bfcffd69-0b9b-475f-b87d-a783b3feee6e
+[2026-05-25 11:58:57.583 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-25 11:58:57.808 INF] CorrelationId:9338792140d94e0ba915e3c59e86f7d4 HTTP Response | CorrelationId: 9338792140d94e0ba915e3c59e86f7d4 | StatusCode: 202 | Duration: 4870ms
+[2026-05-25 12:05:39.226 INF] CorrelationId:81e08b0da12a4f38a3b20a3a52b4fc81 HTTP Request | CorrelationId: 81e08b0da12a4f38a3b20a3a52b4fc81 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-05-25 12:05:39.272 INF] CorrelationId:81e08b0da12a4f38a3b20a3a52b4fc81 HTTP Response | CorrelationId: 81e08b0da12a4f38a3b20a3a52b4fc81 | StatusCode: 404 | Duration: 47ms
+[2026-05-25 12:08:15.562 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-25 12:08:16.188 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-25 12:08:16.209 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-25 12:08:16.366 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-25 12:08:16.402 INF] CorrelationId: Hosting environment: Development
+[2026-05-25 12:08:16.440 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-25 12:49:12.885 INF] CorrelationId:c84f6ebd82244f00887dbc93ea2a4c1a HTTP Request | CorrelationId: c84f6ebd82244f00887dbc93ea2a4c1a | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-05-25 12:49:12.959 INF] CorrelationId:c84f6ebd82244f00887dbc93ea2a4c1a HTTP Response | CorrelationId: c84f6ebd82244f00887dbc93ea2a4c1a | StatusCode: 404 | Duration: 92ms
+[2026-05-25 12:55:58.069 INF] CorrelationId:7a186bae24cb4a0b9ade753a0ae411c5 HTTP Request | CorrelationId: 7a186bae24cb4a0b9ade753a0ae411c5 | Method: GET | Path: /api/v1/BridgeConfiguration/services/by-bridge/IN2010000642_2 | QueryString:  | RemoteIP: ::1
+[2026-05-25 12:56:05.464 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 16470c28-4be4-4339-bd37-bac8d72525d7 | AbhaAddress: N/A
+[2026-05-25 12:56:06.184 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 16470c28-4be4-4339-bd37-bac8d72525d7 | StatusCode: 200 | Elapsed: 601ms
+[2026-05-25 12:56:06.275 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 16470c28-4be4-4339-bd37-bac8d72525d7
+[2026-05-25 12:56:10.956 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-services | RequestId: N/A | AbhaAddress: N/A
+[2026-05-25 12:56:11.131 INF] CorrelationId:7a186bae24cb4a0b9ade753a0ae411c5 HTTP Response | CorrelationId: 7a186bae24cb4a0b9ade753a0ae411c5 | StatusCode: 200 | Duration: 13062ms
+[2026-05-25 12:57:36.388 INF] CorrelationId:bb4ab6b14d284134bf93b8730e73f837 HTTP Request | CorrelationId: bb4ab6b14d284134bf93b8730e73f837 | Method: POST | Path: /api/v3/hip/patient/care-context/discover | QueryString:  | RemoteIP: ::1
+[2026-05-25 18:12:04.232 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-25 18:12:04.972 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-25 18:12:04.994 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-25 18:12:05.242 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-25 18:12:05.325 INF] CorrelationId: Hosting environment: Development
+[2026-05-25 18:12:05.331 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-25 19:17:22.083 INF] CorrelationId:ed713fd6d8634e4b9435e06108d62076 HTTP Request | CorrelationId: ed713fd6d8634e4b9435e06108d62076 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-25 19:17:23.312 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 85d9dc6e-0181-4b67-b820-ab5e5019e5f6 | AbhaAddress: N/A
+[2026-05-25 19:17:24.002 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 85d9dc6e-0181-4b67-b820-ab5e5019e5f6 | StatusCode: 200 | Elapsed: 540ms
+[2026-05-25 19:17:24.046 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 85d9dc6e-0181-4b67-b820-ab5e5019e5f6
+[2026-05-25 19:17:28.610 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-25 19:17:28.819 INF] CorrelationId:ed713fd6d8634e4b9435e06108d62076 HTTP Response | CorrelationId: ed713fd6d8634e4b9435e06108d62076 | StatusCode: 202 | Duration: 6749ms
+[2026-05-25 19:17:42.231 INF] CorrelationId:43404ce96a9a47258a7a58790d9f4459 HTTP Request | CorrelationId: 43404ce96a9a47258a7a58790d9f4459 | Method: GET | Path: /api/v1/BridgeConfiguration/services/by-bridge/IN2010000642_2 | QueryString:  | RemoteIP: ::1
+[2026-05-25 19:17:44.261 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-services | RequestId: N/A | AbhaAddress: N/A
+[2026-05-25 19:17:44.431 INF] CorrelationId:43404ce96a9a47258a7a58790d9f4459 HTTP Response | CorrelationId: 43404ce96a9a47258a7a58790d9f4459 | StatusCode: 200 | Duration: 2200ms

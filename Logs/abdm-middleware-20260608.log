@@ -1,0 +1,63 @@
+[2026-06-08 10:16:08.399 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-08 10:16:09.373 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-08 10:16:11.005 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-08 10:16:12.940 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-08 10:16:13.801 INF] CorrelationId: Hosting environment: Development
+[2026-06-08 10:16:14.887 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-08 12:27:47.331 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-08 12:27:47.886 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-08 12:27:47.903 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-08 12:27:48.025 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-08 12:27:48.046 INF] CorrelationId: Hosting environment: Development
+[2026-06-08 12:27:48.050 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-08 12:28:27.370 ERR] CorrelationId: An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - WEBABDMM2API.Controllers.Callback.ConsentCallbackController.OnNotifyConsentResponse (WEBABDMM2API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WEBABDMM2API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\CorrelationIdMiddleware.cs:line 26
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2026-06-08 12:28:51.604 ERR] CorrelationId: An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - WEBABDMM2API.Controllers.Callback.ConsentCallbackController.OnNotifyConsentResponse (WEBABDMM2API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WEBABDMM2API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\CorrelationIdMiddleware.cs:line 26
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2026-06-08 12:46:15.448 INF] CorrelationId:ef5349f485a6467ca2cfbabc23bc9e05 HTTP Request | CorrelationId: ef5349f485a6467ca2cfbabc23bc9e05 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-06-08 12:46:17.040 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 72f5eeeb-2263-43c2-b833-26452faeaee8 | AbhaAddress: N/A
+[2026-06-08 12:46:17.467 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 72f5eeeb-2263-43c2-b833-26452faeaee8 | StatusCode: 200 | Elapsed: 390ms
+[2026-06-08 12:46:17.500 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 72f5eeeb-2263-43c2-b833-26452faeaee8
+[2026-06-08 12:46:21.515 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-06-08 12:46:23.725 INF] CorrelationId:ef5349f485a6467ca2cfbabc23bc9e05 HTTP Response | CorrelationId: ef5349f485a6467ca2cfbabc23bc9e05 | StatusCode: 202 | Duration: 8326ms
+[2026-06-08 13:46:45.779 INF] CorrelationId:828305bac58945ad94aaa6588265e421 HTTP Request | CorrelationId: 828305bac58945ad94aaa6588265e421 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-08 13:46:46.026 INF] CorrelationId: Received Consent Notify callback | RequestId: b2df8350-8334-4c4a-a29f-c4224c361d72 | ConsentId:  | Status:  | X-HIP-ID: IN2010000642_2
+[2026-06-08 13:47:06.432 INF] CorrelationId: Processing consent notification: ConsentId=, Status=, Patient=N/A
+[2026-06-08 13:47:07.152 INF] CorrelationId: Consent notify callback processed successfully | RequestId: b2df8350-8334-4c4a-a29f-c4224c361d72
+[2026-06-08 13:47:11.194 INF] CorrelationId:828305bac58945ad94aaa6588265e421 HTTP Response | CorrelationId: 828305bac58945ad94aaa6588265e421 | StatusCode: 202 | Duration: 25419ms
+[2026-06-08 13:47:44.242 INF] CorrelationId:4bcb794a716e452dafda87350ebdb2b4 HTTP Request | CorrelationId: 4bcb794a716e452dafda87350ebdb2b4 | Method: POST | Path: /api/v3/hip/patient/care-context/discover | QueryString:  | RemoteIP: ::1
+[2026-06-08 13:47:56.036 INF] CorrelationId: Callback received: Discovery | RequestId: 4a2bc794-3b90-4816-bdce-51139c4b068e
+[2026-06-08 13:47:58.949 INF] CorrelationId: Processing Discovery Callback | TransactionId: 4a2bc794-3b90-4816-bdce-51139c4b068e
+[2026-06-08 13:48:00.392 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: bc782ce9-7394-41e5-8124-f59640480182 | AbhaAddress: N/A
+[2026-06-08 13:48:00.800 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: bc782ce9-7394-41e5-8124-f59640480182 | StatusCode: 200 | Elapsed: 399ms
+[2026-06-08 13:48:00.808 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: bc782ce9-7394-41e5-8124-f59640480182
+[2026-06-08 13:48:00.898 INF] CorrelationId: Retrieved 5 linked care contexts for ABHA: dhananjay07@sbx
+[2026-06-08 13:48:00.956 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/user-initiated-linking/v3/patient/care-context/on-discover | RequestId: 27cb5c74-99e7-4f80-a09e-86f081afbe79 | AbhaAddress: dhananjay07@sbx
+[2026-06-08 13:48:01.023 ERR] CorrelationId: on-discover response failed | RequestId: 27cb5c74-99e7-4f80-a09e-86f081afbe79 | Response: {"error":{"code":"ABDM-9999: ","message":"Invalid Response"}}
+[2026-06-08 13:48:01.054 ERR] CorrelationId: Failed to process discovery callback | TransactionId: 4a2bc794-3b90-4816-bdce-51139c4b068e
+[2026-06-08 13:48:01.100 INF] CorrelationId:4bcb794a716e452dafda87350ebdb2b4 HTTP Response | CorrelationId: 4bcb794a716e452dafda87350ebdb2b4 | StatusCode: 400 | Duration: 16857ms
+[2026-06-08 14:00:21.859 INF] CorrelationId:9707e585c64d47c89dcf6213782dab6c HTTP Request | CorrelationId: 9707e585c64d47c89dcf6213782dab6c | Method: POST | Path: /api/v3/hip/patient/care-context/discover | QueryString:  | RemoteIP: ::1
+[2026-06-08 14:00:46.222 INF] CorrelationId: Callback received: Discovery | RequestId: e94b295e-5b80-4c41-9a5c-639aae0b3735
+[2026-06-08 14:00:50.531 INF] CorrelationId: Processing Discovery Callback | TransactionId: e94b295e-5b80-4c41-9a5c-639aae0b3735
+[2026-06-08 14:00:54.462 INF] CorrelationId: Retrieved 0 linked care contexts for ABHA: umeshkarthick26@sbx
+[2026-06-08 14:00:54.492 WRN] CorrelationId: No linked care contexts found for AbhaAddress: umeshkarthick26@sbx
+[2026-06-08 14:00:54.573 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/user-initiated-linking/v3/patient/care-context/on-discover | RequestId: 7882fe3d-003e-4ce2-97cc-80bb413bd223 | AbhaAddress: umeshkarthick26@sbx
+[2026-06-08 14:00:54.825 ERR] CorrelationId: on-discover response failed | RequestId: 7882fe3d-003e-4ce2-97cc-80bb413bd223 | Response: {"error":{"code":"ABDM-9999: ","message":"Invalid Response"}}
+[2026-06-08 14:00:54.884 ERR] CorrelationId: Failed to process discovery callback | TransactionId: e94b295e-5b80-4c41-9a5c-639aae0b3735
+[2026-06-08 14:00:54.903 INF] CorrelationId:9707e585c64d47c89dcf6213782dab6c HTTP Response | CorrelationId: 9707e585c64d47c89dcf6213782dab6c | StatusCode: 400 | Duration: 33047ms

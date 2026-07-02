@@ -1,0 +1,569 @@
+[2026-05-18 10:12:06.302 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-18 10:12:06.704 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-18 10:12:06.769 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-18 10:12:06.915 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-18 10:12:06.937 INF] CorrelationId: Hosting environment: Development
+[2026-05-18 10:12:06.952 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-18 10:12:26.949 INF] CorrelationId:d54164b5407a47de8c492d8f338f241e HTTP Request | CorrelationId: d54164b5407a47de8c492d8f338f241e | Method: POST | Path: /api/v1/Authorization/session-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:13:52.954 ERR] CorrelationId:d54164b5407a47de8c492d8f338f241e Unhandled exception | CorrelationId: d54164b5407a47de8c492d8f338f241e | Path: /api/v1/Authorization/session-token | Method: POST
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (64): The specified network name is no longer available.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at WEBABDMM2API.Data.Repositories.Implementations.SessionTokenRepository.GetLatestActiveTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\SessionTokenRepository.cs:line 38
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.GetSessionTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\AuthorizationService.cs:line 108
+   at WEBABDMM2API.Controllers.Authorization.AuthorizationController.GetSessionToken() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\Authorization\AuthorizationController.cs:line 34
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:64,State:0,Class:20
+[2026-05-18 10:13:59.627 INF] CorrelationId:e59f9ef3e3434004a21e95cd8c99f6d9 HTTP Request | CorrelationId: e59f9ef3e3434004a21e95cd8c99f6d9 | Method: POST | Path: /api/v1/Authorization/session-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:13:59.866 INF] CorrelationId: Requesting new session token from ABDM Gateway.
+[2026-05-18 10:13:59.879 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 87434a5a-2823-4b3d-8cc1-d65710bd4e29 | AbhaAddress: N/A
+[2026-05-18 10:14:01.117 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 87434a5a-2823-4b3d-8cc1-d65710bd4e29 | StatusCode: 200 | Elapsed: 1229ms
+[2026-05-18 10:14:01.150 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 87434a5a-2823-4b3d-8cc1-d65710bd4e29
+[2026-05-18 10:14:01.252 INF] CorrelationId: Token Event | Action: Acquired | RequestId: d60bc478-93f6-4802-9374-9e8cf13eeed3 | ExpiresIn: 1200s
+[2026-05-18 10:14:01.277 INF] CorrelationId:e59f9ef3e3434004a21e95cd8c99f6d9 HTTP Response | CorrelationId: e59f9ef3e3434004a21e95cd8c99f6d9 | StatusCode: 202 | Duration: 1649ms
+[2026-05-18 10:14:16.443 INF] CorrelationId:34fce3862718495ca9ed1e68e58990e5 HTTP Request | CorrelationId: 34fce3862718495ca9ed1e68e58990e5 | Method: GET | Path: /api/v1/Authorization/openid-configuration | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:14:16.489 INF] CorrelationId: Restored OpenID configuration from DB.
+[2026-05-18 10:14:16.503 INF] CorrelationId:34fce3862718495ca9ed1e68e58990e5 HTTP Response | CorrelationId: 34fce3862718495ca9ed1e68e58990e5 | StatusCode: 202 | Duration: 59ms
+[2026-05-18 10:14:22.679 INF] CorrelationId:a1b7c0bb649e402a9fbf83cc137edf32 HTTP Request | CorrelationId: a1b7c0bb649e402a9fbf83cc137edf32 | Method: GET | Path: /api/v1/Authorization/keycloak-certificate | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:14:22.738 INF] CorrelationId: Restored Keycloak certificates from DB.
+[2026-05-18 10:14:22.757 INF] CorrelationId:a1b7c0bb649e402a9fbf83cc137edf32 HTTP Response | CorrelationId: a1b7c0bb649e402a9fbf83cc137edf32 | StatusCode: 202 | Duration: 78ms
+[2026-05-18 10:14:37.401 INF] CorrelationId:0d78e522858f417bb39af4ac70b35d62 HTTP Request | CorrelationId: 0d78e522858f417bb39af4ac70b35d62 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:14:37.513 INF] CorrelationId: Restored ABDM session token from DB. AccessToken expires at "2026-05-18T05:04:01.1920087".
+[2026-05-18 10:14:37.529 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 10:14:37.672 INF] CorrelationId:0d78e522858f417bb39af4ac70b35d62 HTTP Response | CorrelationId: 0d78e522858f417bb39af4ac70b35d62 | StatusCode: 200 | Duration: 271ms
+[2026-05-18 10:14:55.321 INF] CorrelationId:92be780293154b119088104c1cdb347b HTTP Request | CorrelationId: 92be780293154b119088104c1cdb347b | Method: GET | Path: /api/v1/BridgeConfiguration/bridge/by-service/IN2010000642_2 | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:14:55.387 INF] CorrelationId: Restored ABDM session token from DB. AccessToken expires at "2026-05-18T05:04:01.1920087".
+[2026-05-18 10:14:55.399 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-service/serviceId | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 10:14:55.624 INF] CorrelationId:92be780293154b119088104c1cdb347b HTTP Response | CorrelationId: 92be780293154b119088104c1cdb347b | StatusCode: 200 | Duration: 302ms
+[2026-05-18 10:15:06.463 INF] CorrelationId:29be129eea414ff9b9f1bb0fd74d1a82 HTTP Request | CorrelationId: 29be129eea414ff9b9f1bb0fd74d1a82 | Method: GET | Path: /api/v1/BridgeConfiguration/services/by-bridge/SBX_006780 | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:15:06.524 INF] CorrelationId: Restored ABDM session token from DB. AccessToken expires at "2026-05-18T05:04:01.1920087".
+[2026-05-18 10:15:06.533 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-services | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 10:15:06.620 INF] CorrelationId:29be129eea414ff9b9f1bb0fd74d1a82 HTTP Response | CorrelationId: 29be129eea414ff9b9f1bb0fd74d1a82 | StatusCode: 200 | Duration: 156ms
+[2026-05-18 10:15:22.383 INF] CorrelationId:c85312c190124f9795ffca9ccc32b481 HTTP Request | CorrelationId: c85312c190124f9795ffca9ccc32b481 | Method: POST | Path: /api/v1/hip/link-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:15:22.511 INF] CorrelationId: Restored ABDM session token from DB. AccessToken expires at "2026-05-18T05:04:01.1920087".
+[2026-05-18 10:15:22.534 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 1af65cd6-9440-4402-b4de-912b688651cc | AbhaAddress: dhananjaynew@sbx
+[2026-05-18 10:15:22.717 INF] CorrelationId: Link token generation requested for ABHA: dhananjaynew@sbx | RequestId: 1af65cd6-9440-4402-b4de-912b688651cc
+[2026-05-18 10:15:22.746 INF] CorrelationId:c85312c190124f9795ffca9ccc32b481 HTTP Response | CorrelationId: c85312c190124f9795ffca9ccc32b481 | StatusCode: 202 | Duration: 362ms
+[2026-05-18 10:19:59.476 INF] CorrelationId:c76cb1920ee94d24a3b0dfe5767cf185 HTTP Request | CorrelationId: c76cb1920ee94d24a3b0dfe5767cf185 | Method: POST | Path: /api/v1/hip/link-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:19:59.517 INF] CorrelationId: Restored ABDM session token from DB. AccessToken expires at "2026-05-18T05:04:01.1920087".
+[2026-05-18 10:19:59.532 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 8e68211a-ba0e-4f07-9d22-440e77bf4b0f | AbhaAddress: dhananjaynew@sbx
+[2026-05-18 10:20:00.390 ERR] CorrelationId:c76cb1920ee94d24a3b0dfe5767cf185 Unhandled exception | CorrelationId: c76cb1920ee94d24a3b0dfe5767cf185 | Path: /api/v1/hip/link-token | Method: POST
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HipInitiateService.cs:line 66
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\HipInitiate\HipInitiateController.cs:line 40
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+[2026-05-18 10:20:05.220 INF] CorrelationId:5835b45342d0429b895ce7f753528627 HTTP Request | CorrelationId: 5835b45342d0429b895ce7f753528627 | Method: POST | Path: /api/v1/hip/link-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:20:05.265 INF] CorrelationId: Restored ABDM session token from DB. AccessToken expires at "2026-05-18T05:04:01.1920087".
+[2026-05-18 10:20:05.272 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 5851e58c-8020-4a0b-b6ca-e445874808ba | AbhaAddress: dhananjaynew@sbx
+[2026-05-18 10:20:06.568 ERR] CorrelationId:5835b45342d0429b895ce7f753528627 Unhandled exception | CorrelationId: 5835b45342d0429b895ce7f753528627 | Path: /api/v1/hip/link-token | Method: POST
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HipInitiateService.cs:line 66
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\HipInitiate\HipInitiateController.cs:line 40
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+[2026-05-18 10:20:23.398 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-18 10:20:23.742 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-18 10:20:23.890 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-18 10:20:24.123 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-18 10:20:24.228 INF] CorrelationId: Hosting environment: Development
+[2026-05-18 10:20:24.232 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-18 10:21:09.366 INF] CorrelationId:f3aae3fc4d2540c6b87f14d8c49d3aff HTTP Request | CorrelationId: f3aae3fc4d2540c6b87f14d8c49d3aff | Method: POST | Path: /api/v1/hip/link-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:21:10.465 INF] CorrelationId: Restored ABDM session token from DB. AccessToken expires at "2026-05-18T05:04:01.1920087".
+[2026-05-18 10:21:10.495 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: a57cbbd6-2d83-4402-9cdb-ad6e6dfd596f | AbhaAddress: dhananjaynew@sbx
+[2026-05-18 10:21:11.418 ERR] CorrelationId:f3aae3fc4d2540c6b87f14d8c49d3aff Unhandled exception | CorrelationId: f3aae3fc4d2540c6b87f14d8c49d3aff | Path: /api/v1/hip/link-token | Method: POST
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HipInitiateService.cs:line 66
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\HipInitiate\HipInitiateController.cs:line 40
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+[2026-05-18 10:21:23.529 INF] CorrelationId:4cf1514bb86b4db884cb9037ab9c771c HTTP Request | CorrelationId: 4cf1514bb86b4db884cb9037ab9c771c | Method: POST | Path: /api/v1/hip/link-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 10:21:23.570 INF] CorrelationId: Restored ABDM session token from DB. AccessToken expires at "2026-05-18T05:04:01.1920087".
+[2026-05-18 10:21:23.579 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 4ddf671c-2d8d-4af4-87fc-07fa30fe75f1 | AbhaAddress: dhananjaynew@sbx
+[2026-05-18 10:21:24.116 ERR] CorrelationId:4cf1514bb86b4db884cb9037ab9c771c Unhandled exception | CorrelationId: 4cf1514bb86b4db884cb9037ab9c771c | Path: /api/v1/hip/link-token | Method: POST
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HipInitiateService.cs:line 66
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\HipInitiate\HipInitiateController.cs:line 40
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+[2026-05-18 12:19:43.938 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-18 12:19:44.814 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-18 12:19:44.830 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-18 12:19:45.641 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-18 12:19:45.784 INF] CorrelationId: Hosting environment: Development
+[2026-05-18 12:19:45.841 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-18 12:19:49.025 INF] CorrelationId:2c5524d1c53f483485d4bcf76cd6347a HTTP Request | CorrelationId: 2c5524d1c53f483485d4bcf76cd6347a | Method: POST | Path: /api/v1/Authorization/session-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:19:49.821 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 5281f3af-192c-4219-98fb-4e6f4cfbf679 | AbhaAddress: N/A
+[2026-05-18 12:19:50.152 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 5281f3af-192c-4219-98fb-4e6f4cfbf679 | StatusCode: 200 | Elapsed: 318ms
+[2026-05-18 12:19:50.237 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 5281f3af-192c-4219-98fb-4e6f4cfbf679
+[2026-05-18 12:19:50.385 INF] CorrelationId:2c5524d1c53f483485d4bcf76cd6347a HTTP Response | CorrelationId: 2c5524d1c53f483485d4bcf76cd6347a | StatusCode: 200 | Duration: 1366ms
+[2026-05-18 12:19:54.276 INF] CorrelationId:70649991b2324968bdadf53410a091e1 HTTP Request | CorrelationId: 70649991b2324968bdadf53410a091e1 | Method: GET | Path: /api/v1/Authorization/openid-configuration | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:19:54.320 INF] CorrelationId: Restored OpenID configuration from DB.
+[2026-05-18 12:19:54.343 INF] CorrelationId:70649991b2324968bdadf53410a091e1 HTTP Response | CorrelationId: 70649991b2324968bdadf53410a091e1 | StatusCode: 200 | Duration: 67ms
+[2026-05-18 12:20:00.040 INF] CorrelationId:e41fccc3a9ce43c689a697f1c56e5884 HTTP Request | CorrelationId: e41fccc3a9ce43c689a697f1c56e5884 | Method: GET | Path: /api/v1/Authorization/keycloak-certificate | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:20:00.145 INF] CorrelationId: Restored Keycloak certificates from DB.
+[2026-05-18 12:20:00.168 INF] CorrelationId:e41fccc3a9ce43c689a697f1c56e5884 HTTP Response | CorrelationId: e41fccc3a9ce43c689a697f1c56e5884 | StatusCode: 200 | Duration: 128ms
+[2026-05-18 12:20:18.903 INF] CorrelationId:85ff9b571de3498f89452a1c0cb883aa HTTP Request | CorrelationId: 85ff9b571de3498f89452a1c0cb883aa | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:20:24.919 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 12:20:33.130 INF] CorrelationId:85ff9b571de3498f89452a1c0cb883aa HTTP Response | CorrelationId: 85ff9b571de3498f89452a1c0cb883aa | StatusCode: 202 | Duration: 14226ms
+[2026-05-18 12:20:44.621 INF] CorrelationId:3926f978d40d41eabdc0948f316d35ba HTTP Request | CorrelationId: 3926f978d40d41eabdc0948f316d35ba | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:20:53.043 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 12:23:55.362 INF] CorrelationId:3926f978d40d41eabdc0948f316d35ba HTTP Response | CorrelationId: 3926f978d40d41eabdc0948f316d35ba | StatusCode: 202 | Duration: 190738ms
+[2026-05-18 12:24:37.956 INF] CorrelationId:fca341f2203f422cbb82200780d348d2 HTTP Request | CorrelationId: fca341f2203f422cbb82200780d348d2 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:24:40.259 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 12:24:42.579 INF] CorrelationId:fca341f2203f422cbb82200780d348d2 HTTP Response | CorrelationId: fca341f2203f422cbb82200780d348d2 | StatusCode: 202 | Duration: 4623ms
+[2026-05-18 12:24:54.692 INF] CorrelationId:22f48a2c93304a118ca9f4b862c5f45f HTTP Request | CorrelationId: 22f48a2c93304a118ca9f4b862c5f45f | Method: GET | Path: /api/v1/BridgeConfiguration/bridge/by-service/IN2010000642_2 | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:24:54.752 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-service/serviceId | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 12:24:54.899 INF] CorrelationId:22f48a2c93304a118ca9f4b862c5f45f HTTP Response | CorrelationId: 22f48a2c93304a118ca9f4b862c5f45f | StatusCode: 200 | Duration: 207ms
+[2026-05-18 12:25:07.856 INF] CorrelationId:de920137ccd24d3caba53bc01aff4c24 HTTP Request | CorrelationId: de920137ccd24d3caba53bc01aff4c24 | Method: GET | Path: /api/v1/BridgeConfiguration/services/by-bridge/SBX_006780 | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:25:13.332 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-services | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 12:25:18.324 INF] CorrelationId:de920137ccd24d3caba53bc01aff4c24 HTTP Response | CorrelationId: de920137ccd24d3caba53bc01aff4c24 | StatusCode: 200 | Duration: 10468ms
+[2026-05-18 12:25:53.139 INF] CorrelationId:1bebb7410215426aa76e42bd15ff4fd0 HTTP Request | CorrelationId: 1bebb7410215426aa76e42bd15ff4fd0 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:26:04.554 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 39a93ada-4606-420e-9242-244fcbe6bced | AbhaAddress: dhananjaynew@sbx
+[2026-05-18 12:26:14.569 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjaynew@sbx | RequestId: 39a93ada-4606-420e-9242-244fcbe6bced
+[2026-05-18 12:26:14.624 INF] CorrelationId:1bebb7410215426aa76e42bd15ff4fd0 HTTP Response | CorrelationId: 1bebb7410215426aa76e42bd15ff4fd0 | StatusCode: 202 | Duration: 21484ms
+[2026-05-18 12:27:21.866 INF] CorrelationId:4c71f5ebc47e46ac9ac425bf838bc06e HTTP Request | CorrelationId: 4c71f5ebc47e46ac9ac425bf838bc06e | Method: POST | Path: /api/v1/Authorization/session-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:27:21.951 INF] CorrelationId:4c71f5ebc47e46ac9ac425bf838bc06e HTTP Response | CorrelationId: 4c71f5ebc47e46ac9ac425bf838bc06e | StatusCode: 200 | Duration: 85ms
+[2026-05-18 12:35:46.511 INF] CorrelationId:9dab2d239c4945d898f65a9bbf98e750 HTTP Request | CorrelationId: 9dab2d239c4945d898f65a9bbf98e750 | Method: POST | Path: /api/v1/Authorization/session-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 12:35:46.599 INF] CorrelationId:9dab2d239c4945d898f65a9bbf98e750 HTTP Response | CorrelationId: 9dab2d239c4945d898f65a9bbf98e750 | StatusCode: 200 | Duration: 88ms
+[2026-05-18 15:24:44.161 INF] CorrelationId:19f3985f210c41e4b83dc6a53bf800dc HTTP Request | CorrelationId: 19f3985f210c41e4b83dc6a53bf800dc | Method: GET | Path: / | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:24:44.194 INF] CorrelationId:19f3985f210c41e4b83dc6a53bf800dc HTTP Response | CorrelationId: 19f3985f210c41e4b83dc6a53bf800dc | StatusCode: 404 | Duration: 33ms
+[2026-05-18 15:24:53.302 INF] CorrelationId:f9f78ab5457c4792b8e9fe0a7adf2912 HTTP Request | CorrelationId: f9f78ab5457c4792b8e9fe0a7adf2912 | Method: GET | Path: / | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:24:53.377 INF] CorrelationId:f9f78ab5457c4792b8e9fe0a7adf2912 HTTP Response | CorrelationId: f9f78ab5457c4792b8e9fe0a7adf2912 | StatusCode: 404 | Duration: 74ms
+[2026-05-18 15:25:23.976 INF] CorrelationId:7b135b0622ce42f9b5ffe9c4f96c64e7 HTTP Request | CorrelationId: 7b135b0622ce42f9b5ffe9c4f96c64e7 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:25:24.162 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 22ca8009-90b9-44c7-8253-90c2fb56cafe | AbhaAddress: N/A
+[2026-05-18 15:25:24.388 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 22ca8009-90b9-44c7-8253-90c2fb56cafe | StatusCode: 200 | Elapsed: 205ms
+[2026-05-18 15:25:24.426 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 22ca8009-90b9-44c7-8253-90c2fb56cafe
+[2026-05-18 15:25:30.027 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 15:25:30.158 INF] CorrelationId:7b135b0622ce42f9b5ffe9c4f96c64e7 HTTP Response | CorrelationId: 7b135b0622ce42f9b5ffe9c4f96c64e7 | StatusCode: 202 | Duration: 6182ms
+[2026-05-18 15:25:44.978 INF] CorrelationId:529388fecbad414894309bf6c66f4c73 HTTP Request | CorrelationId: 529388fecbad414894309bf6c66f4c73 | Method: GET | Path: /api/v1/BridgeConfiguration/bridge/by-service/IN2010000642_2 | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:25:45.048 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-service/serviceId | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 15:25:45.265 INF] CorrelationId:529388fecbad414894309bf6c66f4c73 HTTP Response | CorrelationId: 529388fecbad414894309bf6c66f4c73 | StatusCode: 200 | Duration: 287ms
+[2026-05-18 15:25:52.900 INF] CorrelationId:6459845a7174453a9d6350df5aba5b4b HTTP Request | CorrelationId: 6459845a7174453a9d6350df5aba5b4b | Method: GET | Path: /api/v1/BridgeConfiguration/services/by-bridge/SBX_006780 | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:25:54.348 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-services | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 15:25:54.479 INF] CorrelationId:6459845a7174453a9d6350df5aba5b4b HTTP Response | CorrelationId: 6459845a7174453a9d6350df5aba5b4b | StatusCode: 200 | Duration: 1579ms
+[2026-05-18 15:26:17.412 INF] CorrelationId:057e6f237abd45589109eeb3438d4a47 HTTP Request | CorrelationId: 057e6f237abd45589109eeb3438d4a47 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:26:24.653 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 84a91370-1c8c-4547-a81d-97acb6a06a38 | AbhaAddress: dhananjay07@sbx
+[2026-05-18 15:26:28.029 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07@sbx | RequestId: 84a91370-1c8c-4547-a81d-97acb6a06a38
+[2026-05-18 15:26:28.033 INF] CorrelationId:72f9307836ae462daa7833fd8a0931e5 HTTP Request | CorrelationId: 72f9307836ae462daa7833fd8a0931e5 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:26:29.804 INF] CorrelationId:057e6f237abd45589109eeb3438d4a47 HTTP Response | CorrelationId: 057e6f237abd45589109eeb3438d4a47 | StatusCode: 202 | Duration: 12391ms
+[2026-05-18 15:26:29.814 INF] CorrelationId:72f9307836ae462daa7833fd8a0931e5 HTTP Response | CorrelationId: 72f9307836ae462daa7833fd8a0931e5 | StatusCode: 404 | Duration: 1781ms
+[2026-05-18 15:37:10.656 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-18 15:37:11.454 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-18 15:37:11.519 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-18 15:37:11.809 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-18 15:37:11.814 INF] CorrelationId: Hosting environment: Development
+[2026-05-18 15:37:11.836 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-18 15:37:32.771 INF] CorrelationId:5aeddbbb5aa74b83a90febb075dd2bca HTTP Request | CorrelationId: 5aeddbbb5aa74b83a90febb075dd2bca | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:37:35.891 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 15:37:37.607 INF] CorrelationId:5aeddbbb5aa74b83a90febb075dd2bca HTTP Response | CorrelationId: 5aeddbbb5aa74b83a90febb075dd2bca | StatusCode: 202 | Duration: 4847ms
+[2026-05-18 15:37:41.712 INF] CorrelationId:0829a6d4a6fa4175ad791e3f91aaa211 HTTP Request | CorrelationId: 0829a6d4a6fa4175ad791e3f91aaa211 | Method: GET | Path: /api/v1/BridgeConfiguration/services/by-bridge/SBX_006780 | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:37:46.433 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge-services | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 15:37:46.666 INF] CorrelationId:0829a6d4a6fa4175ad791e3f91aaa211 HTTP Response | CorrelationId: 0829a6d4a6fa4175ad791e3f91aaa211 | StatusCode: 200 | Duration: 4954ms
+[2026-05-18 15:39:43.533 INF] CorrelationId:74bd8d5ce283416d901463497fdd01f2 HTTP Request | CorrelationId: 74bd8d5ce283416d901463497fdd01f2 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:39:51.010 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 5d5735fb-2512-4c00-ba52-c5e1f83e36eb | AbhaAddress: dhananjay07@sbx
+[2026-05-18 15:39:54.080 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07@sbx | RequestId: 5d5735fb-2512-4c00-ba52-c5e1f83e36eb
+[2026-05-18 15:39:54.967 INF] CorrelationId:74bd8d5ce283416d901463497fdd01f2 HTTP Response | CorrelationId: 74bd8d5ce283416d901463497fdd01f2 | StatusCode: 202 | Duration: 11434ms
+[2026-05-18 15:39:54.973 INF] CorrelationId:c30ba32ac0b642d3b183ad03420b4797 HTTP Request | CorrelationId: c30ba32ac0b642d3b183ad03420b4797 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 15:39:55.015 INF] CorrelationId: Callback received: Link Token | RequestId: 3d038308-d71d-4be2-86ae-c819757c7277
+[2026-05-18 15:41:20.319 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 3d038308-d71d-4be2-86ae-c819757c7277 | Status: Failed
+[2026-05-18 17:46:52.547 WRN] CorrelationId: No workflow transaction found for link token callback. RequestId: 3d038308-d71d-4be2-86ae-c819757c7277
+[2026-05-18 17:46:52.771 INF] CorrelationId:c30ba32ac0b642d3b183ad03420b4797 HTTP Response | CorrelationId: c30ba32ac0b642d3b183ad03420b4797 | StatusCode: 202 | Duration: 7617798ms
+[2026-05-18 17:47:16.348 INF] CorrelationId:46dce23d13214670873af1652db1a734 HTTP Request | CorrelationId: 46dce23d13214670873af1652db1a734 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 17:47:31.943 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-18 17:47:32.360 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-18 17:47:32.377 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-18 17:47:32.454 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-18 17:47:32.457 INF] CorrelationId: Hosting environment: Development
+[2026-05-18 17:47:32.465 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-18 17:48:37.905 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-18 17:48:38.385 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-18 17:48:38.394 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-18 17:48:38.446 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-18 17:48:38.451 INF] CorrelationId: Hosting environment: Development
+[2026-05-18 17:48:38.458 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-18 17:49:00.303 INF] CorrelationId:98a4ca03b8854e15bef7540c9ee2ec17 HTTP Request | CorrelationId: 98a4ca03b8854e15bef7540c9ee2ec17 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 17:49:02.648 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 5f65ef59-fb5b-418e-a0e4-0c1e5e7146c9 | AbhaAddress: N/A
+[2026-05-18 17:49:02.963 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 5f65ef59-fb5b-418e-a0e4-0c1e5e7146c9 | StatusCode: 200 | Elapsed: 301ms
+[2026-05-18 17:49:02.977 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 5f65ef59-fb5b-418e-a0e4-0c1e5e7146c9
+[2026-05-18 17:49:05.962 ERR] CorrelationId:98a4ca03b8854e15bef7540c9ee2ec17 Unhandled exception | CorrelationId: 98a4ca03b8854e15bef7540c9ee2ec17 | Path: /api/v1/hip/link-token-generation | Method: POST
+Microsoft.Data.SqlClient.SqlException (0x80131904): There are fewer columns in the INSERT statement than values specified in the VALUES clause. The number of values in the VALUES clause must match the number of columns specified in the INSERT statement.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.WorkflowTransactionRepository.ExecuteScalarAsync(IDbCommand command) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\WorkflowTransactionRepository.cs:line 207
+   at WEBABDMM2API.Data.Repositories.Implementations.WorkflowTransactionRepository.InsertTransactionAsync(WorkflowTransactionEntity entity) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\WorkflowTransactionRepository.cs:line 103
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HipInitiateService.cs:line 64
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\HipInitiate\HipInitiateController.cs:line 67
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+ClientConnectionId:f5cca397-f7e6-4c0a-822e-513a2ba5e688
+Error Number:110,State:1,Class:15
+[2026-05-18 17:49:13.180 INF] CorrelationId:09469fb0c9054b408d871134bc8cb110 HTTP Request | CorrelationId: 09469fb0c9054b408d871134bc8cb110 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 17:49:35.316 ERR] CorrelationId:09469fb0c9054b408d871134bc8cb110 Unhandled exception | CorrelationId: 09469fb0c9054b408d871134bc8cb110 | Path: /api/v1/hip/link-token-generation | Method: POST
+Microsoft.Data.SqlClient.SqlException (0x80131904): There are fewer columns in the INSERT statement than values specified in the VALUES clause. The number of values in the VALUES clause must match the number of columns specified in the INSERT statement.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.WorkflowTransactionRepository.ExecuteScalarAsync(IDbCommand command) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\WorkflowTransactionRepository.cs:line 207
+   at WEBABDMM2API.Data.Repositories.Implementations.WorkflowTransactionRepository.InsertTransactionAsync(WorkflowTransactionEntity entity) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\WorkflowTransactionRepository.cs:line 103
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HipInitiateService.cs:line 64
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\HipInitiate\HipInitiateController.cs:line 67
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+ClientConnectionId:f5cca397-f7e6-4c0a-822e-513a2ba5e688
+Error Number:110,State:1,Class:15
+[2026-05-18 17:49:37.655 INF] CorrelationId:1100c93737394ac8b71f9193c6876f35 HTTP Request | CorrelationId: 1100c93737394ac8b71f9193c6876f35 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 17:50:50.257 ERR] CorrelationId:1100c93737394ac8b71f9193c6876f35 Unhandled exception | CorrelationId: 1100c93737394ac8b71f9193c6876f35 | Path: /api/v1/hip/link-token-generation | Method: POST
+Microsoft.Data.SqlClient.SqlException (0x80131904): There are fewer columns in the INSERT statement than values specified in the VALUES clause. The number of values in the VALUES clause must match the number of columns specified in the INSERT statement.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.WorkflowTransactionRepository.ExecuteScalarAsync(IDbCommand command) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\WorkflowTransactionRepository.cs:line 207
+   at WEBABDMM2API.Data.Repositories.Implementations.WorkflowTransactionRepository.InsertTransactionAsync(WorkflowTransactionEntity entity) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\WorkflowTransactionRepository.cs:line 103
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HipInitiateService.cs:line 64
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\HipInitiate\HipInitiateController.cs:line 67
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+ClientConnectionId:f5cca397-f7e6-4c0a-822e-513a2ba5e688
+Error Number:110,State:1,Class:15
+[2026-05-18 17:50:52.840 INF] CorrelationId:fade243270f24ed1b83518ac9807ac4e HTTP Request | CorrelationId: fade243270f24ed1b83518ac9807ac4e | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 17:52:08.721 ERR] CorrelationId:fade243270f24ed1b83518ac9807ac4e Unhandled exception | CorrelationId: fade243270f24ed1b83518ac9807ac4e | Path: /api/v1/hip/link-token-generation | Method: POST
+Microsoft.Data.SqlClient.SqlException (0x80131904): There are fewer columns in the INSERT statement than values specified in the VALUES clause. The number of values in the VALUES clause must match the number of columns specified in the INSERT statement.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at WEBABDMM2API.Data.Repositories.Implementations.WorkflowTransactionRepository.ExecuteScalarAsync(IDbCommand command)
+   at WEBABDMM2API.Data.Repositories.Implementations.WorkflowTransactionRepository.InsertTransactionAsync(WorkflowTransactionEntity entity)
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken)
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context)
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context)
+ClientConnectionId:f5cca397-f7e6-4c0a-822e-513a2ba5e688
+Error Number:110,State:1,Class:15
+[2026-05-18 17:52:26.100 INF] CorrelationId:17426b5b6d9e4834a4e44e98da344dc2 HTTP Request | CorrelationId: 17426b5b6d9e4834a4e44e98da344dc2 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 17:52:44.165 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 8bbfa86c-8585-4600-9d31-c3e8ab336229 | AbhaAddress: dhananjay07@sbx
+[2026-05-18 17:52:49.098 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07@sbx | RequestId: 8bbfa86c-8585-4600-9d31-c3e8ab336229
+[2026-05-18 17:52:51.626 INF] CorrelationId:314842aa0d55498abaa185be2e90eff2 HTTP Request | CorrelationId: 314842aa0d55498abaa185be2e90eff2 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 17:52:51.638 INF] CorrelationId:17426b5b6d9e4834a4e44e98da344dc2 HTTP Response | CorrelationId: 17426b5b6d9e4834a4e44e98da344dc2 | StatusCode: 202 | Duration: 25538ms
+[2026-05-18 17:52:51.668 INF] CorrelationId: Callback received: Link Token | RequestId: 20fa94b6-693f-4fd2-9b10-037f5c4f4f33
+[2026-05-18 17:53:00.555 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 20fa94b6-693f-4fd2-9b10-037f5c4f4f33 | Status: Failed
+[2026-05-18 17:53:27.789 WRN] CorrelationId: No workflow transaction found for link token callback. RequestId: 20fa94b6-693f-4fd2-9b10-037f5c4f4f33
+[2026-05-18 17:53:31.873 INF] CorrelationId:314842aa0d55498abaa185be2e90eff2 HTTP Response | CorrelationId: 314842aa0d55498abaa185be2e90eff2 | StatusCode: 202 | Duration: 40246ms
+[2026-05-18 18:22:29.730 INF] CorrelationId:4054603c1e964410804411c0487c61d1 HTTP Request | CorrelationId: 4054603c1e964410804411c0487c61d1 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 18:22:33.112 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e466663d-2487-4d59-8c5b-b4a4a21ff939 | AbhaAddress: N/A
+[2026-05-18 18:22:33.457 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e466663d-2487-4d59-8c5b-b4a4a21ff939 | StatusCode: 200 | Elapsed: 233ms
+[2026-05-18 18:22:33.481 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: e466663d-2487-4d59-8c5b-b4a4a21ff939
+[2026-05-18 18:23:19.220 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 3b20ebff-5c2c-42aa-b991-187a2b6d7289 | AbhaAddress: dhananjay07@sbx
+[2026-05-18 18:23:22.082 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07@sbx | RequestId: 3b20ebff-5c2c-42aa-b991-187a2b6d7289
+[2026-05-18 18:23:25.108 INF] CorrelationId:39d981a4dc77499084f9c773000567f7 HTTP Request | CorrelationId: 39d981a4dc77499084f9c773000567f7 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 18:23:26.987 INF] CorrelationId:4054603c1e964410804411c0487c61d1 HTTP Response | CorrelationId: 4054603c1e964410804411c0487c61d1 | StatusCode: 202 | Duration: 57262ms
+[2026-05-18 18:23:27.023 INF] CorrelationId: Callback received: Link Token | RequestId: 3d0ef65f-cdbf-4f56-98b0-1a758f51c355
+[2026-05-18 18:23:38.576 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 3d0ef65f-cdbf-4f56-98b0-1a758f51c355 | Status: Failed
+[2026-05-18 19:06:27.179 WRN] CorrelationId: No workflow transaction found for link token callback. RequestId: 3d0ef65f-cdbf-4f56-98b0-1a758f51c355
+[2026-05-18 19:06:30.052 INF] CorrelationId:39d981a4dc77499084f9c773000567f7 HTTP Response | CorrelationId: 39d981a4dc77499084f9c773000567f7 | StatusCode: 202 | Duration: 2584943ms
+[2026-05-18 20:07:21.791 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-18 20:07:22.743 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-18 20:07:22.909 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-18 20:07:23.125 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-18 20:07:23.131 INF] CorrelationId: Hosting environment: Development
+[2026-05-18 20:07:23.136 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-18 20:08:16.769 INF] CorrelationId:0480d033eff5493a93151813b59e9b88 HTTP Request | CorrelationId: 0480d033eff5493a93151813b59e9b88 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:09:04.088 ERR] CorrelationId: Failed to fetch ABDM session token
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (64): The specified network name is no longer available.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at WEBABDMM2API.Data.Repositories.Implementations.SessionTokenRepository.GetLatestActiveTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\SessionTokenRepository.cs:line 38
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.GetSessionTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\AuthorizationService.cs:line 115
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:64,State:0,Class:20
+[2026-05-18 20:09:27.113 INF] CorrelationId:0480d033eff5493a93151813b59e9b88 HTTP Response | CorrelationId: 0480d033eff5493a93151813b59e9b88 | StatusCode: 500 | Duration: 70356ms
+[2026-05-18 20:09:40.601 INF] CorrelationId:879b6f815d00441da0d89c02a14ac9b8 HTTP Request | CorrelationId: 879b6f815d00441da0d89c02a14ac9b8 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:10:24.499 ERR] CorrelationId: Failed to fetch ABDM session token
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (64): The specified network name is no longer available.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at WEBABDMM2API.Data.Repositories.Implementations.SessionTokenRepository.GetLatestActiveTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Data\Repositories\Implementations\SessionTokenRepository.cs:line 38
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.GetSessionTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\AuthorizationService.cs:line 115
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:64,State:0,Class:20
+[2026-05-18 20:10:57.821 INF] CorrelationId:879b6f815d00441da0d89c02a14ac9b8 HTTP Response | CorrelationId: 879b6f815d00441da0d89c02a14ac9b8 | StatusCode: 500 | Duration: 77220ms
+[2026-05-18 20:11:19.660 INF] CorrelationId:4d69a3758fc543debabed7c954436459 HTTP Request | CorrelationId: 4d69a3758fc543debabed7c954436459 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:11:20.156 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 505b456a-5a67-46ce-a926-ff1eeb1348f6 | AbhaAddress: N/A
+[2026-05-18 20:11:20.632 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 505b456a-5a67-46ce-a926-ff1eeb1348f6 | StatusCode: 200 | Elapsed: 466ms
+[2026-05-18 20:11:20.661 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 505b456a-5a67-46ce-a926-ff1eeb1348f6
+[2026-05-18 20:11:23.504 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-05-18 20:11:23.720 INF] CorrelationId:4d69a3758fc543debabed7c954436459 HTTP Response | CorrelationId: 4d69a3758fc543debabed7c954436459 | StatusCode: 202 | Duration: 4060ms
+[2026-05-18 20:11:49.197 INF] CorrelationId:f5899c38949f48c094bc10d062b0069c HTTP Request | CorrelationId: f5899c38949f48c094bc10d062b0069c | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:12:45.325 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 8901c6a3-1e62-4523-878f-be486a77db27 | AbhaAddress: dhananjay07@sbx
+[2026-05-18 20:12:59.291 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07@sbx | RequestId: 8901c6a3-1e62-4523-878f-be486a77db27
+[2026-05-18 20:12:59.333 INF] CorrelationId:f5899c38949f48c094bc10d062b0069c HTTP Response | CorrelationId: f5899c38949f48c094bc10d062b0069c | StatusCode: 202 | Duration: 70136ms
+[2026-05-18 20:12:59.373 INF] CorrelationId:30951c5738054d51ae086389e6c7cec3 HTTP Request | CorrelationId: 30951c5738054d51ae086389e6c7cec3 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:12:59.432 INF] CorrelationId: Callback received: Link Token | RequestId: 5dbe4668-78b0-4df2-8e84-3b91e89e4959
+[2026-05-18 20:13:04.490 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 5dbe4668-78b0-4df2-8e84-3b91e89e4959 | Status: Failed
+[2026-05-18 20:13:36.354 WRN] CorrelationId: No workflow transaction found for link token callback. RequestId: 5dbe4668-78b0-4df2-8e84-3b91e89e4959
+[2026-05-18 20:13:38.853 INF] CorrelationId:30951c5738054d51ae086389e6c7cec3 HTTP Response | CorrelationId: 30951c5738054d51ae086389e6c7cec3 | StatusCode: 202 | Duration: 39480ms
+[2026-05-18 20:13:39.010 INF] CorrelationId:601ab90a98724f3f8c464b4cd028b1b3 HTTP Request | CorrelationId: 601ab90a98724f3f8c464b4cd028b1b3 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:14:11.033 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 6b8b6ccd-9421-4e66-a224-81f2d5e31836 | AbhaAddress: dhananjay07@sbx
+[2026-05-18 20:14:11.337 ERR] CorrelationId: ABDM Link Token Generation Failed | RequestId: 6b8b6ccd-9421-4e66-a224-81f2d5e31836 | Response: {"error":{"code":"ABDM-1092","message":"Duplicate Link token request"}}
+[2026-05-18 20:14:11.345 INF] CorrelationId:601ab90a98724f3f8c464b4cd028b1b3 HTTP Response | CorrelationId: 601ab90a98724f3f8c464b4cd028b1b3 | StatusCode: 400 | Duration: 32334ms
+[2026-05-18 20:14:27.760 INF] CorrelationId:b31d7ef224364d29a14a7c159adb33d9 HTTP Request | CorrelationId: b31d7ef224364d29a14a7c159adb33d9 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:14:35.329 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 5066ae38-d532-4139-ab4e-c93da1fc1bb0 | AbhaAddress: dhananjay07@sbx
+[2026-05-18 20:14:35.397 ERR] CorrelationId: ABDM Link Token Generation Failed | RequestId: 5066ae38-d532-4139-ab4e-c93da1fc1bb0 | Response: {"error":{"code":"ABDM-1092","message":"Duplicate Link token request"}}
+[2026-05-18 20:14:35.404 INF] CorrelationId:b31d7ef224364d29a14a7c159adb33d9 HTTP Response | CorrelationId: b31d7ef224364d29a14a7c159adb33d9 | StatusCode: 400 | Duration: 7644ms
+[2026-05-18 20:15:27.004 INF] CorrelationId:c7a552fc84fa43d199a013b1f1550114 HTTP Request | CorrelationId: c7a552fc84fa43d199a013b1f1550114 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:15:55.198 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 32b348ad-d5f6-45a6-8808-603e7eb1ec16 | AbhaAddress: dhananjay07@sbx
+[2026-05-18 20:16:04.654 ERR] CorrelationId: ABDM Link Token Generation Failed | RequestId: 32b348ad-d5f6-45a6-8808-603e7eb1ec16 | Response: {"error":{"code":"ABDM-1092","message":"Duplicate Link token request"}}
+[2026-05-18 20:16:04.665 INF] CorrelationId:c7a552fc84fa43d199a013b1f1550114 HTTP Response | CorrelationId: c7a552fc84fa43d199a013b1f1550114 | StatusCode: 400 | Duration: 37661ms
+[2026-05-18 20:18:34.487 INF] CorrelationId:63dab32f81e3452ebebab802c29488a1 HTTP Request | CorrelationId: 63dab32f81e3452ebebab802c29488a1 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:19:20.570 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 8911ad9a-3307-4e16-a0c2-08cdab88c8ac | AbhaAddress: dhananjay07@sbx
+[2026-05-18 20:20:30.994 ERR] CorrelationId:63dab32f81e3452ebebab802c29488a1 Unhandled exception | CorrelationId: 63dab32f81e3452ebebab802c29488a1 | Path: /api/v1/hip/link-token-generation | Method: POST
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at WEBABDMM2API.Services.Implementations.HipInitiateService.RequestLinkTokenGenerationAsync(LinkTokenGenerationRequest linkTokenGenerationRequest, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\HipInitiateService.cs:line 94
+   at WEBABDMM2API.Controllers.HipInitiate.HipInitiateController.RequestLinkToken(LinkTokenGenerationRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\HipInitiate\HipInitiateController.cs:line 67
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at WEBABDMM2API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at WEBABDMM2API.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Middleware\ExceptionHandlingMiddleware.cs:line 27
+[2026-05-18 20:20:38.609 INF] CorrelationId:daab593d081047f2a4c9936a6b2f3258 HTTP Request | CorrelationId: daab593d081047f2a4c9936a6b2f3258 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:20:49.854 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: a91bbe7f-b7da-499a-9e92-1ae5c9dfef66 | AbhaAddress: dhananjay07@sbx
+[2026-05-18 20:20:58.567 ERR] CorrelationId: ABDM Link Token Generation Failed | RequestId: a91bbe7f-b7da-499a-9e92-1ae5c9dfef66 | Response: {"error":{"code":"ABDM-1092","message":"Duplicate Link token request"}}
+[2026-05-18 20:20:58.573 INF] CorrelationId:daab593d081047f2a4c9936a6b2f3258 HTTP Response | CorrelationId: daab593d081047f2a4c9936a6b2f3258 | StatusCode: 400 | Duration: 19963ms
+[2026-05-18 20:21:05.514 INF] CorrelationId:e29881dc38594514a273a309ec5318a7 HTTP Request | CorrelationId: e29881dc38594514a273a309ec5318a7 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:21:08.836 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: a232a4ce-57ab-4741-a2d5-0fb12885aaa7 | AbhaAddress: dhananjaynew@sbx
+[2026-05-18 20:21:09.009 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjaynew@sbx | RequestId: a232a4ce-57ab-4741-a2d5-0fb12885aaa7
+[2026-05-18 20:21:09.021 INF] CorrelationId:e29881dc38594514a273a309ec5318a7 HTTP Response | CorrelationId: e29881dc38594514a273a309ec5318a7 | StatusCode: 202 | Duration: 3507ms
+[2026-05-18 20:21:09.545 INF] CorrelationId:6451c9b7ebe047f6886bd980f0e01b2b HTTP Request | CorrelationId: 6451c9b7ebe047f6886bd980f0e01b2b | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:21:09.560 INF] CorrelationId: Callback received: Link Token | RequestId: dae61df1-71a1-4378-8589-8af32ec30d03
+[2026-05-18 20:23:01.709 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: dae61df1-71a1-4378-8589-8af32ec30d03 | Status: Failed
+[2026-05-18 20:23:04.237 WRN] CorrelationId: No workflow transaction found for link token callback. RequestId: dae61df1-71a1-4378-8589-8af32ec30d03
+[2026-05-18 20:23:04.286 INF] CorrelationId:6451c9b7ebe047f6886bd980f0e01b2b HTTP Response | CorrelationId: 6451c9b7ebe047f6886bd980f0e01b2b | StatusCode: 202 | Duration: 114740ms
+[2026-05-18 20:23:10.960 INF] CorrelationId:65caac111b864c7f950348fcced249da HTTP Request | CorrelationId: 65caac111b864c7f950348fcced249da | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:23:16.095 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 47971464-406c-4fd7-9dec-2d03d04e35ca | AbhaAddress: dhananjaynew@sbx
+[2026-05-18 20:23:16.395 ERR] CorrelationId: ABDM Link Token Generation Failed | RequestId: 47971464-406c-4fd7-9dec-2d03d04e35ca | Response: {"error":{"code":"ABDM-1092","message":"Duplicate Link token request"}}
+[2026-05-18 20:23:16.415 INF] CorrelationId:65caac111b864c7f950348fcced249da HTTP Response | CorrelationId: 65caac111b864c7f950348fcced249da | StatusCode: 400 | Duration: 5454ms
+[2026-05-18 20:23:28.976 INF] CorrelationId:2048e8d4a919444ab12fbbf8cda13b61 HTTP Request | CorrelationId: 2048e8d4a919444ab12fbbf8cda13b61 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:23:31.096 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 2e599aa2-d6b4-41b8-818f-d00f115394d3 | AbhaAddress: dhananjay07w@sbx
+[2026-05-18 20:23:31.342 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07w@sbx | RequestId: 2e599aa2-d6b4-41b8-818f-d00f115394d3
+[2026-05-18 20:23:31.357 INF] CorrelationId:2048e8d4a919444ab12fbbf8cda13b61 HTTP Response | CorrelationId: 2048e8d4a919444ab12fbbf8cda13b61 | StatusCode: 202 | Duration: 2381ms
+[2026-05-18 20:23:31.429 INF] CorrelationId:f83a3c4e6614461f98bf090e82373e43 HTTP Request | CorrelationId: f83a3c4e6614461f98bf090e82373e43 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-18 20:23:31.457 INF] CorrelationId: Callback received: Link Token | RequestId: bf56fe09-d69d-4948-a972-ff33945f35fd
+[2026-05-18 20:25:00.723 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: bf56fe09-d69d-4948-a972-ff33945f35fd | Status: Failed

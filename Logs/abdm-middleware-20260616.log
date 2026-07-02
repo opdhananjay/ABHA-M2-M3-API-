@@ -1,0 +1,20 @@
+[2026-06-16 19:16:56.319 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-16 19:16:56.596 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-16 19:16:56.607 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-16 19:16:56.678 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-16 19:16:56.691 INF] CorrelationId: Hosting environment: Development
+[2026-06-16 19:16:56.720 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-06-16 19:17:55.052 INF] CorrelationId:9dc193bdd3db4c7c9315a06b07da8e87 HTTP Request | CorrelationId: 9dc193bdd3db4c7c9315a06b07da8e87 | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-06-16 19:17:55.937 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: fb1c50c6-24d7-4182-8dd5-2bf1df4b6fa5 | AbhaAddress: N/A
+[2026-06-16 19:17:56.338 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: fb1c50c6-24d7-4182-8dd5-2bf1df4b6fa5 | StatusCode: 200 | Elapsed: 391ms
+[2026-06-16 19:17:56.377 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: fb1c50c6-24d7-4182-8dd5-2bf1df4b6fa5
+[2026-06-16 19:17:56.628 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-06-16 19:17:56.760 INF] CorrelationId:9dc193bdd3db4c7c9315a06b07da8e87 HTTP Response | CorrelationId: 9dc193bdd3db4c7c9315a06b07da8e87 | StatusCode: 202 | Duration: 1713ms
+[2026-06-16 19:19:48.817 INF] CorrelationId:8084061706ee4017ba3617d82cfb8d95 HTTP Request | CorrelationId: 8084061706ee4017ba3617d82cfb8d95 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-06-16 19:20:03.014 INF] CorrelationId: Received Consent Notify callback | RequestId: c79bed1f-1f4b-4343-80eb-facd368f5ad3 | ConsentId:  | Status:  | X-HIP-ID: IN2010000642_2
+[2026-06-16 19:20:20.522 INF] CorrelationId: Consent notify callback processed successfully | RequestId: c79bed1f-1f4b-4343-80eb-facd368f5ad3
+[2026-06-16 19:20:27.296 ERR] CorrelationId: Error processing consent notify callback | RequestId: c79bed1f-1f4b-4343-80eb-facd368f5ad3
+System.ArgumentException: ConsentId cannot be null or empty. (Parameter 'consentId')
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessConsentOnNotifyResponse(String requestId, String consentId, String cmId, String accessToken) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 142
+   at WEBABDMM2API.Controllers.Callback.ConsentCallbackController.NotifyConsentRequest(String requestId, String timestamp, String xHipId, ConsentHipNotifyRequest request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\Callback\ConsentCallbackController.cs:line 116
+[2026-06-16 19:20:39.572 INF] CorrelationId:8084061706ee4017ba3617d82cfb8d95 HTTP Response | CorrelationId: 8084061706ee4017ba3617d82cfb8d95 | StatusCode: 202 | Duration: 50755ms

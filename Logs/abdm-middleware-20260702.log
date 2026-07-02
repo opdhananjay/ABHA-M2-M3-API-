@@ -1,0 +1,400 @@
+[2026-07-02 12:42:34.610 INF] CorrelationId: ABDM Middleware API starting...
+[2026-07-02 12:42:35.790 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-07-02 12:42:35.950 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-07-02 12:42:36.354 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-07-02 12:42:36.462 INF] CorrelationId: Hosting environment: Development
+[2026-07-02 12:42:36.543 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-07-02 12:43:57.705 INF] CorrelationId:8682432c2aa34f11940bbbd1cbe139ee HTTP Request | CorrelationId: 8682432c2aa34f11940bbbd1cbe139ee | Method: PATCH | Path: /api/v1/BridgeConfiguration/bridge-url | QueryString:  | RemoteIP: ::1
+[2026-07-02 12:43:58.683 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 6f78a052-a9b7-4cff-a648-93668b1cf6cc | AbhaAddress: N/A
+[2026-07-02 12:43:58.892 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 6f78a052-a9b7-4cff-a648-93668b1cf6cc | StatusCode: 200 | Elapsed: 194ms
+[2026-07-02 12:43:58.925 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 6f78a052-a9b7-4cff-a648-93668b1cf6cc
+[2026-07-02 12:43:59.066 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/bridge/url | RequestId: N/A | AbhaAddress: N/A
+[2026-07-02 12:43:59.194 INF] CorrelationId:8682432c2aa34f11940bbbd1cbe139ee HTTP Response | CorrelationId: 8682432c2aa34f11940bbbd1cbe139ee | StatusCode: 202 | Duration: 1496ms
+[2026-07-02 12:45:09.557 INF] CorrelationId:a4a6b360faae48229c4e2c1964df7676 HTTP Request | CorrelationId: a4a6b360faae48229c4e2c1964df7676 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 12:45:24.417 INF] CorrelationId: Initiating consent request | PatientAbha: dhananjay07@sbx | HipId: IN2010000642_2
+[2026-07-02 12:45:24.534 INF] CorrelationId: Inserted consent request | RequestId: 2ebb134b-7e42-4c81-a647-e37a907ad760 | PatientAbha: dhananjay07@sbx | Id: 52
+[2026-07-02 12:45:24.553 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 2ebb134b-7e42-4c81-a647-e37a907ad760 | PatientAbha: dhananjay07@sbx | HipId: 
+[2026-07-02 12:59:04.336 ERR] CorrelationId: Failed to initiate consent request with ABDM | RequestId: 2ebb134b-7e42-4c81-a647-e37a907ad760 | StatusCode: "BadRequest" | Error: [{"error":{"code":"ABDM-9999: ","message":"Invalid Service ID, it must be Alpha numeric and _ or - in middle"}}]
+[2026-07-02 12:59:04.452 INF] CorrelationId:a4a6b360faae48229c4e2c1964df7676 HTTP Response | CorrelationId: a4a6b360faae48229c4e2c1964df7676 | StatusCode: 400 | Duration: 834894ms
+[2026-07-02 12:59:16.885 INF] CorrelationId:bd375a5224054c2ba0f8339dc53e564b HTTP Request | CorrelationId: bd375a5224054c2ba0f8339dc53e564b | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 12:59:16.963 INF] CorrelationId:bd375a5224054c2ba0f8339dc53e564b HTTP Response | CorrelationId: bd375a5224054c2ba0f8339dc53e564b | StatusCode: 400 | Duration: 78ms
+[2026-07-02 12:59:21.032 INF] CorrelationId:8e467e59752444618c54f607841052ba HTTP Request | CorrelationId: 8e467e59752444618c54f607841052ba | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 12:59:21.081 INF] CorrelationId:8e467e59752444618c54f607841052ba HTTP Response | CorrelationId: 8e467e59752444618c54f607841052ba | StatusCode: 400 | Duration: 48ms
+[2026-07-02 12:59:34.981 INF] CorrelationId:76297ba574824acc99ba6c5bad3782af HTTP Request | CorrelationId: 76297ba574824acc99ba6c5bad3782af | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 12:59:36.677 INF] CorrelationId: Initiating consent request | PatientAbha: dhananjay07@sbx | HipId: IN2010000642_2
+[2026-07-02 12:59:37.353 INF] CorrelationId: Inserted consent request | RequestId: de452d49-34c9-44c8-ad6d-9ad31918bffb | PatientAbha: dhananjay07@sbx | Id: 53
+[2026-07-02 12:59:37.367 INF] CorrelationId: Consent request initiated | kgjerkRequestId: de452d49-34c9-44c8-ad6d-9ad31918bffb | PatientAbha: dhananjay07@sbx | HipId: 
+[2026-07-02 13:00:25.186 INF] CorrelationId: Consent request successfully sent to ABDM | RequestId: de452d49-34c9-44c8-ad6d-9ad31918bffb
+[2026-07-02 13:13:37.524 INF] CorrelationId:76297ba574824acc99ba6c5bad3782af HTTP Response | CorrelationId: 76297ba574824acc99ba6c5bad3782af | StatusCode: 200 | Duration: 842543ms
+[2026-07-02 13:13:37.591 INF] CorrelationId:a211013ed22e4b9d8652f63d4ad54cfb HTTP Request | CorrelationId: a211013ed22e4b9d8652f63d4ad54cfb | Method: POST | Path: /api/v3/hiu/consent/request/on-init | QueryString:  | RemoteIP: ::1
+[2026-07-02 13:35:21.528 INF] CorrelationId: ABDM Middleware API starting...
+[2026-07-02 13:35:22.204 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-07-02 13:35:22.227 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-07-02 13:35:22.380 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-07-02 13:35:22.385 INF] CorrelationId: Hosting environment: Development
+[2026-07-02 13:35:22.388 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-07-02 13:36:45.932 INF] CorrelationId:824096248ef64df79092596b95f609a2 HTTP Request | CorrelationId: 824096248ef64df79092596b95f609a2 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 13:36:51.457 INF] CorrelationId: Received Consent Notify callback | RequestId: 2ac9e37f-518f-4efc-9dae-d9e5f23966f5 | ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866 | Status: GRANTED | PatientId: dhananjay07@sbx | HIP-ID: IN2010000642_2
+[2026-07-02 13:36:54.295 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 2ac9e37f-518f-4efc-9dae-d9e5f23966f5
+[2026-07-02 13:36:54.355 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: de72689d-fd64-4583-aeef-a0eb6f1b9616 | AbhaAddress: N/A
+[2026-07-02 13:36:54.708 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: de72689d-fd64-4583-aeef-a0eb6f1b9616 | StatusCode: 200 | Elapsed: 342ms
+[2026-07-02 13:36:54.725 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: de72689d-fd64-4583-aeef-a0eb6f1b9616
+[2026-07-02 13:36:54.783 INF] CorrelationId: Fetching consent record from database | ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866 | RequestId: 2ac9e37f-518f-4efc-9dae-d9e5f23966f5
+[2026-07-02 13:37:05.439 INF] CorrelationId: Consent record found in database | ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866 | Status: GRANTED | RequestId: 2ac9e37f-518f-4efc-9dae-d9e5f23966f5
+[2026-07-02 13:37:05.467 INF] CorrelationId: Building acknowledgement payload | ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866 | RequestId: 2ac9e37f-518f-4efc-9dae-d9e5f23966f5
+[2026-07-02 13:37:06.377 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866 | RequestId: 2ac9e37f-518f-4efc-9dae-d9e5f23966f5 | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-07-02 13:37:12.828 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866 | RequestId: 2ac9e37f-518f-4efc-9dae-d9e5f23966f5 | StatusCode: 202
+[2026-07-02 13:38:28.408 INF] CorrelationId:43d249d379954160a5b0b1fb4f05a0cc HTTP Request | CorrelationId: 43d249d379954160a5b0b1fb4f05a0cc | Method: POST | Path: /api/v3/hip/health-information/request | QueryString:  | RemoteIP: ::1
+[2026-07-02 13:38:28.454 INF] CorrelationId:bcb2dc437b91471788e11d624fc6433b HTTP Request | CorrelationId: bcb2dc437b91471788e11d624fc6433b | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 13:38:28.569 INF] CorrelationId: Received Consent Notify callback | RequestId: a08ac08f-45eb-4533-8d0e-587d89cb8174 | ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959 | Status: GRANTED | PatientId: 91324111341735@sbx | HIP-ID: IN2010000642_2
+[2026-07-02 13:38:29.903 INF] CorrelationId: Health information request received | RequestId: e6de04e7-14ce-4d27-826b-64d8dde6b77e | TransactionId: 2aef3dd5-1b85-4285-88d2-4f0513abcbac
+[2026-07-02 13:38:29.904 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866
+[2026-07-02 13:38:33.512 INF] CorrelationId: Consent notify callback processed successfully | RequestId: a08ac08f-45eb-4533-8d0e-587d89cb8174
+[2026-07-02 13:38:34.492 WRN] CorrelationId: Requested date range exceeds consent permission. ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866, RequestedFrom: "1926-07-02T13:36:44.7310000+05:30", RequestedTo: "2026-07-02T13:36:44.7310000+05:30", PermissionFrom: "1926-07-02T08:06:44.7310000", PermissionTo: "2026-07-02T08:06:44.7310000"
+[2026-07-02 13:38:34.513 INF] CorrelationId: Fetching consent record from database | ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959 | RequestId: a08ac08f-45eb-4533-8d0e-587d89cb8174
+[2026-07-02 13:38:34.534 ERR] CorrelationId: Error processing health information request callback. ConsentId: d3871974-8bf8-4c6d-a5f0-4cefef15c866, TransactionId: 2aef3dd5-1b85-4285-88d2-4f0513abcbac
+System.InvalidOperationException: Requested date range exceeds consent permission
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 603
+[2026-07-02 13:38:34.537 INF] CorrelationId:824096248ef64df79092596b95f609a2 HTTP Response | CorrelationId: 824096248ef64df79092596b95f609a2 | StatusCode: 202 | Duration: 108610ms
+[2026-07-02 13:38:35.185 INF] CorrelationId: Consent record found in database | ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959 | Status: GRANTED | RequestId: a08ac08f-45eb-4533-8d0e-587d89cb8174
+[2026-07-02 13:38:35.226 INF] CorrelationId: Fetching health information request | TransactionId: 2aef3dd5-1b85-4285-88d2-4f0513abcbac
+[2026-07-02 13:38:35.236 INF] CorrelationId: Building acknowledgement payload | ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959 | RequestId: a08ac08f-45eb-4533-8d0e-587d89cb8174
+[2026-07-02 13:38:35.949 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959 | RequestId: a08ac08f-45eb-4533-8d0e-587d89cb8174 | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-07-02 13:38:35.969 WRN] CorrelationId: Health information request not found | TransactionId: 2aef3dd5-1b85-4285-88d2-4f0513abcbac
+[2026-07-02 13:38:35.982 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: 2aef3dd5-1b85-4285-88d2-4f0513abcbac
+[2026-07-02 13:38:36.084 ERR] CorrelationId: Error processing health information request | RequestId: e6de04e7-14ce-4d27-826b-64d8dde6b77e
+System.InvalidOperationException: Requested date range exceeds consent permission
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 603
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 802
+   at WEBABDMM2API.Controllers.Callback.ConsentCallbackController.HealthInformationRequest(String authorization, String requestId, String timestamp, String xHipId, Object request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\Callback\ConsentCallbackController.cs:line 322
+[2026-07-02 13:38:36.105 INF] CorrelationId:43d249d379954160a5b0b1fb4f05a0cc HTTP Response | CorrelationId: 43d249d379954160a5b0b1fb4f05a0cc | StatusCode: 500 | Duration: 7697ms
+[2026-07-02 13:38:36.806 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959 | RequestId: a08ac08f-45eb-4533-8d0e-587d89cb8174 | StatusCode: 202
+[2026-07-02 13:38:38.376 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959
+[2026-07-02 13:38:38.379 INF] CorrelationId:e403d4d03b9a47f4b1155a61193a8c3c HTTP Request | CorrelationId: e403d4d03b9a47f4b1155a61193a8c3c | Method: POST | Path: /api/v3/hip/health-information/request | QueryString:  | RemoteIP: ::1
+[2026-07-02 13:38:38.443 INF] CorrelationId:bcb2dc437b91471788e11d624fc6433b HTTP Response | CorrelationId: bcb2dc437b91471788e11d624fc6433b | StatusCode: 202 | Duration: 9988ms
+[2026-07-02 13:38:39.265 INF] CorrelationId: Health information request received | RequestId: 86a0d2b6-a1e9-4ea1-83cc-b4326d5c9380 | TransactionId: 270ccc3a-0a47-4b30-aba5-21143b610e63
+[2026-07-02 13:38:41.283 WRN] CorrelationId: Requested date range exceeds consent permission. ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959, RequestedFrom: "1926-07-02T13:37:15.1690000+05:30", RequestedTo: "2026-07-02T13:37:15.1690000+05:30", PermissionFrom: "1926-07-02T08:07:15.1690000", PermissionTo: "2026-07-02T08:07:15.1690000"
+[2026-07-02 13:38:41.420 ERR] CorrelationId: Error processing health information request callback. ConsentId: 94a9888a-8678-4fb6-a3c9-aab63d51c959, TransactionId: 270ccc3a-0a47-4b30-aba5-21143b610e63
+System.InvalidOperationException: Requested date range exceeds consent permission
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 603
+[2026-07-02 13:38:41.616 INF] CorrelationId: Fetching health information request | TransactionId: 270ccc3a-0a47-4b30-aba5-21143b610e63
+[2026-07-02 13:38:41.968 WRN] CorrelationId: Health information request not found | TransactionId: 270ccc3a-0a47-4b30-aba5-21143b610e63
+[2026-07-02 13:38:42.415 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: 270ccc3a-0a47-4b30-aba5-21143b610e63
+[2026-07-02 13:38:43.865 ERR] CorrelationId: Error processing health information request | RequestId: 86a0d2b6-a1e9-4ea1-83cc-b4326d5c9380
+System.InvalidOperationException: Requested date range exceeds consent permission
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 603
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\ConsentGrantService.cs:line 802
+   at WEBABDMM2API.Controllers.Callback.ConsentCallbackController.HealthInformationRequest(String authorization, String requestId, String timestamp, String xHipId, Object request) in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Controllers\Callback\ConsentCallbackController.cs:line 322
+[2026-07-02 13:38:44.483 INF] CorrelationId:e403d4d03b9a47f4b1155a61193a8c3c HTTP Response | CorrelationId: e403d4d03b9a47f4b1155a61193a8c3c | StatusCode: 500 | Duration: 6103ms
+[2026-07-02 13:40:03.475 INF] CorrelationId:37865d7e6813498f8868d3dfe83f9923 HTTP Request | CorrelationId: 37865d7e6813498f8868d3dfe83f9923 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 13:40:05.846 INF] CorrelationId: Initiating consent request | PatientAbha: 9132411341735@sbx | HipId: IN2010000642_2
+[2026-07-02 13:40:05.989 INF] CorrelationId: Inserted consent request | RequestId: 11d1c4c6-72f0-4aaf-876a-c57a5132c068 | PatientAbha: 9132411341735@sbx | Id: 54
+[2026-07-02 13:40:06.079 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 11d1c4c6-72f0-4aaf-876a-c57a5132c068 | PatientAbha: 9132411341735@sbx | HipId: 
+[2026-07-02 13:42:08.665 ERR] CorrelationId: Failed to initiate consent request with ABDM | RequestId: 11d1c4c6-72f0-4aaf-876a-c57a5132c068 | StatusCode: "BadRequest" | Error: {"error":{"code":"ABDM-9999: ","message":"User not found"}}
+[2026-07-02 13:42:08.750 INF] CorrelationId:37865d7e6813498f8868d3dfe83f9923 HTTP Response | CorrelationId: 37865d7e6813498f8868d3dfe83f9923 | StatusCode: 400 | Duration: 125275ms
+[2026-07-02 13:42:16.600 INF] CorrelationId:e1a8cf79355c473a9975edfc79638a37 HTTP Request | CorrelationId: e1a8cf79355c473a9975edfc79638a37 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 13:42:20.775 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 13:42:20.799 INF] CorrelationId: Inserted consent request | RequestId: 8f2c8189-8d6d-4c49-a259-b6beb7704a36 | PatientAbha: 91324111341735@sbx | Id: 55
+[2026-07-02 13:42:20.807 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 8f2c8189-8d6d-4c49-a259-b6beb7704a36 | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 13:42:28.085 INF] CorrelationId: Consent request successfully sent to ABDM | RequestId: 8f2c8189-8d6d-4c49-a259-b6beb7704a36
+[2026-07-02 13:42:29.881 INF] CorrelationId:138b2bb110e545e686624f8f2f13456a HTTP Request | CorrelationId: 138b2bb110e545e686624f8f2f13456a | Method: POST | Path: /api/v3/hiu/consent/request/on-init | QueryString:  | RemoteIP: ::1
+[2026-07-02 13:42:29.885 INF] CorrelationId:e1a8cf79355c473a9975edfc79638a37 HTTP Response | CorrelationId: e1a8cf79355c473a9975edfc79638a37 | StatusCode: 200 | Duration: 13284ms
+[2026-07-02 13:51:29.987 INF] CorrelationId: Received consent init callback | RequestId: 282e7042-8b07-48d3-9a6e-1548b3641fb9
+[2026-07-02 13:57:32.162 INF] CorrelationId: Updated consent request init | RequestId: 282e7042-8b07-48d3-9a6e-1548b3641fb9 | ConsentRequestId: 282e7042-8b07-48d3-9a6e-1548b3641fb9 | RowsAffected: 0
+[2026-07-02 14:10:27.955 INF] CorrelationId: Updated consent request init | RequestId: 282e7042-8b07-48d3-9a6e-1548b3641fb9 | ConsentRequestId: 282e7042-8b07-48d3-9a6e-1548b3641fb9 | RowsAffected: 0
+[2026-07-02 14:10:30.742 WRN] CorrelationId: Consent init callback: no matching request found | RequestId: 282e7042-8b07-48d3-9a6e-1548b3641fb9
+[2026-07-02 14:11:49.764 INF] CorrelationId:138b2bb110e545e686624f8f2f13456a HTTP Response | CorrelationId: 138b2bb110e545e686624f8f2f13456a | StatusCode: 202 | Duration: 1759881ms
+[2026-07-02 14:11:58.193 INF] CorrelationId:bb40e8aa02554efdbfe0f9964480954a HTTP Request | CorrelationId: bb40e8aa02554efdbfe0f9964480954a | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 14:12:06.867 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 14:12:07.388 INF] CorrelationId: Inserted consent request | RequestId: 9f2760c7-8223-4baa-b61e-b2411556bf4a | PatientAbha: 91324111341735@sbx | Id: 56
+[2026-07-02 14:12:07.423 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 9f2760c7-8223-4baa-b61e-b2411556bf4a | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 14:12:07.462 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 5a3d62ce-629d-4e29-bf5c-f2f0bdd3eb16 | AbhaAddress: N/A
+[2026-07-02 14:12:52.513 ERR] CorrelationId: Failed to fetch ABDM session token
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.RequestSessionTokenFromAbdmAsync()
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.GetSessionTokenAsync()
+[2026-07-02 14:12:52.664 ERR] CorrelationId: Error initiating consent request
+System.InvalidOperationException: Failed to retrieve ABDM access token.
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.GetAccessTokenForAbdmCallAsync()
+   at WEBABDMM2API.Services.Implementations.HiuConsentService.InitiateConsentRequestAsync(HiuConsentInitiateRequest request)
+[2026-07-02 14:12:52.682 INF] CorrelationId:bb40e8aa02554efdbfe0f9964480954a HTTP Response | CorrelationId: bb40e8aa02554efdbfe0f9964480954a | StatusCode: 500 | Duration: 54488ms
+[2026-07-02 14:12:56.563 INF] CorrelationId:c02a0ee552534c6ca111d2db5e1e95cc HTTP Request | CorrelationId: c02a0ee552534c6ca111d2db5e1e95cc | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 14:12:59.516 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 14:12:59.539 INF] CorrelationId: Inserted consent request | RequestId: c5e1a621-1f2b-4f02-8399-a1983f531988 | PatientAbha: 91324111341735@sbx | Id: 57
+[2026-07-02 14:12:59.554 INF] CorrelationId: Consent request initiated | kgjerkRequestId: c5e1a621-1f2b-4f02-8399-a1983f531988 | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 14:12:59.566 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: c7c3e67c-d320-4c72-88d7-d42e0c93d06d | AbhaAddress: N/A
+[2026-07-02 14:13:01.133 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: c7c3e67c-d320-4c72-88d7-d42e0c93d06d | StatusCode: 200 | Elapsed: 1557ms
+[2026-07-02 14:13:01.147 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: c7c3e67c-d320-4c72-88d7-d42e0c93d06d
+[2026-07-02 14:13:36.833 INF] CorrelationId: Consent request successfully sent to ABDM | RequestId: c5e1a621-1f2b-4f02-8399-a1983f531988
+[2026-07-02 14:13:36.841 INF] CorrelationId:0767927d8a5f407886d527a2a878b807 HTTP Request | CorrelationId: 0767927d8a5f407886d527a2a878b807 | Method: POST | Path: /api/v3/hiu/consent/request/on-init | QueryString:  | RemoteIP: ::1
+[2026-07-02 14:13:40.906 INF] CorrelationId:c02a0ee552534c6ca111d2db5e1e95cc HTTP Response | CorrelationId: c02a0ee552534c6ca111d2db5e1e95cc | StatusCode: 200 | Duration: 44342ms
+[2026-07-02 14:21:56.600 INF] CorrelationId: Received consent init callback | RequestId: de99eaad-e7f7-4030-9b22-6bd8f3762983
+[2026-07-02 14:22:06.720 INF] CorrelationId: Updated consent request init | RequestId: de99eaad-e7f7-4030-9b22-6bd8f3762983 | ConsentRequestId: de99eaad-e7f7-4030-9b22-6bd8f3762983 | RowsAffected: 0
+[2026-07-02 14:23:26.649 INF] CorrelationId: Updated consent request init | RequestId: c5e1a621-1f2b-4f02-8399-a1983f531988 | ConsentRequestId: de99eaad-e7f7-4030-9b22-6bd8f3762983 | RowsAffected: 1
+[2026-07-02 14:23:33.675 INF] CorrelationId: Consent init callback processed | RequestId: de99eaad-e7f7-4030-9b22-6bd8f3762983 | ConsentRequestId: de99eaad-e7f7-4030-9b22-6bd8f3762983
+[2026-07-02 14:24:02.725 INF] CorrelationId:0767927d8a5f407886d527a2a878b807 HTTP Response | CorrelationId: 0767927d8a5f407886d527a2a878b807 | StatusCode: 202 | Duration: 625884ms
+[2026-07-02 16:54:04.483 INF] CorrelationId:82219b39fc0141cc99f0e4562e155f8c HTTP Request | CorrelationId: 82219b39fc0141cc99f0e4562e155f8c | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 16:54:14.325 INF] CorrelationId: Received Consent Notify callback | RequestId: 9d180ded-9699-4e12-af52-61494294673b | ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692 | Status: GRANTED | PatientId: 91324111341735@sbx | HIP-ID: IN2010000642_2
+[2026-07-02 16:54:15.801 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 9d180ded-9699-4e12-af52-61494294673b
+[2026-07-02 16:54:15.851 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: ecd2a342-5216-4f01-818f-f2692078a1de | AbhaAddress: N/A
+[2026-07-02 16:54:16.121 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: ecd2a342-5216-4f01-818f-f2692078a1de | StatusCode: 200 | Elapsed: 262ms
+[2026-07-02 16:54:16.136 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: ecd2a342-5216-4f01-818f-f2692078a1de
+[2026-07-02 16:54:16.181 INF] CorrelationId: Fetching consent record from database | ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692 | RequestId: 9d180ded-9699-4e12-af52-61494294673b
+[2026-07-02 16:54:16.513 INF] CorrelationId: Consent record found in database | ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692 | Status: GRANTED | RequestId: 9d180ded-9699-4e12-af52-61494294673b
+[2026-07-02 16:54:16.523 INF] CorrelationId: Building acknowledgement payload | ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692 | RequestId: 9d180ded-9699-4e12-af52-61494294673b
+[2026-07-02 16:54:16.828 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692 | RequestId: 9d180ded-9699-4e12-af52-61494294673b | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-07-02 16:54:17.242 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692 | RequestId: 9d180ded-9699-4e12-af52-61494294673b | StatusCode: 202
+[2026-07-02 16:54:19.224 INF] CorrelationId:5f8d4540f1514b6f8d2804ab260d8a43 HTTP Request | CorrelationId: 5f8d4540f1514b6f8d2804ab260d8a43 | Method: POST | Path: /api/v3/hip/health-information/request | QueryString:  | RemoteIP: ::1
+[2026-07-02 16:54:19.225 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692
+[2026-07-02 16:54:19.943 INF] CorrelationId: Health information request received | RequestId: ca29eac3-3128-4b43-bb18-07343204145b | TransactionId: 4d693753-bac6-4a3e-8bc1-8ceedaed6699
+[2026-07-02 16:54:19.958 INF] CorrelationId:82219b39fc0141cc99f0e4562e155f8c HTTP Response | CorrelationId: 82219b39fc0141cc99f0e4562e155f8c | StatusCode: 202 | Duration: 15476ms
+[2026-07-02 16:54:23.241 WRN] CorrelationId: Requested date range exceeds consent permission. ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692, RequestedFrom: "1926-07-02T16:54:03.9650000+05:30", RequestedTo: "2026-07-02T16:54:03.9650000+05:30", PermissionFrom: "1926-07-02T11:24:03.9650000", PermissionTo: "2026-07-02T11:24:03.9650000"
+[2026-07-02 16:54:23.283 ERR] CorrelationId: Error processing health information request callback. ConsentId: 9aac19d1-1b70-4015-b3a6-ff8a8cf21692, TransactionId: 4d693753-bac6-4a3e-8bc1-8ceedaed6699
+System.InvalidOperationException: Requested date range exceeds consent permission
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload)
+[2026-07-02 16:54:23.329 INF] CorrelationId: Fetching health information request | TransactionId: 4d693753-bac6-4a3e-8bc1-8ceedaed6699
+[2026-07-02 16:54:23.348 WRN] CorrelationId: Health information request not found | TransactionId: 4d693753-bac6-4a3e-8bc1-8ceedaed6699
+[2026-07-02 16:54:23.360 ERR] CorrelationId: Cannot update status - health information request not found | TransactionId: 4d693753-bac6-4a3e-8bc1-8ceedaed6699
+[2026-07-02 16:54:23.408 ERR] CorrelationId: Error processing health information request | RequestId: ca29eac3-3128-4b43-bb18-07343204145b
+System.InvalidOperationException: Requested date range exceeds consent permission
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload)
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessHealthInformationRequestCallback(String consentId, String transactionId, String requestId, DateTime dateRangeFrom, DateTime dateRangeTo, String dataPushUrl, String accessToken, String cryptoAlgorithm, String curve, String dhPublicKey, String nonce, Object requestPayload)
+   at WEBABDMM2API.Controllers.Callback.ConsentCallbackController.HealthInformationRequest(String authorization, String requestId, String timestamp, String xHipId, Object request)
+[2026-07-02 16:54:23.445 INF] CorrelationId:5f8d4540f1514b6f8d2804ab260d8a43 HTTP Response | CorrelationId: 5f8d4540f1514b6f8d2804ab260d8a43 | StatusCode: 500 | Duration: 4221ms
+[2026-07-02 16:55:26.230 INF] CorrelationId:38b79d53f08d411a8647d30248caf31e HTTP Request | CorrelationId: 38b79d53f08d411a8647d30248caf31e | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 16:55:27.783 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 16:55:27.840 INF] CorrelationId: Inserted consent request | RequestId: 838c1564-57ce-48ed-9ac7-5f6c4e152b58 | PatientAbha: 91324111341735@sbx | Id: 58
+[2026-07-02 16:55:27.903 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 838c1564-57ce-48ed-9ac7-5f6c4e152b58 | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 16:55:38.226 INF] CorrelationId: Consent request successfully sent to ABDM | RequestId: 838c1564-57ce-48ed-9ac7-5f6c4e152b58
+[2026-07-02 16:55:38.233 INF] CorrelationId:5da645483889496a9e1f2a010076c974 HTTP Request | CorrelationId: 5da645483889496a9e1f2a010076c974 | Method: POST | Path: /api/v3/hiu/consent/request/on-init | QueryString:  | RemoteIP: ::1
+[2026-07-02 16:55:38.248 INF] CorrelationId:38b79d53f08d411a8647d30248caf31e HTTP Response | CorrelationId: 38b79d53f08d411a8647d30248caf31e | StatusCode: 200 | Duration: 12018ms
+[2026-07-02 16:55:40.263 INF] CorrelationId: Received consent init callback | RequestId: 838c1564-57ce-48ed-9ac7-5f6c4e152b58
+[2026-07-02 16:55:42.542 INF] CorrelationId: Updated consent request init | RequestId: 838c1564-57ce-48ed-9ac7-5f6c4e152b58 | ConsentRequestId: 3127ddec-adad-48eb-9990-d33318f0c3ed | RowsAffected: 1
+[2026-07-02 16:55:42.626 INF] CorrelationId: Consent init callback processed | RequestId: 838c1564-57ce-48ed-9ac7-5f6c4e152b58 | ConsentRequestId: 3127ddec-adad-48eb-9990-d33318f0c3ed
+[2026-07-02 16:55:42.648 INF] CorrelationId:5da645483889496a9e1f2a010076c974 HTTP Response | CorrelationId: 5da645483889496a9e1f2a010076c974 | StatusCode: 202 | Duration: 4414ms
+[2026-07-02 16:56:18.871 INF] CorrelationId:9dee9eb0540e4103bec67f675a3a7c11 HTTP Request | CorrelationId: 9dee9eb0540e4103bec67f675a3a7c11 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 16:56:27.971 INF] CorrelationId: Received Consent Notify callback | RequestId: d0dcff81-8564-41a5-98a0-1a4ba4af1a84 | ConsentId: 44d3cb69-9057-4ccf-b738-f0fbb01c1e73 | Status: GRANTED | PatientId: 91324111341735@sbx | HIP-ID: IN2010000642_2
+[2026-07-02 16:56:27.992 INF] CorrelationId:688fdb874c3143b5a91eda00a53d6921 HTTP Request | CorrelationId: 688fdb874c3143b5a91eda00a53d6921 | Method: POST | Path: /api/v3/hiu/consent/request/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 16:56:30.234 INF] CorrelationId: Consent notify callback processed successfully | RequestId: d0dcff81-8564-41a5-98a0-1a4ba4af1a84
+[2026-07-02 19:05:59.570 INF] CorrelationId: ABDM Middleware API starting...
+[2026-07-02 19:06:00.559 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-07-02 19:06:00.579 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-07-02 19:06:00.751 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-07-02 19:06:00.774 INF] CorrelationId: Hosting environment: Development
+[2026-07-02 19:06:00.788 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-07-02 19:07:55.625 INF] CorrelationId:742b36c2e4624b7191644053d95f405a HTTP Request | CorrelationId: 742b36c2e4624b7191644053d95f405a | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:07:58.335 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 19:07:59.177 INF] CorrelationId: Inserted consent request | RequestId: b194c182-883f-4d60-8149-d6cc89a78ef1 | PatientAbha: 91324111341735@sbx | Id: 59
+[2026-07-02 19:07:59.205 INF] CorrelationId: Consent request initiated | kgjerkRequestId: b194c182-883f-4d60-8149-d6cc89a78ef1 | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 19:07:59.306 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 1c6f4eec-6b43-4333-86b1-04649b5ced6b | AbhaAddress: N/A
+[2026-07-02 19:08:01.976 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 1c6f4eec-6b43-4333-86b1-04649b5ced6b | StatusCode: 200 | Elapsed: 2656ms
+[2026-07-02 19:08:02.002 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 1c6f4eec-6b43-4333-86b1-04649b5ced6b
+[2026-07-02 19:08:09.561 INF] CorrelationId: Consent request successfully sent to ABDM | RequestId: b194c182-883f-4d60-8149-d6cc89a78ef1
+[2026-07-02 19:08:09.610 INF] CorrelationId:d2db919fc83944a4810b6be28eea177a HTTP Request | CorrelationId: d2db919fc83944a4810b6be28eea177a | Method: POST | Path: /api/v3/hiu/consent/request/on-init | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:08:09.614 INF] CorrelationId:742b36c2e4624b7191644053d95f405a HTTP Response | CorrelationId: 742b36c2e4624b7191644053d95f405a | StatusCode: 200 | Duration: 13994ms
+[2026-07-02 19:08:12.212 INF] CorrelationId: Received consent init callback | RequestId: b194c182-883f-4d60-8149-d6cc89a78ef1
+[2026-07-02 19:08:18.503 INF] CorrelationId: Updated consent request init | RequestId: b194c182-883f-4d60-8149-d6cc89a78ef1 | ConsentRequestId: 06aec236-4e3e-423c-b5fc-74ff25eb0c17 | RowsAffected: 1
+[2026-07-02 19:08:18.513 INF] CorrelationId: Consent init callback processed | RequestId: b194c182-883f-4d60-8149-d6cc89a78ef1 | ConsentRequestId: 06aec236-4e3e-423c-b5fc-74ff25eb0c17
+[2026-07-02 19:08:18.524 INF] CorrelationId:d2db919fc83944a4810b6be28eea177a HTTP Response | CorrelationId: d2db919fc83944a4810b6be28eea177a | StatusCode: 202 | Duration: 8914ms
+[2026-07-02 19:08:34.673 INF] CorrelationId:459fda106b6341a1aab46c5c83767a92 HTTP Request | CorrelationId: 459fda106b6341a1aab46c5c83767a92 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:08:34.707 INF] CorrelationId:6b9589bc544e4371b9f80fb7e83500b5 HTTP Request | CorrelationId: 6b9589bc544e4371b9f80fb7e83500b5 | Method: POST | Path: /api/v3/hiu/consent/request/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:10:08.971 INF] CorrelationId: Received Consent Notify callback | RequestId: e49335db-df1c-4e4c-a975-4f42fb323c95 | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: GRANTED | PatientId: 91324111341735@sbx | HIP-ID: IN2010000642_2
+[2026-07-02 19:10:08.978 INF] CorrelationId: Received consent notify callback | ConsentRequestId: 06aec236-4e3e-423c-b5fc-74ff25eb0c17 | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: GRANTED
+[2026-07-02 19:10:46.139 INF] CorrelationId: Updated consent request notify | ConsentRequestId: 06aec236-4e3e-423c-b5fc-74ff25eb0c17 | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: GRANTED | RowsAffected: 1
+[2026-07-02 19:11:21.083 INF] CorrelationId: Consent notify callback processed successfully | RequestId: e49335db-df1c-4e4c-a975-4f42fb323c95
+[2026-07-02 19:11:35.958 INF] CorrelationId: Fetching consent record from database | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | RequestId: e49335db-df1c-4e4c-a975-4f42fb323c95
+[2026-07-02 19:12:40.340 ERR] CorrelationId: Error sending consent notify acknowledgement | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13
+System.InvalidOperationException: An invalid request URI was provided. Either the request URI must be an absolute URI or BaseAddress must be set.
+   at System.Net.Http.HttpClient.PrepareRequestMessage(HttpRequestMessage request)
+   at System.Net.Http.HttpClient.SendAsync(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at WEBABDMM2API.Services.Implementations.HiuConsentService.SendConsentNotifyAcknowledgementAsync(String consentId, String accessToken)
+[2026-07-02 19:12:43.378 INF] CorrelationId: Consent record found in database | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: GRANTED | RequestId: e49335db-df1c-4e4c-a975-4f42fb323c95
+[2026-07-02 19:12:43.520 INF] CorrelationId: Consent notify callback processed | ConsentRequestId: 06aec236-4e3e-423c-b5fc-74ff25eb0c17 | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: GRANTED
+[2026-07-02 19:12:43.526 INF] CorrelationId: Building acknowledgement payload | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | RequestId: e49335db-df1c-4e4c-a975-4f42fb323c95
+[2026-07-02 19:12:43.551 INF] CorrelationId:6b9589bc544e4371b9f80fb7e83500b5 HTTP Response | CorrelationId: 6b9589bc544e4371b9f80fb7e83500b5 | StatusCode: 202 | Duration: 248844ms
+[2026-07-02 19:12:48.980 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | RequestId: e49335db-df1c-4e4c-a975-4f42fb323c95 | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-07-02 19:12:53.270 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | RequestId: e49335db-df1c-4e4c-a975-4f42fb323c95 | StatusCode: 202
+[2026-07-02 19:12:56.513 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13
+[2026-07-02 19:12:56.542 INF] CorrelationId:459fda106b6341a1aab46c5c83767a92 HTTP Response | CorrelationId: 459fda106b6341a1aab46c5c83767a92 | StatusCode: 202 | Duration: 261869ms
+[2026-07-02 19:14:40.996 INF] CorrelationId:d36e2a52a4404bcc86dfd4eefc25c08f HTTP Request | CorrelationId: d36e2a52a4404bcc86dfd4eefc25c08f | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:14:43.727 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 19:14:43.761 INF] CorrelationId: Inserted consent request | RequestId: 9aeb7872-4993-4b26-af40-e9286d38b638 | PatientAbha: 91324111341735@sbx | Id: 60
+[2026-07-02 19:14:43.771 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 9aeb7872-4993-4b26-af40-e9286d38b638 | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 19:14:47.571 ERR] CorrelationId: Failed to initiate consent request with ABDM | RequestId: 9aeb7872-4993-4b26-af40-e9286d38b638 | StatusCode: "BadRequest" | Error: {"error":{"code":"ABDM-1070","message":"Duplicate consent request"}}
+[2026-07-02 19:14:47.589 INF] CorrelationId:d36e2a52a4404bcc86dfd4eefc25c08f HTTP Response | CorrelationId: d36e2a52a4404bcc86dfd4eefc25c08f | StatusCode: 400 | Duration: 6593ms
+[2026-07-02 19:14:58.267 INF] CorrelationId:799a97f225f2402cb9a3cc473bceb8a4 HTTP Request | CorrelationId: 799a97f225f2402cb9a3cc473bceb8a4 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:14:59.503 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 19:14:59.533 INF] CorrelationId: Inserted consent request | RequestId: 945e3cc6-a62d-43c9-82af-f321e8951bbf | PatientAbha: 91324111341735@sbx | Id: 61
+[2026-07-02 19:14:59.548 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 945e3cc6-a62d-43c9-82af-f321e8951bbf | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 19:15:22.608 ERR] CorrelationId: Failed to initiate consent request with ABDM | RequestId: 945e3cc6-a62d-43c9-82af-f321e8951bbf | StatusCode: "BadRequest" | Error: {"error":{"code":"ABDM-1070","message":"Duplicate consent request"}}
+[2026-07-02 19:15:22.628 INF] CorrelationId:799a97f225f2402cb9a3cc473bceb8a4 HTTP Response | CorrelationId: 799a97f225f2402cb9a3cc473bceb8a4 | StatusCode: 400 | Duration: 24361ms
+[2026-07-02 19:16:00.366 INF] CorrelationId:bc0cd2dba34f4c008245fd01cc1521a6 HTTP Request | CorrelationId: bc0cd2dba34f4c008245fd01cc1521a6 | Method: POST | Path: /api/v3/hiu/consent/request/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:16:00.366 INF] CorrelationId:3c4198741a514c52a27ff0019d6603c1 HTTP Request | CorrelationId: 3c4198741a514c52a27ff0019d6603c1 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:16:06.294 INF] CorrelationId: Received consent notify callback | ConsentRequestId: 06aec236-4e3e-423c-b5fc-74ff25eb0c17 | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: REVOKED
+[2026-07-02 19:16:57.961 INF] CorrelationId: Received Consent Notify callback | RequestId: fcd6b386-ab78-4834-833f-2651ed3f2115 | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: REVOKED | PatientId:  | HIP-ID: 
+[2026-07-02 19:17:18.929 INF] CorrelationId: Updated consent request notify | ConsentRequestId: 06aec236-4e3e-423c-b5fc-74ff25eb0c17 | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: REVOKED | RowsAffected: 1
+[2026-07-02 19:18:41.012 INF] CorrelationId: Consent notify callback processed successfully | RequestId: fcd6b386-ab78-4834-833f-2651ed3f2115
+[2026-07-02 19:18:45.635 INF] CorrelationId: Fetching consent record from database | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | RequestId: fcd6b386-ab78-4834-833f-2651ed3f2115
+[2026-07-02 19:18:53.581 INF] CorrelationId: Consent record found in database | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: REVOKED | RequestId: fcd6b386-ab78-4834-833f-2651ed3f2115
+[2026-07-02 19:18:56.961 WRN] CorrelationId: Consent is not in GRANTED status | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: REVOKED | RequestId: fcd6b386-ab78-4834-833f-2651ed3f2115
+[2026-07-02 19:19:01.900 WRN] CorrelationId: Sending error response to ABDM | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | ErrorCode: INVALID_CONSENT_STATUS | Message: Consent is in REVOKED status, expected GRANTED
+[2026-07-02 19:19:07.630 ERR] CorrelationId: Failed to send consent notify acknowledgement | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Error: 
+[2026-07-02 19:19:17.719 INF] CorrelationId: Consent notify callback processed | ConsentRequestId: 06aec236-4e3e-423c-b5fc-74ff25eb0c17 | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | Status: REVOKED
+[2026-07-02 19:19:17.719 ERR] CorrelationId: Failed to send error response to ABDM | ConsentId: 4744b846-8cd9-4266-8637-bebca9a81e13 | ErrorCode: INVALID_CONSENT_STATUS | StatusCode: 400
+[2026-07-02 19:19:20.047 INF] CorrelationId:bc0cd2dba34f4c008245fd01cc1521a6 HTTP Response | CorrelationId: bc0cd2dba34f4c008245fd01cc1521a6 | StatusCode: 202 | Duration: 199681ms
+[2026-07-02 19:19:20.052 INF] CorrelationId:3c4198741a514c52a27ff0019d6603c1 HTTP Response | CorrelationId: 3c4198741a514c52a27ff0019d6603c1 | StatusCode: 202 | Duration: 199686ms
+[2026-07-02 19:27:42.439 INF] CorrelationId:4c087b30cf7a432db13ac9175d905ab7 HTTP Request | CorrelationId: 4c087b30cf7a432db13ac9175d905ab7 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:27:44.652 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 19:27:44.890 INF] CorrelationId: Inserted consent request | RequestId: 1e03950d-8217-4713-9b9b-1006c9e45d1a | PatientAbha: 91324111341735@sbx | Id: 62
+[2026-07-02 19:27:44.968 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 1e03950d-8217-4713-9b9b-1006c9e45d1a | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 19:27:45.053 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 28f2b3c4-43d2-40bd-a6be-620802ab5a3e | AbhaAddress: N/A
+[2026-07-02 19:27:46.572 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 28f2b3c4-43d2-40bd-a6be-620802ab5a3e | StatusCode: 200 | Elapsed: 1501ms
+[2026-07-02 19:27:46.597 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 28f2b3c4-43d2-40bd-a6be-620802ab5a3e
+[2026-07-02 19:27:52.443 INF] CorrelationId: Consent request successfully sent to ABDM | RequestId: 1e03950d-8217-4713-9b9b-1006c9e45d1a
+[2026-07-02 19:27:52.520 INF] CorrelationId:4c087b30cf7a432db13ac9175d905ab7 HTTP Response | CorrelationId: 4c087b30cf7a432db13ac9175d905ab7 | StatusCode: 200 | Duration: 10089ms
+[2026-07-02 19:27:52.533 INF] CorrelationId:dbadfcc1c62f4beab64eaa695b59cbd5 HTTP Request | CorrelationId: dbadfcc1c62f4beab64eaa695b59cbd5 | Method: POST | Path: /api/v3/hiu/consent/request/on-init | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:27:54.501 INF] CorrelationId: Received consent init callback | RequestId: 1e03950d-8217-4713-9b9b-1006c9e45d1a
+[2026-07-02 19:27:56.638 INF] CorrelationId: Updated consent request init | RequestId: 1e03950d-8217-4713-9b9b-1006c9e45d1a | ConsentRequestId: f7b94e17-9161-4225-86b8-9ac2ca5b630a | RowsAffected: 1
+[2026-07-02 19:27:56.656 INF] CorrelationId: Consent init callback processed | RequestId: 1e03950d-8217-4713-9b9b-1006c9e45d1a | ConsentRequestId: f7b94e17-9161-4225-86b8-9ac2ca5b630a
+[2026-07-02 19:27:56.711 INF] CorrelationId:dbadfcc1c62f4beab64eaa695b59cbd5 HTTP Response | CorrelationId: dbadfcc1c62f4beab64eaa695b59cbd5 | StatusCode: 202 | Duration: 4177ms
+[2026-07-02 19:29:36.369 INF] CorrelationId:0a81a332951e453f965685d75e00c660 HTTP Request | CorrelationId: 0a81a332951e453f965685d75e00c660 | Method: POST | Path: /api/v3/hiu/consent/request/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:29:36.374 INF] CorrelationId:4b5c1de037ff4161ba38fae0f4c87bce HTTP Request | CorrelationId: 4b5c1de037ff4161ba38fae0f4c87bce | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 19:30:10.436 INF] CorrelationId: Received consent notify callback | ConsentRequestId: f7b94e17-9161-4225-86b8-9ac2ca5b630a | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | Status: GRANTED
+[2026-07-02 19:30:28.121 INF] CorrelationId: Received Consent Notify callback | RequestId: 5ace14f8-3d06-4332-afe5-896e8b667c90 | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | Status: GRANTED | PatientId: 91324111341735@sbx | HIP-ID: IN2010000642_2
+[2026-07-02 19:30:28.122 INF] CorrelationId: Updated consent request notify | ConsentRequestId: f7b94e17-9161-4225-86b8-9ac2ca5b630a | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | Status: GRANTED | RowsAffected: 1
+[2026-07-02 19:30:36.670 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 5ace14f8-3d06-4332-afe5-896e8b667c90
+[2026-07-02 19:30:36.683 INF] CorrelationId: Fetching consent record from database | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | RequestId: 5ace14f8-3d06-4332-afe5-896e8b667c90
+[2026-07-02 19:30:37.721 ERR] CorrelationId: Failed to send consent notify acknowledgement | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | Error: 
+[2026-07-02 19:30:37.724 INF] CorrelationId: Consent record found in database | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | Status: GRANTED | RequestId: 5ace14f8-3d06-4332-afe5-896e8b667c90
+[2026-07-02 19:30:37.750 INF] CorrelationId: Building acknowledgement payload | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | RequestId: 5ace14f8-3d06-4332-afe5-896e8b667c90
+[2026-07-02 19:30:37.740 INF] CorrelationId: Consent notify callback processed | ConsentRequestId: f7b94e17-9161-4225-86b8-9ac2ca5b630a | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | Status: GRANTED
+[2026-07-02 19:30:41.943 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | RequestId: 5ace14f8-3d06-4332-afe5-896e8b667c90 | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-07-02 19:30:42.011 INF] CorrelationId:0a81a332951e453f965685d75e00c660 HTTP Response | CorrelationId: 0a81a332951e453f965685d75e00c660 | StatusCode: 202 | Duration: 65642ms
+[2026-07-02 19:30:54.955 INF] CorrelationId: Consent On-Notify acknowledgement sent successfully to ABDM | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76 | RequestId: 5ace14f8-3d06-4332-afe5-896e8b667c90 | StatusCode: 202
+[2026-07-02 19:31:02.539 INF] CorrelationId: Consent record updated to mark acknowledgement sent | ConsentId: 39ef5414-68ad-4fa5-a1f2-d09317402c76
+[2026-07-02 19:31:08.061 INF] CorrelationId:4b5c1de037ff4161ba38fae0f4c87bce HTTP Response | CorrelationId: 4b5c1de037ff4161ba38fae0f4c87bce | StatusCode: 202 | Duration: 91686ms
+[2026-07-02 20:20:51.057 INF] CorrelationId:8a71b881ee9d435dbb6d97d023053c1f HTTP Request | CorrelationId: 8a71b881ee9d435dbb6d97d023053c1f | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 20:20:55.186 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 20:20:55.424 INF] CorrelationId: Inserted consent request | RequestId: 14becbbb-7f6f-459a-a441-d631151c4932 | PatientAbha: 91324111341735@sbx | Id: 63
+[2026-07-02 20:20:55.438 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 14becbbb-7f6f-459a-a441-d631151c4932 | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 20:20:55.481 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 9976be56-f3ce-40f9-bb44-adf35e3c79cc | AbhaAddress: N/A
+[2026-07-02 20:20:56.578 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 9976be56-f3ce-40f9-bb44-adf35e3c79cc | StatusCode: 200 | Elapsed: 1091ms
+[2026-07-02 20:20:56.597 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 9976be56-f3ce-40f9-bb44-adf35e3c79cc
+[2026-07-02 20:20:59.975 INF] CorrelationId: Consent request successfully sent to ABDM | RequestId: 14becbbb-7f6f-459a-a441-d631151c4932
+[2026-07-02 20:21:00.015 INF] CorrelationId:8a71b881ee9d435dbb6d97d023053c1f HTTP Response | CorrelationId: 8a71b881ee9d435dbb6d97d023053c1f | StatusCode: 200 | Duration: 8965ms
+[2026-07-02 20:21:00.131 INF] CorrelationId:c8dc03a067714abdb99cf0b4bcc96546 HTTP Request | CorrelationId: c8dc03a067714abdb99cf0b4bcc96546 | Method: POST | Path: /api/v3/hiu/consent/request/on-init | QueryString:  | RemoteIP: ::1
+[2026-07-02 20:21:01.575 INF] CorrelationId: Received consent init callback | RequestId: 14becbbb-7f6f-459a-a441-d631151c4932
+[2026-07-02 20:21:03.103 INF] CorrelationId: Updated consent request init | RequestId: 14becbbb-7f6f-459a-a441-d631151c4932 | ConsentRequestId: 1372aab3-191f-4b96-9d5a-c6c1048bb0dd | RowsAffected: 1
+[2026-07-02 20:21:03.147 INF] CorrelationId: Consent init callback processed | RequestId: 14becbbb-7f6f-459a-a441-d631151c4932 | ConsentRequestId: 1372aab3-191f-4b96-9d5a-c6c1048bb0dd
+[2026-07-02 20:21:03.158 INF] CorrelationId:c8dc03a067714abdb99cf0b4bcc96546 HTTP Response | CorrelationId: c8dc03a067714abdb99cf0b4bcc96546 | StatusCode: 202 | Duration: 3027ms
+[2026-07-02 20:21:44.018 INF] CorrelationId:255fba6f800f444b96fab7015fd64e16 HTTP Request | CorrelationId: 255fba6f800f444b96fab7015fd64e16 | Method: POST | Path: /api/v3/hiu/consent/request/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 20:21:44.018 INF] CorrelationId:9385a95b60fc497ab4238641f8a313cb HTTP Request | CorrelationId: 9385a95b60fc497ab4238641f8a313cb | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 20:21:48.387 INF] CorrelationId: Received consent notify callback | ConsentRequestId: 1372aab3-191f-4b96-9d5a-c6c1048bb0dd | ConsentId: 61a67987-2e86-430a-963e-87e542e15f5b | Status: GRANTED
+[2026-07-02 20:21:50.852 INF] CorrelationId: Received Consent Notify callback | RequestId: 66184bb6-987a-4957-bb6d-fd897ee5db1d | ConsentId: 61a67987-2e86-430a-963e-87e542e15f5b | Status: GRANTED | PatientId: 91324111341735@sbx | HIP-ID: IN2010000642_2
+[2026-07-02 20:22:21.521 INF] CorrelationId: Updated consent request notify | ConsentRequestId: 1372aab3-191f-4b96-9d5a-c6c1048bb0dd | ConsentId: 61a67987-2e86-430a-963e-87e542e15f5b | Status: GRANTED | RowsAffected: 1
+[2026-07-02 20:23:05.306 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 66184bb6-987a-4957-bb6d-fd897ee5db1d
+[2026-07-02 20:38:48.574 INF] CorrelationId: ABDM Middleware API starting...
+[2026-07-02 20:38:49.356 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-07-02 20:38:49.376 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-07-02 20:38:49.544 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-07-02 20:38:49.585 INF] CorrelationId: Hosting environment: Development
+[2026-07-02 20:38:49.625 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-07-02 20:39:05.409 INF] CorrelationId:512c28d6dcaf4315b7ebc1b57151ec80 HTTP Request | CorrelationId: 512c28d6dcaf4315b7ebc1b57151ec80 | Method: POST | Path: /api/hiecm/consent/v3/request/init | QueryString:  | RemoteIP: ::1
+[2026-07-02 20:39:10.816 INF] CorrelationId: Initiating consent request | PatientAbha: 91324111341735@sbx | HipId: IN2010000642_2
+[2026-07-02 20:39:12.123 INF] CorrelationId: Inserted consent request | RequestId: 35ababfc-e5a0-47e1-821b-baded4e9259f | PatientAbha: 91324111341735@sbx | Id: 64
+[2026-07-02 20:39:12.154 INF] CorrelationId: Consent request initiated | kgjerkRequestId: 35ababfc-e5a0-47e1-821b-baded4e9259f | PatientAbha: 91324111341735@sbx | HipId: 
+[2026-07-02 20:39:26.478 INF] CorrelationId: Consent request successfully sent to ABDM | RequestId: 35ababfc-e5a0-47e1-821b-baded4e9259f
+[2026-07-02 20:39:26.585 INF] CorrelationId:512c28d6dcaf4315b7ebc1b57151ec80 HTTP Response | CorrelationId: 512c28d6dcaf4315b7ebc1b57151ec80 | StatusCode: 200 | Duration: 21187ms
+[2026-07-02 20:39:26.678 INF] CorrelationId:9226b7107dcb49e0a1f221e31db9e27f HTTP Request | CorrelationId: 9226b7107dcb49e0a1f221e31db9e27f | Method: POST | Path: /api/v3/hiu/consent/request/on-init | QueryString:  | RemoteIP: ::1
+[2026-07-02 20:39:27.923 INF] CorrelationId: Received consent init callback | RequestId: 35ababfc-e5a0-47e1-821b-baded4e9259f
+[2026-07-02 20:39:30.244 INF] CorrelationId: Updated consent request init | RequestId: 35ababfc-e5a0-47e1-821b-baded4e9259f | ConsentRequestId: 942e3a8d-c17d-4b30-a8f7-8cf669df8d9f | RowsAffected: 1
+[2026-07-02 20:39:30.254 INF] CorrelationId: Consent init callback processed | RequestId: 35ababfc-e5a0-47e1-821b-baded4e9259f | ConsentRequestId: 942e3a8d-c17d-4b30-a8f7-8cf669df8d9f
+[2026-07-02 20:39:30.272 INF] CorrelationId:9226b7107dcb49e0a1f221e31db9e27f HTTP Response | CorrelationId: 9226b7107dcb49e0a1f221e31db9e27f | StatusCode: 202 | Duration: 3594ms
+[2026-07-02 20:40:04.035 INF] CorrelationId:0263ab0170fd449387a4b34b25bcc3c8 HTTP Request | CorrelationId: 0263ab0170fd449387a4b34b25bcc3c8 | Method: POST | Path: /api/v3/hiu/consent/request/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 20:40:17.854 INF] CorrelationId: Received consent notify callback | ConsentRequestId: 942e3a8d-c17d-4b30-a8f7-8cf669df8d9f | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Status: GRANTED
+[2026-07-02 20:40:17.884 INF] CorrelationId:526c5115ced2444c98a6e767fe073020 HTTP Request | CorrelationId: 526c5115ced2444c98a6e767fe073020 | Method: POST | Path: /api/v3/consent/request/hip/notify | QueryString:  | RemoteIP: ::1
+[2026-07-02 20:40:22.414 INF] CorrelationId: Updated consent request notify | ConsentRequestId: 942e3a8d-c17d-4b30-a8f7-8cf669df8d9f | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Status: GRANTED | RowsAffected: 1
+[2026-07-02 20:40:26.236 INF] CorrelationId: Received Consent Notify callback | RequestId: 2d115d54-e094-41d2-af9b-87fb6e83b006 | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Status: GRANTED | PatientId: 91324111341735@sbx | HIP-ID: IN2010000642_2
+[2026-07-02 20:40:28.779 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 3b381c82-12c7-4951-b0f1-bd1ed1ac2ca5 | AbhaAddress: N/A
+[2026-07-02 20:40:33.270 INF] CorrelationId: Consent notify callback processed successfully | RequestId: 2d115d54-e094-41d2-af9b-87fb6e83b006
+[2026-07-02 20:40:33.286 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 9813cc31-5857-4607-ba4b-662048b058ff | AbhaAddress: N/A
+[2026-07-02 20:40:34.496 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 3b381c82-12c7-4951-b0f1-bd1ed1ac2ca5 | StatusCode: 200 | Elapsed: 5695ms
+[2026-07-02 20:40:34.513 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 3b381c82-12c7-4951-b0f1-bd1ed1ac2ca5
+[2026-07-02 20:40:34.544 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 9813cc31-5857-4607-ba4b-662048b058ff | StatusCode: 200 | Elapsed: 1245ms
+[2026-07-02 20:40:34.551 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 9813cc31-5857-4607-ba4b-662048b058ff
+[2026-07-02 20:41:30.923 INF] CorrelationId: Fetching consent record from database | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | RequestId: 2d115d54-e094-41d2-af9b-87fb6e83b006
+[2026-07-02 20:41:45.342 INF] CorrelationId: Consent record found in database | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Status: GRANTED | RequestId: 2d115d54-e094-41d2-af9b-87fb6e83b006
+[2026-07-02 20:41:46.807 INF] CorrelationId: Building acknowledgement payload | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | RequestId: 2d115d54-e094-41d2-af9b-87fb6e83b006
+[2026-07-02 20:42:49.718 INF] CorrelationId: Sending Consent On-Notify acknowledgement to ABDM | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | RequestId: 2d115d54-e094-41d2-af9b-87fb6e83b006 | Endpoint: /api/hiecm/consent/v3/request/hip/on-notify
+[2026-07-02 20:45:03.373 ERR] CorrelationId: Timeout occurred while sending Consent On-Notify acknowledgement | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | RequestId: 2d115d54-e094-41d2-af9b-87fb6e83b006
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessConsentOnNotifyResponse(String requestId, String consentId, String cmId, String accessToken)
+[2026-07-02 20:45:03.378 ERR] CorrelationId: Error sending consent notify acknowledgement | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at WEBABDMM2API.Services.Implementations.HiuConsentService.SendConsentNotifyAcknowledgementAsync(String consentId, String consentRequestId, String accessToken)
+[2026-07-02 20:45:04.344 ERR] CorrelationId: Error processing consent notify callback | RequestId: 2d115d54-e094-41d2-af9b-87fb6e83b006
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.
+ ---> System.TimeoutException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at WEBABDMM2API.Services.Implementations.ConsentGrantService.ProcessConsentOnNotifyResponse(String requestId, String consentId, String cmId, String accessToken)
+   at WEBABDMM2API.Controllers.Callback.ConsentCallbackController.NotifyConsentRequest(String requestId, String timestamp, String xHipId, Object requestPayload)
+[2026-07-02 20:45:06.958 INF] CorrelationId: Consent notify callback processed | ConsentRequestId: 942e3a8d-c17d-4b30-a8f7-8cf669df8d9f | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Status: GRANTED
+[2026-07-02 20:45:20.334 INF] CorrelationId:526c5115ced2444c98a6e767fe073020 HTTP Response | CorrelationId: 526c5115ced2444c98a6e767fe073020 | StatusCode: 202 | Duration: 302450ms
+[2026-07-02 20:48:41.548 ERR] CorrelationId: Failed to send consent notify acknowledgement | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Error: {"error":{"code":"ABDM-1015","message":"Invalid Response"}}
+[2026-07-02 20:51:55.740 ERR] CorrelationId: Failed to send consent notify acknowledgement | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Error: {"error":{"code":"ABDM-1015","message":"Invalid Response"}}
+[2026-07-02 20:52:47.991 ERR] CorrelationId: Failed to send consent notify acknowledgement | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Error: {"error":{"code":"ABDM-1015","message":"Invalid Response"}}
+[2026-07-02 20:52:50.517 INF] CorrelationId: Consent notify callback processed | ConsentRequestId: 942e3a8d-c17d-4b30-a8f7-8cf669df8d9f | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Status: GRANTED
+[2026-07-02 20:53:38.741 INF] CorrelationId: Updated consent request notify | ConsentRequestId: 942e3a8d-c17d-4b30-a8f7-8cf669df8d9f | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Status: GRANTED | RowsAffected: 1
+[2026-07-02 21:04:45.649 ERR] CorrelationId: Failed to send consent notify acknowledgement | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Error: {"code":"900901","message":"Invalid Credentials","description":"Invalid Credentials. Make sure you have provided the correct security credentials"}
+[2026-07-02 21:04:46.939 INF] CorrelationId: Consent notify callback processed | ConsentRequestId: 942e3a8d-c17d-4b30-a8f7-8cf669df8d9f | ConsentId: 957e8bd2-2f33-42f3-a251-2a8d3bd1e959 | Status: GRANTED
+[2026-07-02 21:04:55.745 INF] CorrelationId:0263ab0170fd449387a4b34b25bcc3c8 HTTP Response | CorrelationId: 0263ab0170fd449387a4b34b25bcc3c8 | StatusCode: 202 | Duration: 1490798ms

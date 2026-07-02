@@ -1,0 +1,216 @@
+[2026-05-20 10:29:01.845 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-20 10:29:02.246 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-20 10:29:02.323 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-20 10:29:02.395 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-20 10:29:02.510 INF] CorrelationId: Hosting environment: Development
+[2026-05-20 10:29:02.562 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-20 10:29:51.867 INF] CorrelationId:8b0412f91e1f442683d9964d8aec6fb8 HTTP Request | CorrelationId: 8b0412f91e1f442683d9964d8aec6fb8 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-20 10:29:52.787 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 5508b791-a7d7-432c-9f49-f2f8765b375e | AbhaAddress: N/A
+[2026-05-20 10:29:53.194 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 5508b791-a7d7-432c-9f49-f2f8765b375e | StatusCode: 500 | Elapsed: 383ms
+[2026-05-20 10:29:53.629 ERR] CorrelationId: Failed to fetch ABDM session token
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.RequestSessionTokenFromAbdmAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\AuthorizationService.cs:line 348
+   at WEBABDMM2API.Services.Implementations.AuthorizationService.GetSessionTokenAsync() in D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API\Services\Implementations\AuthorizationService.cs:line 137
+[2026-05-20 10:30:02.392 INF] CorrelationId:8b0412f91e1f442683d9964d8aec6fb8 HTTP Response | CorrelationId: 8b0412f91e1f442683d9964d8aec6fb8 | StatusCode: 500 | Duration: 9824ms
+[2026-05-20 10:30:16.485 INF] CorrelationId:631459498db246b3873557096004feb6 HTTP Request | CorrelationId: 631459498db246b3873557096004feb6 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-20 10:30:16.561 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: c1a17993-de19-473b-aa8d-f5a289dc02f1 | AbhaAddress: N/A
+[2026-05-20 10:30:16.641 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: c1a17993-de19-473b-aa8d-f5a289dc02f1 | StatusCode: 200 | Elapsed: 56ms
+[2026-05-20 10:30:16.675 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: c1a17993-de19-473b-aa8d-f5a289dc02f1
+[2026-05-20 10:30:33.510 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 78392219-7091-4f0d-84ab-e309a23af14a | AbhaAddress: dhananjay07@sbx
+[2026-05-20 10:30:41.996 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07@sbx | RequestId: 78392219-7091-4f0d-84ab-e309a23af14a
+[2026-05-20 10:30:44.290 INF] CorrelationId:631459498db246b3873557096004feb6 HTTP Response | CorrelationId: 631459498db246b3873557096004feb6 | StatusCode: 202 | Duration: 27805ms
+[2026-05-20 10:30:44.294 INF] CorrelationId:87d2b25dc0644f37b9f59611a0c1585d HTTP Request | CorrelationId: 87d2b25dc0644f37b9f59611a0c1585d | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-20 10:31:07.853 INF] CorrelationId: Callback received: Link Token | RequestId: 88d75e7a-747e-46b0-8567-ac19a6fce12f
+[2026-05-20 10:31:15.505 INF] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 88d75e7a-747e-46b0-8567-ac19a6fce12f | Status: Success
+[2026-05-20 10:32:06.582 INF] CorrelationId: Link token stored successfully | TransactionId: 84c42fe0-6142-4e8c-9ae1-aaabf412b6f1
+[2026-05-20 10:32:10.911 INF] CorrelationId:87d2b25dc0644f37b9f59611a0c1585d HTTP Response | CorrelationId: 87d2b25dc0644f37b9f59611a0c1585d | StatusCode: 202 | Duration: 86616ms
+[2026-05-20 10:33:29.745 INF] CorrelationId:22e2fdf9dc154ff6ad4ca4ae8bdb100d HTTP Request | CorrelationId: 22e2fdf9dc154ff6ad4ca4ae8bdb100d | Method: POST | Path: /api/v1/hip/link-care-context | QueryString:  | RemoteIP: ::1
+[2026-05-20 10:33:34.461 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/carecontext | RequestId: 0f316eea-b934-48cb-b1fc-16fa6f939ab7 | AbhaAddress: dhananjay07@sbx
+[2026-05-20 10:33:54.801 ERR] CorrelationId: Link Care Context Failed | RequestId: 0f316eea-b934-48cb-b1fc-16fa6f939ab7 | Response: 
+[2026-05-20 10:33:59.175 INF] CorrelationId:22e2fdf9dc154ff6ad4ca4ae8bdb100d HTTP Response | CorrelationId: 22e2fdf9dc154ff6ad4ca4ae8bdb100d | StatusCode: 401 | Duration: 29431ms
+[2026-05-20 10:34:15.120 INF] CorrelationId:e65050d34efb415581e7f47b70ce0eed HTTP Request | CorrelationId: e65050d34efb415581e7f47b70ce0eed | Method: POST | Path: /api/v1/hip/link-care-context | QueryString:  | RemoteIP: ::1
+[2026-05-20 10:35:12.039 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/carecontext | RequestId: 67fe54ab-4688-4946-a141-7b2f294f6050 | AbhaAddress: dhananjay07@sbx
+[2026-05-20 10:35:19.778 INF] CorrelationId: Care context link requested successfully | RequestId: 67fe54ab-4688-4946-a141-7b2f294f6050 | ABHA: dhananjay07@sbx
+[2026-05-20 10:35:22.029 INF] CorrelationId:e65050d34efb415581e7f47b70ce0eed HTTP Response | CorrelationId: e65050d34efb415581e7f47b70ce0eed | StatusCode: 202 | Duration: 66908ms
+[2026-05-20 10:35:22.041 INF] CorrelationId:45d202a60a5d41c591c3837e429b7fa7 HTTP Request | CorrelationId: 45d202a60a5d41c591c3837e429b7fa7 | Method: POST | Path: /api/v3/link/on_carecontext | QueryString:  | RemoteIP: ::1
+[2026-05-20 10:35:34.132 INF] CorrelationId: Callback received: Care Context Link | RequestId: 450b7d76-4101-45cf-9d73-b0febc318244
+[2026-05-20 10:35:36.874 INF] CorrelationId: ABDM Callback Received | Type: HIP_CARE_CONTEXT_LINK | RequestId: 450b7d76-4101-45cf-9d73-b0febc318244 | Status: Success
+[2026-05-20 10:36:27.102 INF] CorrelationId: Workflow Update | TransactionId: 84c42fe0-6142-4e8c-9ae1-aaabf412b6f1 | Step: CareContextLinked | Status: Successfully Linked care context
+[2026-05-20 10:36:30.968 INF] CorrelationId:45d202a60a5d41c591c3837e429b7fa7 HTTP Response | CorrelationId: 45d202a60a5d41c591c3837e429b7fa7 | StatusCode: 202 | Duration: 68928ms
+[2026-05-20 12:05:51.224 INF] CorrelationId:a0c26cad8b5a401b941ce209b4c77364 HTTP Request | CorrelationId: a0c26cad8b5a401b941ce209b4c77364 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-20 12:05:51.943 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 437da879-4e3a-441a-ab82-d6073c9fa555 | AbhaAddress: N/A
+[2026-05-20 12:05:53.228 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 437da879-4e3a-441a-ab82-d6073c9fa555 | StatusCode: 200 | Elapsed: 1153ms
+[2026-05-20 12:05:53.243 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 437da879-4e3a-441a-ab82-d6073c9fa555
+[2026-05-20 12:06:00.839 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: d0755b15-f487-48f5-932a-bdb8ad19251d | AbhaAddress: dhananjay07@sbx
+[2026-05-20 12:06:04.322 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07@sbx | RequestId: d0755b15-f487-48f5-932a-bdb8ad19251d
+[2026-05-20 12:06:06.341 INF] CorrelationId:dfdd5fa2fe5a4c66891e9597f6c9b571 HTTP Request | CorrelationId: dfdd5fa2fe5a4c66891e9597f6c9b571 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-20 12:06:06.362 INF] CorrelationId:a0c26cad8b5a401b941ce209b4c77364 HTTP Response | CorrelationId: a0c26cad8b5a401b941ce209b4c77364 | StatusCode: 202 | Duration: 15153ms
+[2026-05-20 12:06:15.893 INF] CorrelationId: Callback received: Link Token | RequestId: 09c8d3f9-9d12-401d-81ab-8389b1b4c15c
+[2026-05-20 12:06:15.909 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 09c8d3f9-9d12-401d-81ab-8389b1b4c15c | Status: Failed
+[2026-05-20 12:06:25.705 ERR] CorrelationId: ABDM Link Token Failed | TransactionId: 3fd11364-cdfc-4de5-9f48-69a169784f99 | Error: ABDM-1027:  You are blocked. Please try again after 24 hours.
+[2026-05-20 12:06:25.715 INF] CorrelationId:dfdd5fa2fe5a4c66891e9597f6c9b571 HTTP Response | CorrelationId: dfdd5fa2fe5a4c66891e9597f6c9b571 | StatusCode: 202 | Duration: 19374ms
+[2026-05-20 12:06:41.543 INF] CorrelationId:a5a5aaec1c1543c6a74eea42ff960a06 HTTP Request | CorrelationId: a5a5aaec1c1543c6a74eea42ff960a06 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-20 12:06:47.860 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 9f9939bf-7d2b-4227-9537-86f8bd3118b0 | AbhaAddress: dhananjaynew@sbx
+[2026-05-20 12:06:52.939 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjaynew@sbx | RequestId: 9f9939bf-7d2b-4227-9537-86f8bd3118b0
+[2026-05-20 12:06:52.959 INF] CorrelationId:6e47bba13d5f4084b96242e324c0c2b1 HTTP Request | CorrelationId: 6e47bba13d5f4084b96242e324c0c2b1 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-20 12:06:54.221 INF] CorrelationId:a5a5aaec1c1543c6a74eea42ff960a06 HTTP Response | CorrelationId: a5a5aaec1c1543c6a74eea42ff960a06 | StatusCode: 202 | Duration: 12677ms
+[2026-05-20 12:07:10.610 INF] CorrelationId: Callback received: Link Token | RequestId: 32a342eb-dcf5-4958-9bf8-1f6876097718
+[2026-05-20 12:07:14.666 INF] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 32a342eb-dcf5-4958-9bf8-1f6876097718 | Status: Success
+[2026-05-20 12:07:24.224 INF] CorrelationId: Link token stored successfully | TransactionId: 338a7833-f5de-4446-b6c5-3676011e3fb3
+[2026-05-20 12:07:28.236 INF] CorrelationId:6e47bba13d5f4084b96242e324c0c2b1 HTTP Response | CorrelationId: 6e47bba13d5f4084b96242e324c0c2b1 | StatusCode: 202 | Duration: 34720ms
+[2026-05-20 14:00:14.970 INF] CorrelationId:1e0b1a2a68b74e81986624d0f3024e54 HTTP Request | CorrelationId: 1e0b1a2a68b74e81986624d0f3024e54 | Method: POST | Path: /api/v1/hip/notify-care-context | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:00:18.593 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: c1e4f90e-8e83-4318-a399-a591665f3235 | AbhaAddress: N/A
+[2026-05-20 14:00:18.984 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: c1e4f90e-8e83-4318-a399-a591665f3235 | StatusCode: 200 | Elapsed: 379ms
+[2026-05-20 14:00:19.000 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: c1e4f90e-8e83-4318-a399-a591665f3235
+[2026-05-20 14:00:46.714 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/context/notify | RequestId: 96c6c7b0-f82c-4fc6-9df5-d62e59a42e69 | AbhaAddress: dhananjay07@sbx
+[2026-05-20 14:00:54.845 INF] CorrelationId: Notify care context update sent successfully | TransactionId: 84c42fe0-6142-4e8c-9ae1-aaabf412b6f1 | RequestId: 96c6c7b0-f82c-4fc6-9df5-d62e59a42e69
+[2026-05-20 14:00:59.125 INF] CorrelationId:4fcc427eedb14bc89b775a1466516b69 HTTP Request | CorrelationId: 4fcc427eedb14bc89b775a1466516b69 | Method: POST | Path: /api/v3/links/context/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:00:59.152 INF] CorrelationId:1e0b1a2a68b74e81986624d0f3024e54 HTTP Response | CorrelationId: 1e0b1a2a68b74e81986624d0f3024e54 | StatusCode: 202 | Duration: 44188ms
+[2026-05-20 14:42:12.581 INF] CorrelationId:4fcc427eedb14bc89b775a1466516b69 HTTP Response | CorrelationId: 4fcc427eedb14bc89b775a1466516b69 | StatusCode: 202 | Duration: 2473452ms
+[2026-05-20 14:48:16.434 INF] CorrelationId:44a9cf07db1841a687a2025ec6fb89f7 HTTP Request | CorrelationId: 44a9cf07db1841a687a2025ec6fb89f7 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:48:16.869 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 731df872-32d4-4db5-8d0d-005342912e0c | AbhaAddress: N/A
+[2026-05-20 14:48:17.936 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 731df872-32d4-4db5-8d0d-005342912e0c | StatusCode: 200 | Elapsed: 201ms
+[2026-05-20 14:48:17.968 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 731df872-32d4-4db5-8d0d-005342912e0c
+[2026-05-20 14:48:20.468 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: ffc3a3fc-a4a1-4f05-87b2-f3fd4b9c5420 | AbhaAddress: dhananjay07@sbx
+[2026-05-20 14:48:20.558 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjay07@sbx | RequestId: ffc3a3fc-a4a1-4f05-87b2-f3fd4b9c5420
+[2026-05-20 14:48:20.613 INF] CorrelationId:44a9cf07db1841a687a2025ec6fb89f7 HTTP Response | CorrelationId: 44a9cf07db1841a687a2025ec6fb89f7 | StatusCode: 202 | Duration: 4183ms
+[2026-05-20 14:48:21.153 INF] CorrelationId:06de8afc3af94de3812c9be95de3ea10 HTTP Request | CorrelationId: 06de8afc3af94de3812c9be95de3ea10 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:48:29.345 INF] CorrelationId: Callback received: Link Token | RequestId: d17128af-08de-4844-bec4-6acfd33a5160
+[2026-05-20 14:48:29.355 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: d17128af-08de-4844-bec4-6acfd33a5160 | Status: Failed
+[2026-05-20 14:48:31.816 ERR] CorrelationId: ABDM Link Token Failed | TransactionId: a51b2a58-bb01-4cca-98e5-648a297c7930 | Error: ABDM-1027:  You are blocked. Please try again after 24 hours.
+[2026-05-20 14:48:31.888 INF] CorrelationId:06de8afc3af94de3812c9be95de3ea10 HTTP Response | CorrelationId: 06de8afc3af94de3812c9be95de3ea10 | StatusCode: 202 | Duration: 10735ms
+[2026-05-20 14:49:02.651 INF] CorrelationId:ae679bf2df8f4f3a82975afee7df8226 HTTP Request | CorrelationId: ae679bf2df8f4f3a82975afee7df8226 | Method: POST | Path: /api/v1/hip/link-token-generation | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:49:05.409 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/v3/token/generate-token | RequestId: 9f206295-690c-4ba0-a774-e3099e58309e | AbhaAddress: dhananjaynew@sbx
+[2026-05-20 14:49:05.633 INF] CorrelationId: Link token generation requested successfully for ABHA: dhananjaynew@sbx | RequestId: 9f206295-690c-4ba0-a774-e3099e58309e
+[2026-05-20 14:49:05.647 INF] CorrelationId:ae679bf2df8f4f3a82975afee7df8226 HTTP Response | CorrelationId: ae679bf2df8f4f3a82975afee7df8226 | StatusCode: 202 | Duration: 2996ms
+[2026-05-20 14:49:05.851 INF] CorrelationId:5079da8d27754d179d414abb70c17f2c HTTP Request | CorrelationId: 5079da8d27754d179d414abb70c17f2c | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:49:20.670 INF] CorrelationId: Callback received: Link Token | RequestId: 68585a7c-dec6-4788-b30b-3ae4b85fb025
+[2026-05-20 14:49:20.703 INF] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 68585a7c-dec6-4788-b30b-3ae4b85fb025 | Status: Success
+[2026-05-20 14:49:22.050 INF] CorrelationId: Link token stored successfully | TransactionId: c880aa13-a0d7-4626-841e-7bef7c13471f
+[2026-05-20 14:49:22.092 INF] CorrelationId:5079da8d27754d179d414abb70c17f2c HTTP Response | CorrelationId: 5079da8d27754d179d414abb70c17f2c | StatusCode: 202 | Duration: 16241ms
+[2026-05-20 14:49:50.880 INF] CorrelationId:4e4a35cf56964341b8ff3e2b83e3ef67 HTTP Request | CorrelationId: 4e4a35cf56964341b8ff3e2b83e3ef67 | Method: POST | Path: /api/v1/hip/notify-care-context | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:50:12.717 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/context/notify | RequestId: e2adcdbc-2c04-42bc-976f-df4d04c672ad | AbhaAddress: dhananjay07@sbx
+[2026-05-20 14:50:21.193 INF] CorrelationId: Notify care context update sent successfully | TransactionId: 84c42fe0-6142-4e8c-9ae1-aaabf412b6f1 | RequestId: e2adcdbc-2c04-42bc-976f-df4d04c672ad
+[2026-05-20 14:50:21.194 INF] CorrelationId:ecfd371950a84ef5882782586eb9ecf1 HTTP Request | CorrelationId: ecfd371950a84ef5882782586eb9ecf1 | Method: POST | Path: /api/v3/links/context/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:50:24.070 INF] CorrelationId:4e4a35cf56964341b8ff3e2b83e3ef67 HTTP Response | CorrelationId: 4e4a35cf56964341b8ff3e2b83e3ef67 | StatusCode: 202 | Duration: 33190ms
+[2026-05-20 14:50:24.137 INF] CorrelationId: Callback received: Notify Care Context | RequestId: 635da3c3-44b8-4879-8d6b-b657c84e59b9
+[2026-05-20 14:55:12.586 WRN] CorrelationId: ABDM Callback Received | Type: HIP_NOTIFY_CARE_CONTEXT | RequestId: 635da3c3-44b8-4879-8d6b-b657c84e59b9 | Status: Failed
+[2026-05-20 14:55:16.429 WRN] CorrelationId: No workflow transaction found for notify callback | RequestId: 635da3c3-44b8-4879-8d6b-b657c84e59b9
+[2026-05-20 14:55:16.906 INF] CorrelationId:ecfd371950a84ef5882782586eb9ecf1 HTTP Response | CorrelationId: ecfd371950a84ef5882782586eb9ecf1 | StatusCode: 202 | Duration: 295707ms
+[2026-05-20 14:55:24.408 INF] CorrelationId:1d947e6403934dbaaa47199eec49e3de HTTP Request | CorrelationId: 1d947e6403934dbaaa47199eec49e3de | Method: POST | Path: /api/v1/hip/notify-care-context | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:55:29.442 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/context/notify | RequestId: adab48b6-13f8-482a-a866-d3629ec4eb75 | AbhaAddress: dhananjay07@sbx
+[2026-05-20 14:55:29.849 INF] CorrelationId: Notify care context update sent successfully | TransactionId: 84c42fe0-6142-4e8c-9ae1-aaabf412b6f1 | RequestId: adab48b6-13f8-482a-a866-d3629ec4eb75
+[2026-05-20 14:55:29.882 INF] CorrelationId:1d947e6403934dbaaa47199eec49e3de HTTP Response | CorrelationId: 1d947e6403934dbaaa47199eec49e3de | StatusCode: 202 | Duration: 5474ms
+[2026-05-20 14:55:29.988 INF] CorrelationId:2534689ba438439f92f7c53f1291abdc HTTP Request | CorrelationId: 2534689ba438439f92f7c53f1291abdc | Method: POST | Path: /api/v3/links/context/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 14:55:30.095 INF] CorrelationId: Callback received: Notify Care Context | RequestId: fe39d3d2-7df5-4687-840d-68455ea1a7c1
+[2026-05-20 14:55:40.789 WRN] CorrelationId: ABDM Callback Received | Type: HIP_NOTIFY_CARE_CONTEXT | RequestId: fe39d3d2-7df5-4687-840d-68455ea1a7c1 | Status: Failed
+[2026-05-20 14:55:41.577 WRN] CorrelationId: No workflow transaction found for notify callback | RequestId: fe39d3d2-7df5-4687-840d-68455ea1a7c1
+[2026-05-20 14:55:41.595 INF] CorrelationId:2534689ba438439f92f7c53f1291abdc HTTP Response | CorrelationId: 2534689ba438439f92f7c53f1291abdc | StatusCode: 202 | Duration: 11607ms
+[2026-05-20 15:05:34.539 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-20 15:05:35.350 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-20 15:05:35.365 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-20 15:05:35.508 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-20 15:05:35.548 INF] CorrelationId: Hosting environment: Development
+[2026-05-20 15:05:35.555 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-20 15:12:04.474 INF] CorrelationId:9845336ebd95407c8fba8d8c53659433 HTTP Request | CorrelationId: 9845336ebd95407c8fba8d8c53659433 | Method: POST | Path: /api/v3/links/context/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 15:12:04.830 INF] CorrelationId: Callback received: Notify Care Context | RequestId: 462571c1-e5fe-4950-b945-88ef38d5a0e2
+[2026-05-20 15:12:23.270 WRN] CorrelationId: ABDM Callback Received | Type: HIP_NOTIFY_CARE_CONTEXT | RequestId: 462571c1-e5fe-4950-b945-88ef38d5a0e2 | Status: Failed
+[2026-05-20 15:12:25.129 WRN] CorrelationId: No workflow transaction found for notify callback | RequestId: 462571c1-e5fe-4950-b945-88ef38d5a0e2
+[2026-05-20 15:12:25.151 INF] CorrelationId:9845336ebd95407c8fba8d8c53659433 HTTP Response | CorrelationId: 9845336ebd95407c8fba8d8c53659433 | StatusCode: 202 | Duration: 20690ms
+[2026-05-20 15:14:42.531 INF] CorrelationId:f23c31173f5c46678938e9514dd15bb7 HTTP Request | CorrelationId: f23c31173f5c46678938e9514dd15bb7 | Method: POST | Path: /api/v3/links/context/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 15:14:42.671 INF] CorrelationId: Callback received: Notify Care Context | RequestId: 28996fac-7818-439d-9278-9815ec400518
+[2026-05-20 15:14:49.617 WRN] CorrelationId: ABDM Callback Received | Type: HIP_NOTIFY_CARE_CONTEXT | RequestId: 28996fac-7818-439d-9278-9815ec400518 | Status: Failed
+[2026-05-20 15:14:50.953 WRN] CorrelationId: No workflow transaction found for notify callback | RequestId: 28996fac-7818-439d-9278-9815ec400518
+[2026-05-20 15:14:51.038 INF] CorrelationId:f23c31173f5c46678938e9514dd15bb7 HTTP Response | CorrelationId: f23c31173f5c46678938e9514dd15bb7 | StatusCode: 202 | Duration: 8515ms
+[2026-05-20 15:15:45.784 INF] CorrelationId:0b1de2159e044754b6a163dee09b1039 HTTP Request | CorrelationId: 0b1de2159e044754b6a163dee09b1039 | Method: POST | Path: /api/v3/links/context/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 15:15:45.863 INF] CorrelationId: Callback received: Notify Care Context | RequestId: f1849341-ccfe-4fc8-ba32-4bf6eb8a64de
+[2026-05-20 15:16:15.557 WRN] CorrelationId: ABDM Callback Received | Type: HIP_NOTIFY_CARE_CONTEXT | RequestId: f1849341-ccfe-4fc8-ba32-4bf6eb8a64de | Status: Failed
+[2026-05-20 15:16:23.910 WRN] CorrelationId: No workflow transaction found for notify callback | RequestId: f1849341-ccfe-4fc8-ba32-4bf6eb8a64de
+[2026-05-20 15:16:23.922 INF] CorrelationId:0b1de2159e044754b6a163dee09b1039 HTTP Response | CorrelationId: 0b1de2159e044754b6a163dee09b1039 | StatusCode: 202 | Duration: 38139ms
+[2026-05-20 15:16:48.398 INF] CorrelationId:6b9a03afb731452a8578a40ae7aabed7 HTTP Request | CorrelationId: 6b9a03afb731452a8578a40ae7aabed7 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-20 15:16:56.454 INF] CorrelationId: Callback received: Link Token | RequestId: 571c80cd-551e-4dc0-a6e1-6ccedab00cf2
+[2026-05-20 15:16:56.502 WRN] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 571c80cd-551e-4dc0-a6e1-6ccedab00cf2 | Status: Failed
+[2026-05-20 15:16:59.592 ERR] CorrelationId: ABDM Link Token Failed | TransactionId: 84c42fe0-6142-4e8c-9ae1-aaabf412b6f1 | Error: ABDM-1027:  You are blocked. Please try again after 24 hours.
+[2026-05-20 15:16:59.601 INF] CorrelationId:6b9a03afb731452a8578a40ae7aabed7 HTTP Response | CorrelationId: 6b9a03afb731452a8578a40ae7aabed7 | StatusCode: 202 | Duration: 11203ms
+[2026-05-20 15:17:05.902 INF] CorrelationId:20be600e6a194744a7bc079e02e47b11 HTTP Request | CorrelationId: 20be600e6a194744a7bc079e02e47b11 | Method: POST | Path: /api/v3/hip/token/on-generate-token | QueryString:  | RemoteIP: ::1
+[2026-05-20 15:17:33.573 INF] CorrelationId: Callback received: Link Token | RequestId: 7d82c528-e297-4b6f-9ff2-44f70162d6eb
+[2026-05-20 15:17:33.778 INF] CorrelationId:cd12e15caf3143f2a45075374058d3bb HTTP Request | CorrelationId: cd12e15caf3143f2a45075374058d3bb | Method: POST | Path: /api/v3/links/context/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 15:17:33.785 INF] CorrelationId: ABDM Callback Received | Type: HIP_LINK_TOKEN | RequestId: 7d82c528-e297-4b6f-9ff2-44f70162d6eb | Status: Success
+[2026-05-20 15:17:33.796 INF] CorrelationId: Callback received: Notify Care Context | RequestId: ff1f85b4-e80d-49db-8c4c-46cfcad581be
+[2026-05-20 15:17:43.947 WRN] CorrelationId: ABDM Callback Received | Type: HIP_NOTIFY_CARE_CONTEXT | RequestId: ff1f85b4-e80d-49db-8c4c-46cfcad581be | Status: Failed
+[2026-05-20 15:17:46.695 INF] CorrelationId: Link token stored successfully | TransactionId: c880aa13-a0d7-4626-841e-7bef7c13471f
+[2026-05-20 15:17:46.726 WRN] CorrelationId: No workflow transaction found for notify callback | RequestId: ff1f85b4-e80d-49db-8c4c-46cfcad581be
+[2026-05-20 15:17:46.842 INF] CorrelationId:20be600e6a194744a7bc079e02e47b11 HTTP Response | CorrelationId: 20be600e6a194744a7bc079e02e47b11 | StatusCode: 202 | Duration: 40939ms
+[2026-05-20 15:17:46.849 INF] CorrelationId:cd12e15caf3143f2a45075374058d3bb HTTP Response | CorrelationId: cd12e15caf3143f2a45075374058d3bb | StatusCode: 202 | Duration: 13072ms
+[2026-05-20 15:17:55.502 INF] CorrelationId:979722b31e37492f889a958470c8dbef HTTP Request | CorrelationId: 979722b31e37492f889a958470c8dbef | Method: POST | Path: /api/v3/links/context/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 15:17:55.520 INF] CorrelationId: Callback received: Notify Care Context | RequestId: 458ab09e-af61-47b9-a799-331a5e7e5e8b
+[2026-05-20 15:18:06.163 WRN] CorrelationId: ABDM Callback Received | Type: HIP_NOTIFY_CARE_CONTEXT | RequestId: 458ab09e-af61-47b9-a799-331a5e7e5e8b | Status: Failed
+[2026-05-20 15:18:07.694 WRN] CorrelationId: No workflow transaction found for notify callback | RequestId: 458ab09e-af61-47b9-a799-331a5e7e5e8b
+[2026-05-20 15:18:07.708 INF] CorrelationId:979722b31e37492f889a958470c8dbef HTTP Response | CorrelationId: 979722b31e37492f889a958470c8dbef | StatusCode: 202 | Duration: 12209ms
+[2026-05-20 16:35:13.690 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-20 16:35:14.453 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-20 16:35:14.468 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-20 16:35:14.628 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-20 16:35:14.632 INF] CorrelationId: Hosting environment: Development
+[2026-05-20 16:35:14.635 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-20 16:44:18.553 INF] CorrelationId:63b94f149dc84ce7982342a41ba783e5 HTTP Request | CorrelationId: 63b94f149dc84ce7982342a41ba783e5 | Method: POST | Path: /api/v1/hip/sms-notification | QueryString:  | RemoteIP: ::1
+[2026-05-20 16:44:19.186 INF] CorrelationId:63b94f149dc84ce7982342a41ba783e5 HTTP Response | CorrelationId: 63b94f149dc84ce7982342a41ba783e5 | StatusCode: 400 | Duration: 672ms
+[2026-05-20 16:46:07.353 INF] CorrelationId:0da04c0aa6094edf85ab932b150a98da HTTP Request | CorrelationId: 0da04c0aa6094edf85ab932b150a98da | Method: POST | Path: /api/v1/hip/sms-notification | QueryString:  | RemoteIP: ::1
+[2026-05-20 16:46:07.453 INF] CorrelationId:0da04c0aa6094edf85ab932b150a98da HTTP Response | CorrelationId: 0da04c0aa6094edf85ab932b150a98da | StatusCode: 400 | Duration: 102ms
+[2026-05-20 16:47:10.823 INF] CorrelationId:221310eade214e06b35738d02129b874 HTTP Request | CorrelationId: 221310eade214e06b35738d02129b874 | Method: POST | Path: /api/v1/hip/sms-notification | QueryString:  | RemoteIP: ::1
+[2026-05-20 16:47:11.079 INF] CorrelationId:221310eade214e06b35738d02129b874 HTTP Response | CorrelationId: 221310eade214e06b35738d02129b874 | StatusCode: 400 | Duration: 257ms
+[2026-05-20 16:49:42.874 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-20 16:49:43.596 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-20 16:49:43.610 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-20 16:49:43.740 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-20 16:49:43.770 INF] CorrelationId: Hosting environment: Development
+[2026-05-20 16:49:43.785 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-20 17:07:53.631 INF] CorrelationId:3a91e24618a241d3b45bf5059a98bdf3 HTTP Request | CorrelationId: 3a91e24618a241d3b45bf5059a98bdf3 | Method: POST | Path: /api/v1/hip/sms-notification | QueryString:  | RemoteIP: ::1
+[2026-05-20 17:07:54.942 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: dd09016f-01ed-4494-98a9-ce194c12aadd | AbhaAddress: N/A
+[2026-05-20 17:07:55.461 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: dd09016f-01ed-4494-98a9-ce194c12aadd | StatusCode: 200 | Elapsed: 505ms
+[2026-05-20 17:07:55.564 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: dd09016f-01ed-4494-98a9-ce194c12aadd
+[2026-05-20 17:08:16.629 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/patient/links/sms/notify2 | RequestId: ec26a356-504b-48cf-99d5-1e92c4b13933 | AbhaAddress: 8104773690
+[2026-05-20 17:08:24.405 INF] CorrelationId: SMS notification sent successfully | RequestId: ec26a356-504b-48cf-99d5-1e92c4b13933 | ABHA: 8104773690
+[2026-05-20 17:08:27.744 INF] CorrelationId:eb9af331fb9a42869d04e2c940de9355 HTTP Request | CorrelationId: eb9af331fb9a42869d04e2c940de9355 | Method: POST | Path: /api/v3/patients/sms/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 17:08:27.784 INF] CorrelationId:3a91e24618a241d3b45bf5059a98bdf3 HTTP Response | CorrelationId: 3a91e24618a241d3b45bf5059a98bdf3 | StatusCode: 202 | Duration: 34177ms
+[2026-05-20 17:08:27.864 INF] CorrelationId:eb9af331fb9a42869d04e2c940de9355 HTTP Response | CorrelationId: eb9af331fb9a42869d04e2c940de9355 | StatusCode: 400 | Duration: 119ms
+[2026-05-20 17:31:21.419 INF] CorrelationId:19baa493c3f042288a4bc21cf9215f1e HTTP Request | CorrelationId: 19baa493c3f042288a4bc21cf9215f1e | Method: POST | Path: /api/v1/hip/sms-notification | QueryString:  | RemoteIP: ::1
+[2026-05-20 17:31:21.708 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 61732d7f-6ef5-483d-82ce-2adf92ad6e4b | AbhaAddress: N/A
+[2026-05-20 17:31:21.948 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 61732d7f-6ef5-483d-82ce-2adf92ad6e4b | StatusCode: 200 | Elapsed: 231ms
+[2026-05-20 17:31:21.967 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 61732d7f-6ef5-483d-82ce-2adf92ad6e4b
+[2026-05-20 17:31:29.005 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/patient/links/sms/notify2 | RequestId: df6efc1e-35a7-469a-9504-72249c0deee8 | AbhaAddress: 8104773690
+[2026-05-20 17:31:31.390 INF] CorrelationId: SMS notification sent successfully | RequestId: df6efc1e-35a7-469a-9504-72249c0deee8 | ABHA: 8104773690
+[2026-05-20 17:31:31.405 INF] CorrelationId:617cc8694ccb42fba1d8f381fcd8f244 HTTP Request | CorrelationId: 617cc8694ccb42fba1d8f381fcd8f244 | Method: POST | Path: /api/v3/patients/sms/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 17:31:33.698 INF] CorrelationId:19baa493c3f042288a4bc21cf9215f1e HTTP Response | CorrelationId: 19baa493c3f042288a4bc21cf9215f1e | StatusCode: 202 | Duration: 12285ms
+[2026-05-20 17:31:38.322 INF] CorrelationId:617cc8694ccb42fba1d8f381fcd8f244 HTTP Response | CorrelationId: 617cc8694ccb42fba1d8f381fcd8f244 | StatusCode: 400 | Duration: 6917ms
+[2026-05-20 18:14:48.270 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-20 18:14:48.923 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-20 18:14:48.935 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-20 18:14:49.073 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-20 18:14:49.115 INF] CorrelationId: Hosting environment: Development
+[2026-05-20 18:14:49.167 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-20 18:15:17.598 INF] CorrelationId:3baadd9bfe4a4efcab39cc0e3afc23e4 HTTP Request | CorrelationId: 3baadd9bfe4a4efcab39cc0e3afc23e4 | Method: POST | Path: /api/v1/hip/sms-notification | QueryString:  | RemoteIP: ::1
+[2026-05-20 18:15:18.799 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e1235795-7904-4b5b-be65-eb248b034ef1 | AbhaAddress: N/A
+[2026-05-20 18:15:19.511 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: e1235795-7904-4b5b-be65-eb248b034ef1 | StatusCode: 200 | Elapsed: 664ms
+[2026-05-20 18:15:19.545 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: e1235795-7904-4b5b-be65-eb248b034ef1
+[2026-05-20 18:15:32.984 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/patient/links/sms/notify2 | RequestId: 196555f2-87d0-4166-a11c-8c60be909cd3 | AbhaAddress: 8104773690
+[2026-05-20 18:15:33.616 INF] CorrelationId: SMS notification sent successfully | RequestId: 196555f2-87d0-4166-a11c-8c60be909cd3 | ABHA: 8104773690
+[2026-05-20 18:15:33.674 INF] CorrelationId:3baadd9bfe4a4efcab39cc0e3afc23e4 HTTP Response | CorrelationId: 3baadd9bfe4a4efcab39cc0e3afc23e4 | StatusCode: 202 | Duration: 16085ms
+[2026-05-20 18:15:33.795 INF] CorrelationId:606a75d2a20745d193a302fbf16d4610 HTTP Request | CorrelationId: 606a75d2a20745d193a302fbf16d4610 | Method: POST | Path: /api/v3/patients/sms/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 18:33:23.448 INF] CorrelationId: ABDM Middleware API starting...
+[2026-05-20 18:33:24.436 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-05-20 18:33:24.452 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-05-20 18:33:24.603 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-05-20 18:33:24.608 INF] CorrelationId: Hosting environment: Development
+[2026-05-20 18:33:24.641 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
+[2026-05-20 18:40:15.229 INF] CorrelationId:440aa03473594bbeb09578f2e89353e1 HTTP Request | CorrelationId: 440aa03473594bbeb09578f2e89353e1 | Method: POST | Path: /api/v1/hip/sms-notification | QueryString:  | RemoteIP: ::1
+[2026-05-20 18:40:16.729 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 19035371-f78a-4628-93b2-c6aa0e75ec8f | AbhaAddress: N/A
+[2026-05-20 18:40:17.195 INF] CorrelationId: ABDM Response | Endpoint: /api/hiecm/gateway/v3/sessions | RequestId: 19035371-f78a-4628-93b2-c6aa0e75ec8f | StatusCode: 200 | Elapsed: 456ms
+[2026-05-20 18:40:17.233 INF] CorrelationId: ABDM session token acquired | ExpiresIn: 1200s | RefreshExpiresIn: 1800s | RequestId: 19035371-f78a-4628-93b2-c6aa0e75ec8f
+[2026-05-20 18:40:23.646 INF] CorrelationId: ABDM Request | Endpoint: /api/hiecm/hip/v3/link/patient/links/sms/notify2 | RequestId: fc6c5ae8-9bdc-40ed-9d45-4fb6db87992b | AbhaAddress: 8104773690
+[2026-05-20 18:40:23.820 INF] CorrelationId: SMS notification sent successfully | RequestId: fc6c5ae8-9bdc-40ed-9d45-4fb6db87992b | ABHA: 8104773690
+[2026-05-20 18:40:23.955 INF] CorrelationId:440aa03473594bbeb09578f2e89353e1 HTTP Response | CorrelationId: 440aa03473594bbeb09578f2e89353e1 | StatusCode: 202 | Duration: 8743ms
+[2026-05-20 18:40:24.052 INF] CorrelationId:319c0e5e9a334b18b9f91fb7ec5f8ac2 HTTP Request | CorrelationId: 319c0e5e9a334b18b9f91fb7ec5f8ac2 | Method: POST | Path: /api/v3/patients/sms/on-notify | QueryString:  | RemoteIP: ::1
+[2026-05-20 18:40:33.419 INF] CorrelationId: Callback received: SMS Notification | RequestId: WEBABDMM2API.Models.Response.SmsNotificationCallbackResponse
+[2026-05-20 18:40:35.689 INF] CorrelationId: ABDM Callback Received | Type: HIP_SMS_NOTIFICATION | RequestId: 8d3405b1-4b77-4ece-8cca-681444c79eac | Status: Success

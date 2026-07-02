@@ -1,0 +1,6 @@
+[2026-06-04 09:20:03.824 INF] CorrelationId: ABDM Middleware API starting...
+[2026-06-04 09:20:04.974 INF] CorrelationId: Now listening on: https://localhost:7215
+[2026-06-04 09:20:04.992 INF] CorrelationId: Now listening on: http://localhost:5119
+[2026-06-04 09:20:05.133 INF] CorrelationId: Application started. Press Ctrl+C to shut down.
+[2026-06-04 09:20:05.161 INF] CorrelationId: Hosting environment: Development
+[2026-06-04 09:20:05.167 INF] CorrelationId: Content root path: D:\workspace\ABDM Application (React + dotnet)\M2\WEBABDMM2API\WEBABDMM2API
